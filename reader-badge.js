@@ -35,6 +35,7 @@
   var trigger;
   var panel;
   var panelMain;
+  var readingStatusNode;
   var startArea;
   var dataArea;
   var storageNote;
@@ -80,6 +81,7 @@
       '.vx-rb-progress{height:8px;overflow:hidden;border-radius:999px;background:var(--bg-3)}' +
       '.vx-rb-progress-fill{height:100%;border-radius:inherit;background:var(--accent);transition:width .25s ease}' +
       '.vx-rb-next{margin:6px 0 0;color:var(--text-2);font-size:.74rem;line-height:1.45}' +
+      '.vx-rb-reading-status{margin:12px 0 0;padding:9px 10px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg);color:var(--text-2);font-size:.74rem;line-height:1.5}' +
       '.vx-rb-section-title{margin:18px 0 10px;color:var(--text);font:700 .96rem "Playfair Display",serif}' +
       '.vx-rb-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}' +
       '.vx-rb-card{min-width:0;padding:8px 4px 9px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-2);text-align:center;color:hsl(var(--rb-h) 62% 44%)}' +
@@ -672,6 +674,7 @@
     trigger.setAttribute('aria-expanded', 'true');
     trigger.setAttribute('aria-label', 'Okur rozeti panelini kapat');
     positionPanel();
+    updateReadingStatus();
     panel.querySelector('.vx-rb-close').focus();
   }
 
@@ -745,6 +748,7 @@
     var detail;
 
     while (panelMain.firstChild) panelMain.removeChild(panelMain.firstChild);
+    readingStatusNode = null;
     card = createElement('div', 'vx-rb-level');
     card.appendChild(createOrbit(levelIndex, true));
     levelInfo = createElement('div', 'vx-rb-level-info');
@@ -760,6 +764,11 @@
     levelInfo.appendChild(createElement('p', 'vx-rb-next', nextText));
     card.appendChild(levelInfo);
     panelMain.appendChild(card);
+    if (trackedArticle && trackedArticle.requiredSeconds && !trackingFinished) {
+      readingStatusNode = createElement('p', 'vx-rb-reading-status', '');
+      panelMain.appendChild(readingStatusNode);
+      updateReadingStatus();
+    }
     panelMain.appendChild(createElement('h3', 'vx-rb-section-title', 'Branş rozetleri'));
     grid = createElement('div', 'vx-rb-grid');
     for (index = 0; index < CATEGORIES.length; index += 1) {
@@ -951,6 +960,31 @@
     return Math.max(0, Math.min(1, depth));
   }
 
+  function updateReadingStatus() {
+    var required;
+    var remaining;
+    var activityIsRecent;
+    var depth;
+    var message;
+    if (!readingStatusNode || !trackedArticle || trackingFinished) return;
+    required = Math.ceil(trackedArticle.requiredSeconds);
+    remaining = Math.max(0, required - Math.floor(activeSeconds));
+    activityIsRecent = Date.now() - lastActivity <= 15000;
+    depth = Math.round(getDepth() * 100);
+    if (document.visibilityState !== 'visible') {
+      message = 'Okuma süresi sekme görünürken ilerler. Şu ana kadar ' +
+        Math.floor(activeSeconds) + '/' + required + ' saniye sayıldı.';
+    } else if (!activityIsRecent) {
+      message = 'Okuma sayımı durakladı. Devam etmesi için sayfada hareket et; ' +
+        Math.floor(activeSeconds) + '/' + required + ' saniye sayıldı.';
+    } else {
+      message = 'Etkin okuma: ' + Math.floor(activeSeconds) + '/' + required +
+        ' saniye. İçerik ilerlemesi: %' + depth + ' (tamamlanması için en az %80 gerekir).';
+      if (remaining > 0) message += ' En az ' + remaining + ' saniye daha etkin okuma gerekiyor.';
+    }
+    readingStatusNode.textContent = message;
+  }
+
   function completeArticle() {
     var beforeLevel;
     var beforeTier;
@@ -961,6 +995,7 @@
     var category;
     if (trackingFinished) return;
     trackingFinished = true;
+    updateReadingStatus();
     if (trackingTimer) window.clearInterval(trackingTimer);
     latest = mergeStates(state, readStoredState());
     if (latest.r[file]) {
@@ -1008,6 +1043,8 @@
     trackedArticle = article;
     minutes = parseReadTime(article.readTime);
     thresholdSeconds = Math.max(20, Math.min(90, minutes * 60 * 0.15));
+    trackedArticle.requiredSeconds = thresholdSeconds;
+    renderMain();
     for (index = 0; index < activityEvents.length; index += 1) {
       document.addEventListener(activityEvents[index], function () {
         lastActivity = Date.now();
@@ -1018,6 +1055,7 @@
         activeSeconds += 1;
         if (activeSeconds >= thresholdSeconds && getDepth() >= 0.8) completeArticle();
       }
+      updateReadingStatus();
     }, 1000);
   }
 
