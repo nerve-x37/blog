@@ -2091,6 +2091,44 @@ a {
   font-size: 0.9rem;
 }
 
+.documentary-detail .documentary-info {
+  display: grid;
+  grid-template-columns: minmax(7rem, 0.35fr) 1fr;
+  gap: 0.65rem 1.25rem;
+  margin: 0 0 0.75rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-2);
+}
+
+.documentary-detail .documentary-info dt {
+  color: var(--text-2);
+  font-weight: 700;
+}
+
+.documentary-detail .documentary-info dd {
+  margin: 0;
+  color: var(--text);
+}
+
+.documentary-detail .documentary-platform-note {
+  margin: 0 0 1.5rem;
+  color: var(--text-2);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 640px) {
+  .documentary-detail .documentary-info {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .documentary-detail .documentary-info dd {
+    margin-bottom: 0.45rem;
+  }
+}
+
 .documentary-empty {
   grid-column: 1 / -1;
   padding: 1.5rem;
