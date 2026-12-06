@@ -51,8 +51,13 @@ function escapeHTML(value) {
 }
 
 function imageCreditMarkup(item) {
-  if (!item || !item.imageCredit || !item.imageCreditUrl) return '';
-  return '<p class="card-image-credit">Görsel: ' + escapeHTML(item.imageCredit) + '</p>';
+  if (!item || !item.imageCredit) return '';
+  var credit = escapeHTML(item.imageCredit);
+  if (typeof item.imageCreditUrl === 'string' && /^https?:\/\//i.test(item.imageCreditUrl)) {
+    credit = '<a href="' + escapeAttribute(item.imageCreditUrl) +
+      '" target="_blank" rel="noopener noreferrer">' + credit + '</a>';
+  }
+  return '<p class="card-image-credit">Görsel: ' + credit + '</p>';
 }
 
 function applyExternalBackgrounds() {
