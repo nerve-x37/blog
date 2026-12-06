@@ -5,11 +5,11 @@
     "titleLine1": "Evrenin Karanlık",
     "titleEm": "Fısıltıları",
     "desc": "Kara deliklerin ötesinde ne var? Evrenin sınırlarını keşfeden bilim insanlarının gözlemlediği gizemli sinyallerin peşinden gidiyoruz.",
-    "href": "kara-delikler.html"
+    "href": "/kara-delikler"
   },
   "articles": [
     {
-      "href": "hayvanlarin-evcillestirilmesi-nerede-ne-zaman.html",
+      "href": "/hayvanlarin-evcillestirilmesi-nerede-ne-zaman",
       "img": "img/hayvan-evcillestirme-surusu.webp",
       "imageCredit": "Zeynel Cebeci · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Goats_%26_Sheep_Flock,_Adana_2016-12-04_01-1.jpg",
@@ -23,7 +23,7 @@
       "readTime": "12 dk"
     },
     {
-      "href": "turkiyede-unesco-doga-alanlari.html",
+      "href": "/turkiyede-unesco-doga-alanlari",
       "img": "img/turkiye-pamukkale-unesco.webp",
       "imageCredit": "Slyronit · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:The_travertine_terraces_of_Pamukkale_4.jpg",
@@ -37,7 +37,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "sibirya-vahsi-yasam-ekosistemi.html",
+      "href": "/sibirya-vahsi-yasam-ekosistemi",
       "img": "img/sibirya-ergaki.webp",
       "imageCredit": "Vyacheslav Argenberg · CC BY 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ergaki,_Forest_clearing_in_taiga,_Sayan_Mountains,_Siberia,_Russia.jpg",
@@ -51,7 +51,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "gobeklitepe-kazilar-bize-ne-soyluyor.html",
+      "href": "/gobeklitepe-kazilar-bize-ne-soyluyor",
       "img": "img/gobeklitepe-panorama.webp",
       "imageCredit": "Banu Nazikcan · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Gobeklitepe_Panorama.jpg",
@@ -65,7 +65,7 @@
       "readTime": "11 dk"
     },
     {
-      "href": "misir-piramitleri-nasil-yapildi.html",
+      "href": "/misir-piramitleri-nasil-yapildi",
       "img": "img/great-pyramid-giza.webp",
       "imageCredit": "Diego Delso · CC BY-SA 3.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza,_Giza,_Egypt4.jpg",
@@ -79,7 +79,7 @@
       "readTime": "12 dk"
     },
     {
-      "href": "turkiyede-sehirlesme-1923ten-bugune.html",
+      "href": "/turkiyede-sehirlesme-1923ten-bugune",
       "img": "img/istanbul-bosphorus-cityscape.webp",
       "imageCredit": "Sourabh.biswas003 · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:PXL_20241210_132320110_Istanbul_Cityscape_from_Bosphorus_Strait_Cruise_T%C3%BCrkiye_08.jpg",
@@ -93,7 +93,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "dunyada-kac-din-var-ulkelerde-inanc-dagilimi.html",
+      "href": "/dunyada-kac-din-var-ulkelerde-inanc-dagilimi",
       "img": "img/dinler-inanclar-dunya.svg",
       "imageCredit": "Özgün veri illüstrasyonu",
       "category": "felsefe",
@@ -106,7 +106,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "ipek-yolu-ticaretin-otesinde-fikirler-salginlar-imparatorluklar.html",
+      "href": "/ipek-yolu-ticaretin-otesinde-fikirler-salginlar-imparatorluklar",
       "img": "img/ipek-yolu-mogao-murali.webp",
       "imageCredit": "Mogao Mağarası 220, bilinmeyen sanatçı · Public Domain",
       "category": "tarih",
@@ -119,7 +119,7 @@
       "readTime": "11 dk"
     },
     {
-      "href": "yeralti-sulari-nereden-gelir-akiferler-beslenme-pinarlari.html",
+      "href": "/yeralti-sulari-nereden-gelir-akiferler-beslenme-pinarlari",
       "img": "img/yeralti-suyu-pinari.webp",
       "imageCredit": "Alan Cressler / USGS · Public Domain",
       "category": "bilim",
@@ -132,7 +132,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "dunya-nasil-olustu.html",
+      "href": "/dunya-nasil-olustu",
       "img": "img/hl-tau-protoplanetary-disk.webp",
       "imageCredit": "ALMA (ESO/NAOJ/NRAO) · CC BY 4.0",
       "category": "bilim",
@@ -145,7 +145,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "pcr-nedir-nasil-calisir-kullanim-alanlari.html",
+      "href": "/pcr-nedir-nasil-calisir-kullanim-alanlari",
       "img": "img/pcr-thermal-cycler.webp",
       "imageCredit": "Magnus Manske; kontrast: AaronY · Public Domain",
       "category": "bilim",
@@ -158,7 +158,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "antibiyotik-direnci-nasil-gelisir.html",
+      "href": "/antibiyotik-direnci-nasil-gelisir",
       "img": "img/antibiyotik-direnci-bakteriler.webp",
       "imageCredit": "Kullanıcı tarafından sağlanan temsili illüstrasyon",
       "category": "bilim",
@@ -171,7 +171,7 @@
       "readTime": "11 dk"
     },
     {
-      "href": "sel-nasil-olusur-etkileri-sebepleri-sonuclari.html",
+      "href": "/sel-nasil-olusur-etkileri-sebepleri-sonuclari",
       "img": "img/yagmur-taitung.webp",
       "imageCredit": "Tzuhsun Hsu · CC BY-SA 2.0 · Wikimedia Commons",
       "category": "doga",
@@ -184,7 +184,7 @@
       "readTime": "12 dk"
     },
     {
-      "href": "kar-nasil-olusur-yagar-iklimi-ve-turleri.html",
+      "href": "/kar-nasil-olusur-yagar-iklimi-ve-turleri",
       "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Snowfall_and_the_view.jpg/1280px-Snowfall_and_the_view.jpg",
       "imageCredit": "Rajyes03 · CC BY-SA 4.0 · Wikimedia Commons",
       "category": "doga",
@@ -197,7 +197,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "yagmur-nasil-olusur-ve-yagar.html",
+      "href": "/yagmur-nasil-olusur-ve-yagar",
       "img": "img/yagmur-taitung.webp",
       "imageCredit": "Tzuhsun Hsu · CC BY-SA 2.0 · Wikimedia Commons",
       "category": "doga",
@@ -210,7 +210,7 @@
       "readTime": "7 dk"
     },
     {
-      "href": "turkiye-vahsi-yasam-ekosistemi.html",
+      "href": "/turkiye-vahsi-yasam-ekosistemi",
       "img": "img/turkiye-hurmetci-flamingolar.webp",
       "imageCredit": "Ramazancirakoglu · CC BY-SA 4.0 · Wikimedia Commons",
       "category": "doga",
@@ -223,7 +223,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "internette-bir-adres-yazinca-ne-oluyor.html",
+      "href": "/internette-bir-adres-yazinca-ne-oluyor",
       "img": "img/internette-adres-yazan-kullanici.webp",
       "imageCredit": "Alabama Extension · CC0 · Wikimedia Commons",
       "category": "teknoloji",
@@ -236,7 +236,7 @@
       "readTime": "7 dk"
     },
     {
-      "href": "depremler-dunyanin-icini-nasil-gosteriyor.html",
+      "href": "/depremler-dunyanin-icini-nasil-gosteriyor",
       "img": "img/san-francisco-depremi-sismogrami.webp",
       "imageCredit": "Introvert · CC BY 2.5 · Wikimedia Commons",
       "category": "bilim",
@@ -249,7 +249,7 @@
       "readTime": "6 dk"
     },
     {
-      "href": "kuzey-isiklari-nasil-olusuyor.html",
+      "href": "/kuzey-isiklari-nasil-olusuyor",
       "img": "img/kuzey-isiklari-iss.webp",
       "imageCredit": "NASA · ISS072-E-159172",
       "category": "bilim",
@@ -262,7 +262,7 @@
       "readTime": "7 dk"
     },
     {
-      "href": "zaman-neden-herkes-icin-ayni-akmiyor.html",
+      "href": "/zaman-neden-herkes-icin-ayni-akmiyor",
       "img": "img/parham-house-clock.webp",
       "imageCredit": "Acabashi · CC BY-SA 4.0 · Wikimedia Commons",
       "category": "felsefe",
@@ -275,7 +275,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "gocmen-kuslar-turkiyede-yollarini-nasil-buluyor.html",
+      "href": "/gocmen-kuslar-turkiyede-yollarini-nasil-buluyor",
       "img": "img/leylekler-istanbul-gocu.webp",
       "imageCredit": "Tema · CC BY-SA 3.0 · Wikimedia Commons",
       "category": "doga",
@@ -288,7 +288,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "internet-okyanuslari-nasil-asiyor.html",
+      "href": "/internet-okyanuslari-nasil-asiyor",
       "img": "img/underwater-cable-seafloor.webp",
       "imageCredit": "Daniel Nichols / U.S. Navy · Kamu malı · Wikimedia Commons",
       "category": "teknoloji",
@@ -301,7 +301,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "karada-havada-denizde-en-hizli-hayvanlar.html",
+      "href": "/karada-havada-denizde-en-hizli-hayvanlar",
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Cheetah_chase.jpg",
       "imageCredit": "Hein Waschefort · CC BY-SA 3.0",
       "category": "doga",
@@ -314,7 +314,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "caz-muziginin-dogusu-ve-donusumu.html",
+      "href": "/caz-muziginin-dogusu-ve-donusumu",
       "img": "img/caz-muziginin-dogusu.webp",
       "imageCredit": "World-Telegram staff photographer · Kamu malı",
       "category": "muzik",
@@ -327,7 +327,7 @@
       "readTime": "7 dk"
     },
     {
-      "href": "tatli-su-ekosistemleri-tehditler.html",
+      "href": "/tatli-su-ekosistemleri-tehditler",
       "img": "img/tatli-su-ekosistemleri.webp",
       "imageCredit": "See-ming Lee · CC BY 2.0",
       "category": "doga",
@@ -340,7 +340,7 @@
       "readTime": "6 dk"
     },
     {
-      "href": "ozgur-irade-ve-sorumluluk.html",
+      "href": "/ozgur-irade-ve-sorumluluk",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/L%27all%C3%A9e_du_Penseur_de_Rodin.JPG/1280px-L%27all%C3%A9e_du_Penseur_de_Rodin.JPG",
       "imageCredit": "Andreal90 · CC BY-SA 3.0",
       "category": "felsefe",
@@ -353,7 +353,7 @@
       "readTime": "7 dk"
     },
     {
-      "href": "yapay-zeka-etigi.html",
+      "href": "/yapay-zeka-etigi",
       "img": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bristol_robotics_laboratory_%282871380648%29.jpg",
       "imageCredit": "Anders Sandberg · CC BY 2.0",
       "category": "teknoloji",
@@ -366,7 +366,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "istilaci-turler-ekosistem.html",
+      "href": "/istilaci-turler-ekosistem",
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dreissena_polymorpha3.jpg",
       "imageCredit": "USGS · Kamu malı",
       "category": "doga",
@@ -379,7 +379,7 @@
       "readTime": "7 dk"
     },
     {
-      "href": "tozlasma-arilar-ekosistem.html",
+      "href": "/tozlasma-arilar-ekosistem",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bee_pollinating_Aquilegia_vulgaris.JPG/1280px-Bee_pollinating_Aquilegia_vulgaris.JPG",
       "imageCredit": "Roo72 · CC BY-SA 3.0",
       "category": "doga",
@@ -392,7 +392,7 @@
       "readTime": "5 dk"
     },
     {
-      "href": "ambient-muzik-sessizlik-mekan-ses.html",
+      "href": "/ambient-muzik-sessizlik-mekan-ses",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Field_Recordist_Marcel_Gnauk_from_Free_To_Use_Sounds_recording_sounds_at_Dettifoss_waterfall_in_Iceland.jpg/1280px-Field_Recordist_Marcel_Gnauk_from_Free_To_Use_Sounds_recording_sounds_at_Dettifoss_waterfall_in_Iceland.jpg",
       "imageCredit": "Free To Use Sounds · CC BY-SA 4.0",
       "category": "muzik",
@@ -405,7 +405,7 @@
       "readTime": "4 dk"
     },
     {
-      "href": "turkiyede-modern-muzik.html",
+      "href": "/turkiyede-modern-muzik",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Baglama_Sokak_Muzigi.jpg/1280px-Baglama_Sokak_Muzigi.jpg",
       "imageCredit": "Hidayetgoktas · CC BY-SA 4.0",
       "category": "muzik",
@@ -418,7 +418,7 @@
       "readTime": "5 dk"
     },
     {
-      "href": "turk-sinemasinin-donum-noktalari.html",
+      "href": "/turk-sinemasinin-donum-noktalari",
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Fuat_Uzk%C4%B1nay_%26_Ayastefanos_%28San_Stefano%29.jpg",
       "imageCredit": "Fuat Uzkınay ve Ayastefanos Anıtı · Kamu malı · Wikimedia Commons",
       "category": "sinema",
@@ -431,7 +431,7 @@
       "readTime": "15 dk"
     },
     {
-      "href": "memluk-sultanligi.html",
+      "href": "/memluk-sultanligi",
       "img": "img/memluk-sultanligi-tarih-cizgisi.svg",
       "imageCredit": "Valexirion özgün şematik illüstrasyonu",
       "category": "tarih",
@@ -444,7 +444,7 @@
       "readTime": "12 dk"
     },
     {
-      "href": "istanbulun-fethi.html",
+      "href": "/istanbulun-fethi",
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg",
       "imageCredit": "Jean Le Tavernier · 1455 sonrası minyatür · Kamu malı",
       "category": "tarih",
@@ -457,7 +457,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "hacli-seferleri.html",
+      "href": "/hacli-seferleri",
       "img": "img/hacli-seferleri-tarih-cizgisi.svg",
       "imageCredit": "Valexirion özgün şematik illüstrasyonu",
       "category": "tarih",
@@ -470,7 +470,7 @@
       "readTime": "13 dk"
     },
     {
-      "href": "mogol-imparatorlugu.html",
+      "href": "/mogol-imparatorlugu",
       "img": "img/mogol-imparatorlugu-ag.svg",
       "imageCredit": "Valexirion özgün şematik illüstrasyonu",
       "category": "tarih",
@@ -483,7 +483,7 @@
       "readTime": "12 dk"
     },
     {
-      "href": "islam-dunyasi.html",
+      "href": "/islam-dunyasi",
       "img": "img/islam-dunyasi-ag.svg",
       "imageCredit": "Valexirion özgün şematik illüstrasyonu",
       "category": "tarih",
@@ -496,7 +496,7 @@
       "readTime": "12 dk"
     },
     {
-      "href": "gec-antik-cag.html",
+      "href": "/gec-antik-cag",
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Hagia_Sophia_Istanbul_July_2022-2.jpg",
       "imageCredit": "Alvesgaspar · CC BY-SA 4.0",
       "category": "tarih",
@@ -509,7 +509,7 @@
       "readTime": "11 dk"
     },
     {
-      "href": "roma-cumhuriyeti-ve-imparatorlugu.html",
+      "href": "/roma-cumhuriyeti-ve-imparatorlugu",
       "img": "img/julius-caesar-tusculum.webp",
       "imageCredit": "Marie-Lan Taÿ Pamart · CC BY 4.0",
       "category": "tarih",
@@ -522,7 +522,7 @@
       "readTime": "12 dk"
     },
     {
-      "href": "helenistik-donem.html",
+      "href": "/helenistik-donem",
       "img": "img/hellenistic-grave-relief.webp",
       "category": "tarih",
       "subcategory": "helenistik-donem",
@@ -534,7 +534,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "antik-yunan-helen-donemi.html",
+      "href": "/antik-yunan-helen-donemi",
       "img": "img/exekias-amphora-detail.webp",
       "category": "tarih",
       "subcategory": "antik-yunan",
@@ -546,7 +546,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "bilgi-ve-dijital-cag.html",
+      "href": "/bilgi-ve-dijital-cag",
       "img": "img/eniac-1946-us-army.webp",
       "category": "tarih",
       "subcategory": "bilgi-ve-dijital-cag",
@@ -558,7 +558,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "sanayi-cagi.html",
+      "href": "/sanayi-cagi",
       "img": "img/spinning-mule-1835.webp",
       "category": "tarih",
       "subcategory": "sanayi-cagi",
@@ -570,7 +570,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "erken-modern-donem.html",
+      "href": "/erken-modern-donem",
       "img": "img/waldseemuller-map-1507.webp",
       "category": "tarih",
       "subcategory": "erken-modern",
@@ -582,7 +582,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "orta-cag-donemi.html",
+      "href": "/orta-cag-donemi",
       "img": "img/orta-cag-gundelik-yasam.svg",
       "category": "tarih",
       "subcategory": "orta-cag",
@@ -594,7 +594,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "ilk-cag-donemi.html",
+      "href": "/ilk-cag-donemi",
       "img": "img/medeniyetler.webp",
       "category": "tarih",
       "subcategory": "ilk-cag",
@@ -606,7 +606,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "teknolojik-kesifler-haritasi.html",
+      "href": "/teknolojik-kesifler-haritasi",
       "img": "img/teknolojik-kesifler-haritasi.svg",
       "category": "teknoloji",
       "subcategory": "teknoloji-tarihcesi",
@@ -618,7 +618,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "plastik-atik-ithalati-turkiye.html",
+      "href": "/plastik-atik-ithalati-turkiye",
       "img": "img/waste-bins-turkey.webp",
       "imageCredit": "E4024 · CC BY-SA 4.0",
       "category": "doga",
@@ -631,7 +631,7 @@
       "readTime": "11 dk"
     },
     {
-      "href": "mustafa-kemal-ataturk.html",
+      "href": "/mustafa-kemal-ataturk",
       "img": "img/mustafa-kemal-ataturk-1930.webp",
       "imageCredit": "SKS News · 1930 · Kamu malı",
       "category": "tarih",
@@ -644,7 +644,7 @@
       "readTime": "12 dk"
     },
     {
-      "href": "julius-caesar.html",
+      "href": "/julius-caesar",
       "img": "img/julius-caesar-tusculum.webp",
       "imageCredit": "Marie-Lan Taÿ Pamart · CC BY 4.0",
       "category": "tarih",
@@ -657,7 +657,7 @@
       "readTime": "11 dk"
     },
     {
-      "href": "ferdinand-macellan.html",
+      "href": "/ferdinand-macellan",
       "img": "img/ferdinand-macellan-loc-engraving.webp",
       "imageCredit": "Library of Congress · 1886 gravürü · Kamu malı",
       "category": "tarih",
@@ -670,7 +670,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "dunyanin-ilk-devleti-nerede-kuruldu.html",
+      "href": "/dunyanin-ilk-devleti-nerede-kuruldu",
       "img": "img/sumerian-proto-writing-tablet.webp",
       "category": "tarih",
       "subcategory": "antik-mezopotamya",
@@ -682,7 +682,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "progressive-house.html",
+      "href": "/progressive-house",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/DJ_Sasha_%28Arenele_Romane%2C_Bucharest%2C_2006%29.jpg/960px-DJ_Sasha_%28Arenele_Romane%2C_Bucharest%2C_2006%29.jpg",
       "imageCredit": "Barbu Cristian · CC BY 2.5",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:DJ%20Sasha%20%28Arenele%20Romane%2C%20Bucharest%2C%202006%29.jpg",
@@ -697,7 +697,7 @@
       "readTime": "11 dk"
     },
     {
-      "href": "deep-house.html",
+      "href": "/deep-house",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/DFC_5183_Hands-on_mixing_a_DJ_tweaks_levels_and_cues_glowing_controls_on_a_Pioneer_DJ_mixer_under_red_club_lights.jpg/960px-DFC_5183_Hands-on_mixing_a_DJ_tweaks_levels_and_cues_glowing_controls_on_a_Pioneer_DJ_mixer_under_red_club_lights.jpg",
       "imageCredit": "PattayaPatrol · CC BY-SA 4.0",
       "category": "muzik",
@@ -710,7 +710,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "trance-muzigi.html",
+      "href": "/trance-muzigi",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Armin_van_Buuren%2C_November_2025.jpg/1280px-Armin_van_Buuren%2C_November_2025.jpg",
       "imageCredit": "Web Summit / Sam Barnes / Sportsfile · CC BY 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Armin%20van%20Buuren%2C%20November%202025.jpg",
@@ -725,7 +725,7 @@
       "readTime": "12 dk"
     },
     {
-      "href": "turkiye-doga-afetleri.html",
+      "href": "/turkiye-doga-afetleri",
       "img": "img/hatay-depremi-hastane.webp",
       "category": "tarih",
       "subcategory": "afet-tarihi",
@@ -737,7 +737,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "stoacilik.html",
+      "href": "/stoacilik",
       "img": "img/stoacilik-socrates.webp",
       "imageCredit": "DIMSFIKAS / Eugenio Hansen, OFS · CC BY-SA 3.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Socrates_by_Leonidas_Drosis,_Athens_-_Academy_of_Athens-corte.JPG",
@@ -752,7 +752,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "sosyal-medya-algoritmalari.html",
+      "href": "/sosyal-medya-algoritmalari",
       "img": "img/social-media-app-icons-phone.webp",
       "category": "teknoloji",
       "subcategory": "dijital-kultur",
@@ -764,7 +764,7 @@
       "readTime": "11 dk"
     },
     {
-      "href": "instagram-tarihi.html",
+      "href": "/instagram-tarihi",
       "img": "img/kevin-systrom-2018.webp",
       "category": "teknoloji",
       "subcategory": "dijital-kultur",
@@ -776,7 +776,7 @@
       "readTime": "12 dk"
     },
     {
-      "href": "hititlerden-urartulara-anadolu.html",
+      "href": "/hititlerden-urartulara-anadolu",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Lion_Gate%2C_Hattusa_13_%28cropped%29.jpg/1280px-Lion_Gate%2C_Hattusa_13_%28cropped%29.jpg",
       "imageCredit": "Carole Raddato · CC BY-SA 2.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Lion%20Gate%2C%20Hattusa%2013%20%28cropped%29.jpg",
@@ -791,7 +791,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "dunya-felsefesi-gelenekler.html",
+      "href": "/dunya-felsefesi-gelenekler",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Temple_12_-_Nalanda_Mahavihara_%2817%29.jpg",
       "imageCredit": "Sumit Surai · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Temple%2012%20-%20Nalanda%20Mahavihara%20%2817%29.jpg",
@@ -806,7 +806,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "dunya-muzik-tarihi.html",
+      "href": "/dunya-muzik-tarihi",
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Baline_Gamelan_of_Indonesia_-_Ugal.jpg",
       "imageCredit": "Culturehistory · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Baline%20Gamelan%20of%20Indonesia%20-%20Ugal.jpg",
@@ -821,7 +821,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "roma-bizans-anadolu-konstantinopolis.html",
+      "href": "/roma-bizans-anadolu-konstantinopolis",
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ephesus_-_Celsus_Library.jpg",
       "imageCredit": "Bernard Gagnon · CC BY-SA 3.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ephesus%20-%20Celsus%20Library.jpg",
@@ -836,7 +836,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "selcukludan-osmanliya-anadolu.html",
+      "href": "/selcukludan-osmanliya-anadolu",
       "img": "img/anatolian-beyliks-1300.webp",
       "category": "tarih",
       "subcategory": "anadolu-tarihi",
@@ -848,7 +848,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "ilk-sehirlesme-nasil-basladi.html",
+      "href": "/ilk-sehirlesme-nasil-basladi",
       "img": "img/sumerian-proto-writing-tablet.webp",
       "category": "tarih",
       "subcategory": "antik-mezopotamya",
@@ -860,7 +860,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "arabanin-icadi.html",
+      "href": "/arabanin-icadi",
       "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Benz_Patent_Motorwagen_1886.jpg/1280px-Benz_Patent_Motorwagen_1886.jpg",
       "imageCredit": "Stas Kozlovskiy · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Benz%20Patent%20Motorwagen%201886.jpg",
@@ -875,7 +875,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "turkiyenin-2024-arkeolojik-kesifleri.html",
+      "href": "/turkiyenin-2024-arkeolojik-kesifleri",
       "img": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_02.jpg",
       "imageCredit": "Murat Özsoy 1958 · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk%2C%207400%20BC%2C%20Konya%2C%20Turkey%20-%20UNESCO%20World%20Heritage%20Site%2C%2002.jpg",
@@ -890,7 +890,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "zerzevan-kalesi-turizm.html",
+      "href": "/zerzevan-kalesi-turizm",
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/88/Zerzevan_Kalesi_-_VOA_01.jpg",
       "imageCredit": "mahmut Bozarslan · Kamu malı",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Zerzevan%20Kalesi%20-%20VOA%2001.jpg",
@@ -904,7 +904,7 @@
       "readTime": "6 dk"
     },
     {
-      "href": "cin-hibrit-nukleer-santral.html",
+      "href": "/cin-hibrit-nukleer-santral",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Cooling_towers_of_a_nuclear_power_plant.jpg/1280px-Cooling_towers_of_a_nuclear_power_plant.jpg",
       "imageCredit": "Vsatinet · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cooling_towers_of_a_nuclear_power_plant.jpg",
@@ -919,7 +919,7 @@
       "readTime": "4 dk"
     },
     {
-      "href": "teknoloji-dunyasinda-yeni-sicramalar.html",
+      "href": "/teknoloji-dunyasinda-yeni-sicramalar",
       "img": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&h=750&q=85",
       "imageCredit": "Unsplash · Unsplash License (atıf zorunlu değil)",
       "imageCreditUrl": "https://unsplash.com/license",
@@ -934,7 +934,7 @@
       "readTime": "5 dk"
     },
     {
-      "href": "tarihi-temel-teknoloji-icatlari.html",
+      "href": "/tarihi-temel-teknoloji-icatlari",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Early_writing_tablet_recording_the_allocation_of_beer.jpg",
       "imageCredit": "BabelStone · CC BY-SA 3.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Early%20writing%20tablet%20recording%20the%20allocation%20of%20beer.jpg",
@@ -949,7 +949,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "turkiyede-vahsi-hayvanlar.html",
+      "href": "/turkiyede-vahsi-hayvanlar",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Savsatkarag%C3%B6l.jpg/960px-Savsatkarag%C3%B6l.jpg",
       "imageCredit": "Ömerali Şenakaylı · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Savsatkarag%C3%B6l.jpg",
@@ -964,7 +964,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "mars-yasam-arayisi.html",
+      "href": "/mars-yasam-arayisi",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/1280px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
       "imageCredit": "Kevin M. Gill · CC BY 2.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mars%20-%20August%2030%202021%20-%20Flickr%20-%20Kevin%20M.%20Gill.png",
@@ -979,7 +979,7 @@
       "readTime": "6 dk"
     },
     {
-      "href": "venus-neden-en-sicak-gezegen.html",
+      "href": "/venus-neden-en-sicak-gezegen",
       "img": "img/merkur-venus-gunes-karsilastirmasi.webp",
       "category": "bilim",
       "subcategory": "astronomi",
@@ -991,7 +991,7 @@
       "readTime": "5 dk"
     },
     {
-      "href": "osmanli-kurulus-donemi.html",
+      "href": "/osmanli-kurulus-donemi",
       "img": "img/anatolian-beyliks-1300.webp",
       "category": "tarih",
       "subcategory": "osmanli-kurulus-donemi",
@@ -1003,7 +1003,7 @@
       "readTime": "7 dk"
     },
     {
-      "href": "mezopotamya-tarih.html",
+      "href": "/mezopotamya-tarih",
       "img": "img/ziggurat-of-ur.webp",
       "category": "tarih",
       "subcategory": "antik-mezopotamya",
@@ -1015,7 +1015,7 @@
       "readTime": "12 dk"
     },
     {
-      "href": "ilk-filozoflar-iyonya.html",
+      "href": "/ilk-filozoflar-iyonya",
       "img": "img/miletus-theatre-philosophy.webp",
       "category": "felsefe",
       "subcategory": "antik-felsefe",
@@ -1027,7 +1027,7 @@
       "readTime": "10 dk"
     },
     {
-      "href": "karanlik-caglar.html",
+      "href": "/karanlik-caglar",
       "img": "img/sutton-hoo-helmet.webp",
       "category": "tarih",
       "subcategory": "erken-orta-cag",
@@ -1039,7 +1039,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "cyberpunk-cyber-city-muzik.html",
+      "href": "/cyberpunk-cyber-city-muzik",
       "img": "img/bladerunner1.webp",
       "imageCredit": "Eiji Kikuta (AG2016), Night cityscape in Nagasaki (CC0)",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Night_cityscape_in_Nagasaki_-_view_from_near_the_mouth_of_Urakami_River_(2016-04-09_by_Eiji_Kikuta_@Pixabay_1342591).jpg",
@@ -1054,7 +1054,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "e-mantra-dreaming-cooper.html",
+      "href": "/e-mantra-dreaming-cooper",
       "img": "img/kozmos.webp",
       "category": "muzik",
       "subcategory": "psibient-bilim",
@@ -1066,7 +1066,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "toprak-cesitleri-ve-iklim-kusaklarina-gore-cografi-dagilimi.html",
+      "href": "/toprak-cesitleri-ve-iklim-kusaklarina-gore-cografi-dagilimi",
       "img": "img/toprak2.webp",
       "category": "bilim",
       "subcategory": "yer-bilimleri",
@@ -1078,7 +1078,7 @@
       "readTime": "6 dk"
     },
     {
-      "href": "uzaydaki-gazlar-ve-plazma-dalgalari.html",
+      "href": "/uzaydaki-gazlar-ve-plazma-dalgalari",
       "img": "img/kozmos.webp",
       "category": "bilim",
       "subcategory": "astrofizik",
@@ -1090,7 +1090,7 @@
       "readTime": "7 dk"
     },
     {
-      "href": "vahsi-yasam.html",
+      "href": "/vahsi-yasam",
       "img": "img/aslan.webp",
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
@@ -1102,7 +1102,7 @@
       "readTime": "16 dk"
     },
     {
-      "href": "zeitgeist.html",
+      "href": "/zeitgeist",
       "img": "img/zeitgeist.webp",
       "imgWidth": 1280,
       "imgHeight": 720,
@@ -1117,7 +1117,7 @@
       "meaning": "Seri, kurumlara ve resmî anlatılara ne kadar güvendiğimizi sorgulatıyor. Ancak güçlü ve çarpıcı bir anlatım, tek başına kanıt anlamına gelmez; özellikle tarihsel ve politik savları başka kaynaklarla karşılaştırarak izlemek gerekir."
     },
     {
-      "href": "savage-kingdom.html",
+      "href": "/savage-kingdom",
       "img": "img/savage-kingdom.webp",
       "imgWidth": 1230,
       "imgHeight": 666,
@@ -1132,7 +1132,7 @@
       "meaning": "Hayvanlara insan karakterleri yakıştıran dramatik anlatımı izlemeyi kolaylaştırıyor; ancak bu kurgu, davranışların bilimsel bağlamını basitleştirebilir. Görüntülerin etkileyiciliğinin yanında doğa belgeselinin anlatım tercihlerini de fark etmekte fayda var."
     },
     {
-      "href": "sabi-sand-aslanlari.html",
+      "href": "/sabi-sand-aslanlari",
       "img": "img/brothers-in-blood-sabi-sand.webp",
       "imgWidth": 1024,
       "imgHeight": 572,
@@ -1147,7 +1147,7 @@
       "meaning": "Aslanlar arasındaki rekabeti yalnızca dramatik bir mücadele gibi sunmakla kalmıyor; güç, bölge ve hayatta kalma davranışlarının bir ekosistemdeki sonuçlarını da düşündürüyor. Tanık anlatımları hikâyeyi yakından hissettirirken, insan bakışının doğayı nasıl yorumladığını da görünür kılıyor."
     },
     {
-      "href": "ocean-belgeseli.html",
+      "href": "/ocean-belgeseli",
       "img": "img/ocean-attenborough.webp",
       "imgWidth": 640,
       "imgHeight": 334,
@@ -1162,7 +1162,7 @@
       "meaning": "Okyanusu yalnızca uzak ve güzel bir manzara olarak değil, iklimi ve yaşamı etkileyen ortak bir sistem olarak görmeye çağırıyor. Ana mesajı umutsuzluk değil: doğru koruma adımlarıyla ekosistemlerin iyileşme şansı var."
     },
     {
-      "href": "brandy-hellville-belgeseli.html",
+      "href": "/brandy-hellville-belgeseli",
       "img": "img/brandy-hellville.webp",
       "imgWidth": 1376,
       "imgHeight": 631,
@@ -1177,7 +1177,7 @@
       "meaning": "Bir markanın popülerliğinin arkasındaki çalışma koşullarını ve güzellik kalıplarını sorguluyor. Film, ucuz ve hızlı tüketimin bedelinin yalnızca etikette yazan fiyat olmadığını hatırlatıyor."
     },
     {
-      "href": "power-belgeseli.html",
+      "href": "/power-belgeseli",
       "img": "img/power-belgesel.webp",
       "imgWidth": 639,
       "imgHeight": 428,
@@ -1192,7 +1192,7 @@
       "meaning": "Polisin yalnızca suçla mücadele eden bir kurum değil, devletin güç kullanma biçimlerinden biri olduğunu tartışmaya açıyor. Tarihsel arka planı bugünkü polislik tartışmalarıyla ilişkilendirirken farklı bakışları birlikte değerlendirmeyi gerektiriyor."
     },
     {
-      "href": "sedef-dugme.html",
+      "href": "/sedef-dugme",
       "img": "img/the-pearl-button.webp",
       "imgWidth": 1365,
       "imgHeight": 768,
@@ -1208,7 +1208,7 @@
       "meaning": "Film, okyanusu yalnızca bir doğa manzarası değil; yerli halkların kültürel belleğini, sömürgeciliğin izlerini ve diktatörlük döneminin kayıplarını taşıyan ortak bir hafıza alanı olarak ele alıyor. Bir düğme gibi küçük bir nesneden yola çıkarak tarih anlatısının arkasındaki insanları ve susturulmuş sesleri hatırlatıyor."
     },
     {
-      "href": "2073.html",
+      "href": "/2073",
       "img": "img/2073.webp",
       "imgWidth": 1280,
       "imgHeight": 720,
@@ -1223,7 +1223,7 @@
       "meaning": "Film, bugünün politik ve çevresel eğilimlerinin denetimsiz biçimde sürmesi hâlinde nasıl bir geleceğe varılabileceğini distopik bir kurmacayla düşündürüyor. Arşiv görüntülerini kurmaca sahnelerin yanına koyarak uyarısını güncel olaylarla ilişkilendiriyor; bu nedenle klasik, tarafsız bir belgesel değil, açık bir bakış açısına sahip docudrama olarak izlenmeli."
     },
     {
-      "href": "the-culture-high.html",
+      "href": "/the-culture-high",
       "img": "img/culture-high.webp",
       "imageCredit": "Martin Falbisoner, Capitol at Dusk 2 (boyutlandırılmış; CC BY-SA 3.0)",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
@@ -1241,7 +1241,7 @@
       "meaning": "Bir maddenin yasal statüsünün bilimsel kanıtlar kadar siyaset ve toplumsal değerlerle de şekillenebildiğini düşündürüyor. Film belirgin bir bakış açısına sahip; sağlıkla ilgili sonuçlarını başka güvenilir kaynaklarla birlikte değerlendirmek yerinde olur."
     },
     {
-      "href": "big-chicken.html",
+      "href": "/big-chicken",
       "img": "img/chicken.webp",
       "imgWidth": 1280,
       "imgHeight": 720,
@@ -1256,7 +1256,7 @@
       "meaning": "Market rafındaki ya da restorandaki ucuz ürünün arkasında hangi üretim tercihleri olduğunu sorgulatıyor. Gıda sistemini yalnızca tüketicinin seçimiyle açıklamıyor; şirketlerin, üreticilerin ve düzenleyicilerin rolüne de bakıyor."
     },
     {
-      "href": "food-inc.html",
+      "href": "/food-inc",
       "img": "img/food-inc.webp",
       "imgWidth": 1024,
       "imgHeight": 768,
@@ -1271,7 +1271,7 @@
       "meaning": "Film, günlük bir yemek tercihinin arkasında görünmeyen üretim ve tedarik kararları bulunduğunu hatırlatıyor. Şirket gücü, şeffaflık, işçi hakları ve gıda güvenliği arasındaki bağları gündeme getirirken, belirgin eleştirel bakışını da açıkça ortaya koyuyor; izleyici için en verimli yaklaşım, sunduğu iddiaları ek kaynaklarla birlikte değerlendirmek."
     },
     {
-      "href": "racing-extinction.html",
+      "href": "/racing-extinction",
       "img": "img/racing-extinction.webp",
       "imgWidth": 837,
       "imgHeight": 366,
@@ -1286,7 +1286,7 @@
       "meaning": "Biyolojik çeşitlilik kaybının uzak bir çevre sorunu değil, insanın üretim ve tüketim biçimleriyle bağlantılı bir kriz olduğunu vurguluyor. Aynı zamanda bireysel farkındalığın yanında koruma ve politika adımlarının da gerekli olduğunu hatırlatıyor."
     },
     {
-      "href": "the-last-lions.html",
+      "href": "/the-last-lions",
       "img": "img/last-lions.webp",
       "imgWidth": 1279,
       "imgHeight": 853,
@@ -1301,7 +1301,7 @@
       "meaning": "Doğadaki yaşam mücadelesini romantikleştirmeden, habitat kaybının yaban hayatı üzerindeki sonuçlarını hissettiriyor. İzleyiciye yalnızca güçlü bir hayvan hikâyesi değil, korunması gereken bir ekosistemin portresini sunuyor."
     },
     {
-      "href": "planet-earth-ii.html",
+      "href": "/planet-earth-ii",
       "img": "img/aslan.webp",
       "imgWidth": 1271,
       "imgHeight": 768,
@@ -1316,7 +1316,7 @@
       "meaning": "Her bölüm, yaşamın farklı çevrelerde nasıl çeşitlendiğini ve insan faaliyetlerinin doğal alanlara nasıl ulaştığını düşündürüyor. Görsel şölenin arkasındaki temel fikir, türlerin birbirine bağlı olduğu ve habitatların korunmasının yaşamsal önem taşıdığı."
     },
     {
-      "href": "blue-planet-ii.html",
+      "href": "/blue-planet-ii",
       "img": "img/ocean.webp",
       "imgWidth": 1000,
       "imgHeight": 750,
@@ -1331,7 +1331,7 @@
       "meaning": "Denizleri boş ve sınırsız bir kaynak gibi görme alışkanlığını sorgulatıyor. Canlıların davranışlarını tanıtırken plastik kirliliği ve insan baskısının okyanus yaşamını nasıl değiştirebildiğine de dikkat çekiyor."
     },
     {
-      "href": "cosmos-spacetime-odyssey.html",
+      "href": "/cosmos-spacetime-odyssey",
       "img": "img/cosmos-bir-uzay-seruveni.webp",
       "imgWidth": 620,
       "imgHeight": 400,
@@ -1347,7 +1347,7 @@
       "meaning": "Bilimi bitmiş cevaplar toplamı değil, kanıtlarla ilerleyen ve gerektiğinde kendini düzelten bir araştırma biçimi olarak sunuyor. Kozmik ölçekteki hikâyeyi insanlığın merak etme ve öğrenme serüvenine bağlıyor."
     },
     {
-      "href": "iyi-geceler-oppy.html",
+      "href": "/iyi-geceler-oppy",
       "img": "img/good-night-oppy.webp",
       "imgWidth": 780,
       "imgHeight": 439,
@@ -1363,7 +1363,7 @@
       "meaning": "Oppy'yi yalnızca bir makine olarak değil, uzun bir bilimsel emeğin ortak simgesi olarak görmemizi sağlıyor. Film, keşif araçlarına duyulan bağlılığın arkasında insanların merakını, sabrını ve ekip çalışmasını gösterirken, bilimsel başarıların da gerçek insanların yıllar süren çabasıyla kurulduğunu hatırlatıyor."
     },
     {
-      "href": "prescription-thugs.html",
+      "href": "/prescription-thugs",
       "img": "img/prescription-thugs.webp",
       "imgWidth": 1280,
       "imgHeight": 1169,
@@ -1378,7 +1378,7 @@
       "meaning": "İlaçların gerekli tedavi rolüyle yanlış kullanım riskinin aynı tartışmada nasıl dengeleneceğini soruyor. Kişisel bir yas hikâyesi üzerinden sağlık politikalarının aileler ve toplum üzerindeki sonuçlarını görünür kılıyor."
     },
     {
-      "href": "the-vietnam-war.html",
+      "href": "/the-vietnam-war",
       "img": "img/siyasi.webp",
       "imgWidth": 1269,
       "imgHeight": 727,
@@ -1393,7 +1393,7 @@
       "meaning": "Savaşın tek bir ulusal anlatıya sığmayacak kadar çok insanı ve hafızayı etkilediğini gösteriyor. Tanıklıkları yan yana getirerek kararların bedelini ve geçmişle yüzleşmenin güçlüğünü düşündürüyor."
     },
     {
-      "href": "inside-job.html",
+      "href": "/inside-job",
       "img": "img/inside-job-poster.webp",
       "imgWidth": 1024,
       "imgHeight": 572,
@@ -1408,7 +1408,7 @@
       "meaning": "Krizleri yalnızca piyasanın kaçınılmaz dalgalanmaları olarak görmeyip, kurumsal teşvikleri ve denetim eksikliklerini de sorguluyor. Ekonomik sistemde hesap verebilirliğin kimler için işlediği sorusunu öne çıkarıyor."
     },
     {
-      "href": "free-solo.html",
+      "href": "/free-solo",
       "img": "img/zirve.webp",
       "imgWidth": 661,
       "imgHeight": 302,
@@ -1423,7 +1423,7 @@
       "meaning": "Başarı ve kararlılığın bedelini, yüksek risk alan bir kişinin kendi bakışının yanı sıra onu seven insanların kaygılarıyla birlikte ele alıyor. Tırmanışı heyecan verici kılarken tehlikeyi de gerçek ve geri döndürülemez biçimde görünür tutuyor."
     },
     {
-      "href": "alpinist.html",
+      "href": "/alpinist",
       "img": "img/alpinist.webp",
       "imgWidth": 1280,
       "imgHeight": 1793,
@@ -1438,7 +1438,7 @@
       "meaning": "Şöhret ve başarı beklentilerinin dışında bir tutkunun nasıl yaşanabileceğini gösterirken dağcılığın yalnızlık ve belirsizlik yönünü saklamıyor. Macera duygusunun arkasında gerçek bir tehlike ve insan hayatının kırılganlığı bulunduğunu hatırlatıyor."
     },
     {
-      "href": "our-planet.html",
+      "href": "/our-planet",
       "img": "img/our-planet.webp",
       "imgWidth": 1365,
       "imgHeight": 768,
@@ -1453,7 +1453,7 @@
       "meaning": "Gezegenin güzelliğini gösterirken bu doğal zenginliğin kendiliğinden ve sınırsız olmadığını vurguluyor. İklim ve habitat değişimlerinin canlıların yaşamını nasıl etkilediğini anlatarak koruma ihtiyacını somutlaştırıyor."
     },
     {
-      "href": "insan-gezegeni.html",
+      "href": "/insan-gezegeni",
       "img": "img/human-planet.webp",
       "imgWidth": 1365,
       "imgHeight": 768,
@@ -1469,7 +1469,7 @@
       "meaning": "İnsanları doğadan ayrı değil, doğayla karşılıklı ilişki içinde yaşayan bir tür olarak gösteriyor. Uzak coğrafyalardaki yaşam biçimlerini tanıtırken kültürlerin çeşitliliğine ve çevre koşullarının insan hayatını nasıl şekillendirdiğine dikkat çekiyor. Serinin bazı sahnelerinin yanıltıcı biçimde sunulduğu daha sonra BBC tarafından kabul edildiğinden, etkileyici görüntüleri eleştirel gözle izlemek de önemli."
     },
     {
-      "href": "life-david-attenborough.html",
+      "href": "/life-david-attenborough",
       "img": "img/life-david-attenborough.webp",
       "imgWidth": 600,
       "imgHeight": 390,
@@ -1485,7 +1485,7 @@
       "meaning": "Seri, doğadaki davranışları tek tek şaşırtıcı numaralar gibi sunmak yerine, canlıların yaşadıkları ortama uyum sağlama biçimleri olarak açıklıyor. Birbirinden farklı türleri takip ettikçe yaşamın çeşitliliğini ve ekosistemlerin birbirine bağlılığını fark ettiriyor; izleyicide merakla birlikte koruma sorumluluğu da uyandırıyor."
     },
     {
-      "href": "winter-on-fire.html",
+      "href": "/winter-on-fire",
       "img": "img/winter-on-fire.webp",
       "imgWidth": 1280,
       "imgHeight": 1150,
@@ -1500,7 +1500,7 @@
       "meaning": "Sivil itirazın, dayanışmanın ve siyasi dönüşümün bedelini sahadaki kişilerin deneyimleriyle hissettiriyor. Anlatının ağırlıklı olarak protestocuların perspektifinden kurulduğunu bilmek, izleyicinin tarihsel bağlamı başka kaynaklarla tamamlamasına yardımcı olur."
     },
     {
-      "href": "bagirsaklarinizda-sakli-sirlar.html",
+      "href": "/bagirsaklarinizda-sakli-sirlar",
       "img": "img/bagirsak-mikrobiyomu-semasi.svg",
       "category": "bilim",
       "subcategory": "saglik-bilimleri",
@@ -1512,7 +1512,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "kara-delikler.html",
+      "href": "/kara-delikler",
       "img": "img/stephen.webp",
       "category": "bilim",
       "subcategory": "astrofizik",
@@ -1523,7 +1523,7 @@
       "readTime": "20 dk"
     },
     {
-      "href": "yagmur-mutluluk.html",
+      "href": "/yagmur-mutluluk",
       "img": "img/yağmur.webp",
       "category": "bilim",
       "subcategory": "beyin-bilimleri",
@@ -1532,7 +1532,7 @@
       "excerpt": "Petrikördan dopamine, evrimsel bellekten beyin dalgalarına: yağmur yağdığında neden mutlu hissettiğimizin nörobilim ve evrimsel psikoloji verileriyle açıklaması."
     },
     {
-      "href": "toprak-verimliligi-evrimi.html",
+      "href": "/toprak-verimliligi-evrimi",
       "img": "img/toprak1.webp",
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
@@ -1541,7 +1541,7 @@
       "excerpt": "Pedogenez, toprak oluşumunun beş temel faktörü, toprak horizonları ve verimliliği belirleyen unsurlar; FAO ve TEMA verileriyle küresel ve Türkiye özelinde toprak erozyonu tablosu."
     },
     {
-      "href": "antarktika-buzullari-yasam-gelecegi.html",
+      "href": "/antarktika-buzullari-yasam-gelecegi",
       "img": "img/antarktika.webp",
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
@@ -1550,7 +1550,7 @@
       "excerpt": "İmparator penguen, kürklü fok ve kril avcılığından Antarktika Antlaşmalar Sistemine, Kıyamet Buzulundan deniz seviyesi senaryolarına: güncel kaynaklarla Antarktikanın tam anatomisi."
     },
     {
-      "href": "transhumanizm-insan-robot-gelecegi.html",
+      "href": "/transhumanizm-insan-robot-gelecegi",
       "img": "img/transhumanizm1.webp",
       "category": "teknoloji",
       "subcategory": "transhumanizm",
@@ -1559,7 +1559,7 @@
       "excerpt": "Tesla Optimus, Figure AI, Unitree ve Neuralinkten Dünya Ekonomik Forumunun iş gücü raporlarına: insan-makine sınırının bugünkü gerçek hâli ve transhümanizmin felsefi kökenleri, güncel kaynaklarla."
     },
     {
-      "href": "neden-ofkeleniyoruz.html",
+      "href": "/neden-ofkeleniyoruz",
       "img": "img/ofkes.webp",
       "category": "bilim",
       "subcategory": "beyin-bilimleri",
@@ -1568,7 +1568,7 @@
       "excerpt": "Öfkenin evrimsel kökeni, amigdala ve hormonlarla beyindeki mekanizması, öfkeyi tetikleyen ve sakinleştiren besinler, ve öfkeyi sağlıklı şekilde yönetmenin kanıta dayalı yolları."
     },
     {
-      "href": "ucretsiz-tasarim-siteleri.html",
+      "href": "/ucretsiz-tasarim-siteleri",
       "img": "img/tasarim.webp",
       "category": "teknoloji",
       "subcategory": "yapay-zeka-sanat",
@@ -1577,7 +1577,7 @@
       "excerpt": "Canva, Adobe Express, Figma, Photopea ve Picsart: 2026'da mobil ve PC üzerinden ücretsiz kullanılabilen, kullanıcı puanlarıyla öne çıkan en iyi tasarım platformlarının karşılaştırması."
     },
     {
-      "href": "mevsimler.html",
+      "href": "/mevsimler",
       "img": "img/mevsimler1.webp",
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
@@ -1586,7 +1586,7 @@
       "excerpt": "Akdeniz, Karadeniz, karasal ve Marmara ikliminde mevsim geçişleri nasıl farklı yaşanır? MGM'nin 2025-2026 verileriyle ısınan kışlar, rekor kuraklık ve rekor ilkbahar yağışı — resmi iklim raporlarıyla."
     },
     {
-      "href": "kopekler.html",
+      "href": "/kopekler",
       "img": "img/kopek.webp",
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
@@ -1595,7 +1595,7 @@
       "excerpt": "15.000-40.000 yıl önce kurt atalarından evcilleşen köpeklerin tam hikayesi: FCI'nın 354 ırkı, oksitosin bağı, kanser tespit edebilen burunlar ve 430 milyon sahipsiz köpek krizi — Science, Nature ve AKC verileriyle."
     },
     {
-      "href": "bulutlar-yagmur-okyanus.html",
+      "href": "/bulutlar-yagmur-okyanus",
       "img": "img/bulut.webp",
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
@@ -1604,7 +1604,7 @@
       "excerpt": "Okyanusun küresel buharlaşmanın %86'sını sağlaması, termohalin sirkülaston, kasırga oluşumu ve iklim regülasyonu — NOAA, NASA, NatGeo ve WHOI kaynaklarıyla su döngüsünün tam anatomisi."
     },
     {
-      "href": "kedigiller.html",
+      "href": "/kedigiller",
       "img": "img/cita.webp",
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
@@ -1613,7 +1613,7 @@
       "excerpt": "Miyosen çağında Asya'da doğan ilk kediden bugün 41 türe; sabre-dişli devlerden evcil kediye — IUCN, National Geographic ve Science dergisi kaynaklarıyla kedigiller ailesinin tam anatomisi."
     },
     {
-      "href": "volkanlar.html",
+      "href": "/volkanlar",
       "img": "img/volkan.webp",
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
@@ -1622,7 +1622,7 @@
       "excerpt": "1,5 milyondan fazla sualtı volkanı, Türkiye'nin 10 uyuyan devi, iklimi soğutan sülfat bulutları ve derin denizde güneşsiz yaşamı besleyen hidroternal bacalar — USGS, NASA, NatGeo ve Smithsonian kaynaklarıyla volkanların tam anatomisi."
     },
     {
-      "href": "babil.html",
+      "href": "/babil",
       "img": "img/babil.webp",
       "category": "tarih",
       "subcategory": "antik-medeniyetler",
@@ -1631,7 +1631,7 @@
       "excerpt": "Hammurabi'nin 282 kanunundan Nebukadnezar'ın dünya harikasına, çivi yazısıyla yazılan ilk geometri tabletten 2025'te çözümlenen Marduk ilahisine: Babil uygarlığının 4.000 yıllık derinliği."
     },
     {
-      "href": "antik-medeniyetler.html",
+      "href": "/antik-medeniyetler",
       "img": "img/medeniyetler.webp",
       "category": "tarih",
       "subcategory": "antik-medeniyetler",
@@ -1640,7 +1640,7 @@
       "excerpt": "Sümerlerden Maya kentlerine ve Batı Roma'ya: Antik toplumların dönüşümünü tek bir çöküş nedenine indirgemeden inceliyoruz."
     },
     {
-      "href": "mamut.html",
+      "href": "/mamut",
       "img": "img/mamut.webp",
       "category": "bilim",
       "subcategory": "bilim-biyoloji-ekoloji",
@@ -1649,7 +1649,7 @@
       "excerpt": "Fil DNA'sıyla ortak genetik miras, bozulan ekosistemdeki kritik rolleri ve Colossal Biosciences'ın 2028 hedefi: mamutları geri getirmenin bilimi, riskleri ve etik soruları."
     },
     {
-      "href": "yapay-zeka.html",
+      "href": "/yapay-zeka",
       "img": "img/yapay.webp",
       "category": "bilim",
       "subcategory": "yapay-zeka",
@@ -1658,7 +1658,7 @@
       "excerpt": "Bugün kullanılan sistemler, gelişmiş olsalar da \"Dar Yapay Zeka\" (Narrow AI) kategorisindedir."
     },
     {
-      "href": "felsefe-dusunce.html",
+      "href": "/felsefe-dusunce",
       "img": "img/sokrates.webp",
       "category": "felsefe",
       "subcategory": "felsefe-filozoflari",
@@ -1667,7 +1667,7 @@
       "excerpt": "Belki de felsefenin en büyük gücü budur: Dünyayı değiştirmeden önce, onu anlamaya çalışmak."
     },
     {
-      "href": "open.html",
+      "href": "/open",
       "img": "img/open.webp",
       "category": "sinema",
       "subcategory": "sinema",
@@ -1676,7 +1676,7 @@
       "excerpt": "Nolan'ın başyapıtı yalnızca bir biyografi değil; bilimin siyaset karşısındaki çaresizliğini anlatan evrensel bir trajedi."
     },
     {
-      "href": "tc-kurulusu.html",
+      "href": "/tc-kurulusu",
       "img": "img/ataturk.webp",
       "category": "tarih",
       "subcategory": "tc-kurulusu",
@@ -1685,7 +1685,7 @@
       "excerpt": "Mondros'tan Lozan'a, Samsun'dan Ankara Meclisi'ne: Atatürk'ün kurtuluş mücadelesi, karşılaştığı güçler ve 29 Ekim 1923'ün tam hikâyesi."
     },
     {
-      "href": "siyasi-tarih.html",
+      "href": "/siyasi-tarih",
       "img": "img/siyasi.webp",
       "category": "tarih",
       "subcategory": "siyasi-tarih",
@@ -1694,7 +1694,7 @@
       "excerpt": "İnsanlık tarihinin en önemli savaşları, devrimleri ve siyasi gelişmeleri üzerine kapsamlı bir analiz."
     },
     {
-      "href": "cortex.html",
+      "href": "/cortex",
       "img": "img/cortex.webp",
       "category": "bilim",
       "subcategory": "beyin-bilimleri",
@@ -1703,7 +1703,7 @@
       "excerpt": "İnsan beyninin düşünme, hafıza, öğrenme, dil ve karar verme gibi karmaşık işlevlerinden sorumlu olan beyin korteksinin yapısını, görevlerini ve insan davranışları üzerindeki etkilerini keşfedin."
     },
     {
-      "href": "hipertimezi.html",
+      "href": "/hipertimezi",
       "img": "img/hipertimezi.webp",
       "category": "bilim",
       "subcategory": "beyin-bilimleri",
@@ -1712,7 +1712,7 @@
       "excerpt": "Bazı insanlar hayatlarının neredeyse her gününü hatırlayabiliyor. Hipertimezi nedir, nedenleri ve şaşırtan etkileri nelerdir?"
     },
     {
-      "href": "evrim.html",
+      "href": "/evrim",
       "img": "img/evrim.webp",
       "category": "bilim",
       "subcategory": "bilim",
@@ -1721,7 +1721,7 @@
       "excerpt": "Canlıların nasıl değiştiğini, türlerin nasıl ortaya çıktığını ve doğal seçilim mekanizmasının yaşamı nasıl şekillendirdiğini keşfedin."
     },
     {
-      "href": "dune.html",
+      "href": "/dune",
       "img": "img/dune.webp",
       "category": "sinema",
       "subcategory": "sinema",
@@ -1730,7 +1730,7 @@
       "excerpt": "Frank Herbert'in 1965'te kaleme aldığı bu roman, bugün neden hâlâ tüm zamanların en büyük bilim kurgu eseri sayılıyor? İktidar ve ekoloji üzerine derin bir okuma."
     },
     {
-      "href": "sineklerin-tanrisi.html",
+      "href": "/sineklerin-tanrisi",
       "img": "img/sinek1.webp",
       "category": "sinema",
       "subcategory": "sinema",
@@ -1739,7 +1739,7 @@
       "excerpt": "William Golding'in başyapıtı; medeniyet ve barbarlık arasındaki ince çizginin felsefi ve sinematik analizi. Mercan adasında mahsur kalan çocukların hikâyesi, insanlığın en eski sorusuna dönüşüyor."
     },
     {
-      "href": "dijital-yalnizlik.html",
+      "href": "/dijital-yalnizlik",
       "img": "img/tek.webp",
       "category": "felsefe",
       "subcategory": "felsefe-temalari",
@@ -1748,7 +1748,7 @@
       "excerpt": "Milyarlarca insanı birbirine bağladığını iddia eden platformlar paradoks biçimde yalnızlık epidemisini körüklüyor mu?"
     },
     {
-      "href": "mantar.html",
+      "href": "/mantar",
       "img": "img/mantar.webp",
       "category": "bilim",
       "subcategory": "bilim-biyoloji-ekoloji",
@@ -1757,7 +1757,7 @@
       "excerpt": "Ağaçlar birbirleriyle nasıl iletişim kuruyor? Mikorizal fungus ağları ormanlardaki bilgi akışını nasıl sağlıyor?"
     },
     {
-      "href": "soul-felsefe.html",
+      "href": "/soul-felsefe",
       "img": "img/soul.webp",
       "category": "felsefe",
       "subcategory": "felsefe-temalari",
@@ -1766,7 +1766,7 @@
       "excerpt": "Soul, bir hedefe ulaşmanın hayatı anlamlı kılmaya yetip yetmediğini Joe Gardner'ın hikâyesiyle sorguluyor."
     },
     {
-      "href": "gezegen.html",
+      "href": "/gezegen",
       "img": "img/gezegen.webp",
       "category": "bilim",
       "subcategory": "bilim",
@@ -1775,7 +1775,7 @@
       "excerpt": "Yıldızlara ne zaman gideceğiz? Öte gezegen bilimi, Breakthrough Starshot ve insanlığın kozmik geleceğine kapsamlı bir bakış."
     },
     {
-      "href": "dinozorlar.html",
+      "href": "/dinozorlar",
       "img": "img/dinozor.webp",
       "category": "doga",
       "subcategory": "doga",
@@ -1784,7 +1784,7 @@
       "excerpt": "T. rex'ten Brachiosaurus'a, Chicxulub çarpmasından kuşların evrimine: 186 milyon yıllık dinozor çağını keşfedin."
     },
     {
-      "href": "okyanuslar.html",
+      "href": "/okyanuslar",
       "img": "img/ocean.webp",
       "category": "doga",
       "subcategory": "doga",
@@ -1793,7 +1793,7 @@
       "excerpt": "Beş büyük okyanus, Mariana Çukuru, hydrothermal kaynaklar, plastik kirliliği ve iklim sistemi üzerindeki kritik rol."
     },
     {
-      "href": "muzik.html",
+      "href": "/muzik",
       "img": "img/muzik.webp",
       "category": "muzik",
       "subcategory": "muzik-turleri",
@@ -1802,7 +1802,7 @@
       "excerpt": "Blues'tan Bossa Nova'ya, Afrobeat'ten K'pop'a: 12 müzik türünün coğrafi kökenleri ve kültürel önemi."
     },
     {
-      "href": "sebze-meyve-evrimi.html",
+      "href": "/sebze-meyve-evrimi",
       "img": "img/sebze.webp",
       "category": "bilim",
       "subcategory": "evrim",
@@ -1811,7 +1811,7 @@
       "excerpt": "Yabani atalardan modern sofralara: doğal seçilim ve insan eli nasıl bugünkü besinlerimizi yarattı?"
     },
     {
-      "href": "sebzeler.html",
+      "href": "/sebzeler",
       "img": "img/sebze2.webp",
       "category": "bilim",
       "subcategory": "evrim",
@@ -1820,7 +1820,7 @@
       "excerpt": "Ispanaktan brokoline, havuçtan patlıcana: yabaniden evcilleşmeye sebze evriminin hikâyesi."
     },
     {
-      "href": "meyveler.html",
+      "href": "/meyveler",
       "img": "img/meyve2.webp",
       "category": "bilim",
       "subcategory": "evrim",
@@ -1829,7 +1829,7 @@
       "excerpt": "Domatesin meyvesi, muzun evcilleşmesi, avakadoya \"yok olan ortak\": meyve evriminin şaşırtıcı stratejileri."
     },
     {
-      "href": "mitoloji-psikoloji.html",
+      "href": "/mitoloji-psikoloji",
       "img": "img/mitoloji.webp",
       "category": "felsefe",
       "subcategory": "psikoloji",
@@ -1838,7 +1838,7 @@
       "excerpt": "Narkissos'tan narsisizme, Oidipus'tan varoluş krizine: antik mitlerin modern psikolojideki yankıları ve Jung'un arketip teorisi."
     },
     {
-      "href": "matrix.html",
+      "href": "/matrix",
       "img": "img/matrix.webp",
       "category": "sinema",
       "subcategory": "sinema-felsefi-incelemeler",
@@ -1847,7 +1847,7 @@
       "excerpt": "Simülasyon Hipotezi, özgür irade paradoksu ve Baudrillard'ın simülakrları: Matrix'in perdesi arkasındaki 2.400 yıllık felsefi soru."
     },
     {
-      "href": "inception.html",
+      "href": "/inception",
       "img": "img/inception.webp",
       "category": "sinema",
       "subcategory": "sinema-felsefi-incelemeler",
@@ -1856,7 +1856,7 @@
       "excerpt": "Dışsal simülasyon mu, içsel rüya mı? İki başyapıtın felsefi haritası ve \"hangisi daha gerçek?\" sorusu."
     },
     {
-      "href": "zamana-karsi-in-time-film-felsefesi.html",
+      "href": "/zamana-karsi-in-time-film-felsefesi",
       "img": "img/in-time-countdown.svg",
       "imageCredit": "Valexirion özgün illüstrasyonu",
       "category": "sinema",
@@ -1866,7 +1866,7 @@
       "excerpt": "In Time'da yaşam süresinin paraya dönüşmesi; emek, sınıf eşitsizliği, ölümlülük ve özgürlük üzerine ne söylüyor?"
     },
     {
-      "href": "distopya.html",
+      "href": "/distopya",
       "img": "img/distopia.webp",
       "category": "sinema",
       "subcategory": "distopya",
@@ -1875,7 +1875,7 @@
       "excerpt": "1984'ten Black Mirror'a: distopik kurgunun psikolojik çekimi ve toplumsal bir ayna olarak işlevi."
     },
     {
-      "href": "blade-runner.html",
+      "href": "/blade-runner",
       "img": "img/blade.webp",
       "imageCredit": "Wilfredor, Hong Kong skyscrapers in a night of typhoon (CC0)",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_skyscrapers_in_a_night_of_typhoon.jpg",
@@ -1887,7 +1887,7 @@
       "excerpt": "Ridley Scott'un distopik Los Angeles'i: sentetik varlıklar, empati ve kimlik üzerine 2.400 yıllık felsefenin sinema perdesi."
     },
     {
-      "href": "biyofili.html",
+      "href": "/biyofili",
       "img": "img/biyofili.webp",
       "category": "doga",
       "subcategory": "doga",
@@ -1896,7 +1896,7 @@
       "excerpt": "Biyofili hipotezi doğayla ilişkimizi nasıl açıklar? Araştırmaların gösterdiklerini, sınırlarını ve kent yaşamındaki karşılığını inceliyoruz."
     },
     {
-      "href": "yapay-zeka-sanat.html",
+      "href": "/yapay-zeka-sanat",
       "img": "img/zeka.webp",
       "category": "teknoloji",
       "subcategory": "yapay-zeka-sanat",
@@ -1905,7 +1905,7 @@
       "excerpt": "DALL-E'den Midjourney'e: yapay zeka üretken sanatın sınırlarını zorluyor mu, yoksa yaratıcılığı yeniden tanımlıyor mu?"
     },
     {
-      "href": "biyomuhendislik.html",
+      "href": "/biyomuhendislik",
       "img": "img/biyomühendis.webp",
       "category": "teknoloji",
       "subcategory": "biyomuhendislik",
@@ -1914,7 +1914,7 @@
       "excerpt": "CRISPR'dan sentetik organlara: gen düzenleme teknolojilerinin etik sınırları ve insanlığın biyolojik geleceği."
     },
     {
-      "href": "dunya-uzerindeki-ulkeler-ve-sosyal-iliskiler.html",
+      "href": "/dunya-uzerindeki-ulkeler-ve-sosyal-iliskiler",
       "img": "img/tarih.webp",
       "category": "bilim",
       "subcategory": "bilim",
@@ -1924,7 +1924,7 @@
       "author": "Valexirion Editör Ekibi"
     },
     {
-      "href": "yapay-zeka-dusunme.html",
+      "href": "/yapay-zeka-dusunme",
       "img": "img/yapay-zeka-dusunme.webp",
       "category": "bilim",
       "subcategory": "beyin-bilimleri",
@@ -1936,7 +1936,7 @@
       "readTime": "7 dk"
     },
     {
-      "href": "tesla-roadster.html",
+      "href": "/tesla-roadster",
       "img": "img/roadster-2017-prototype.webp",
       "category": "teknoloji",
       "subcategory": "elektrikli-araclar",
@@ -1948,7 +1948,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "yanlis-anilar.html",
+      "href": "/yanlis-anilar",
       "img": "img/yanlis-anilar-fotograf.webp",
       "category": "bilim",
       "subcategory": "beyin-bilimleri",
@@ -1960,7 +1960,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "kuantum-bilgisayarlar.html",
+      "href": "/kuantum-bilgisayarlar",
       "img": "img/quantum-system-one.webp",
       "category": "teknoloji",
       "subcategory": "kuantum-hesaplama",
@@ -1972,7 +1972,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "nintendo-switch-2.html",
+      "href": "/nintendo-switch-2",
       "img": "img/nintendo-switch-2.webp",
       "category": "teknoloji",
       "subcategory": "oyun-konsollari",
@@ -1984,7 +1984,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "meta-quest-3.html",
+      "href": "/meta-quest-3",
       "img": "img/meta-quest-3.webp",
       "category": "teknoloji",
       "subcategory": "sanal-gerceklik",
@@ -1996,7 +1996,7 @@
       "readTime": "7 dk"
     },
     {
-      "href": "raspberry-pi-5.html",
+      "href": "/raspberry-pi-5",
       "img": "img/raspberry-pi-5-user.webp",
       "category": "teknoloji",
       "subcategory": "tek-kartli-bilgisayarlar",
@@ -2008,7 +2008,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "sumerler-uygarligi.html",
+      "href": "/sumerler-uygarligi",
       "img": "img/sumerian-proto-writing-tablet.webp",
       "category": "tarih",
       "subcategory": "antik-mezopotamya",
@@ -2020,7 +2020,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "antik-misir-gundelik-yasam.html",
+      "href": "/antik-misir-gundelik-yasam",
       "img": "img/ancient-egypt-harvest-relief.webp",
       "category": "tarih",
       "subcategory": "antik-misir",
@@ -2032,7 +2032,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "mayalar-uygarligi.html",
+      "href": "/mayalar-uygarligi",
       "img": "img/tikal-maya-temple.webp",
       "category": "tarih",
       "subcategory": "mezoamerika",
@@ -2044,7 +2044,7 @@
       "readTime": "9 dk"
     },
     {
-      "href": "atina-demokrasisi.html",
+      "href": "/atina-demokrasisi",
       "img": "img/athens-pnyx-assembly.webp",
       "category": "tarih",
       "subcategory": "antik-yunan",
@@ -2056,7 +2056,7 @@
       "readTime": "8 dk"
     },
     {
-      "href": "dijital-muzik-donusumu.html",
+      "href": "/dijital-muzik-donusumu",
       "img": "img/dijital-muzik-donusumu.webp",
       "category": "muzik",
       "subcategory": "dijital-muzik",
@@ -2070,21 +2070,21 @@
   ],
   "learningPaths": [
     {
-      "href": "matrix.html",
+      "href": "/matrix",
       "img": "img/matrix.webp",
       "eyebrow": "Öğrenme Yolu",
       "title": "Zihin mi, Simülasyon mu? Gerçekliğin Sınırları",
       "desc": "Platon'un mağarasından Matrix'e: gerçekliği sorgulayan 2.400 yıllık bir felsefi yolculuk."
     },
     {
-      "href": "gezegen.html",
+      "href": "/gezegen",
       "img": "img/gezegen.webp",
       "eyebrow": "Öğrenme Yolu",
       "title": "Kozmosun Fısıltısı: Evrenin Sınırlarında Bilim",
       "desc": "Yaşanabilir gezegenlerden kara deliklere: evreni anlama çabamızın bilimsel haritası."
     },
     {
-      "href": "tc-kurulusu.html",
+      "href": "/tc-kurulusu",
       "img": "img/ataturk.webp",
       "imgPosition": "center top",
       "eyebrow": "Öğrenme Yolu",
@@ -2092,63 +2092,63 @@
       "desc": "Bir milletin kuruluşundan büyük devrimlere: tarihi şekillendiren kararlar."
     },
     {
-      "href": "mantar.html",
+      "href": "/mantar",
       "img": "img/mantar.webp",
       "eyebrow": "Öğrenme Yolu",
       "title": "Doğanın Sessiz Bilgeliği: Hayatta Kalmanın Sırları",
       "desc": "Ormanın yer altı ağından okyanusların derinliklerine: doğanın gizli zekâsı."
     },
     {
-      "href": "teknolojik-kesifler-haritasi.html",
+      "href": "/teknolojik-kesifler-haritasi",
       "img": "img/teknolojik-kesifler-haritasi.svg",
       "eyebrow": "Öğrenme Yolu",
       "title": "İnsanlığın Teknoloji Haritası",
       "desc": "Aletlerden internete uzanan fikirleri, ihtiyaçları ve ortak emeği takip edin."
     },
     {
-      "href": "ilk-cag-donemi.html",
+      "href": "/ilk-cag-donemi",
       "img": "img/medeniyetler.webp",
       "eyebrow": "Öğrenme Yolu",
       "title": "İlk Çağ'da Kentler ve İnsanlar",
       "desc": "Mezopotamya'dan Akdeniz'e toplumların gündelik yaşamını ve ortak mirasını keşfedin."
     },
     {
-      "href": "antik-yunan-helen-donemi.html",
+      "href": "/antik-yunan-helen-donemi",
       "img": "img/exekias-amphora-detail.webp",
       "eyebrow": "Öğrenme Yolu",
       "title": "Helen Dünyası: Polisler, Düşünce ve Gündelik Hayat",
       "desc": "Antik Yunan'ın Arkaik ve Klasik çağlarını kentler, düşünce ve gündelik yaşam üzerinden incele."
     },
     {
-      "href": "helenistik-donem.html",
+      "href": "/helenistik-donem",
       "img": "img/hellenistic-grave-relief.webp",
       "eyebrow": "Öğrenme Yolu",
       "title": "Helenistik Dönem: İskender'den Roma'ya",
       "desc": "İskender'in ardından kurulan krallıkları, kültürler arası temasları ve gündelik hayatı izleyin."
     },
     {
-      "href": "orta-cag-donemi.html",
+      "href": "/orta-cag-donemi",
       "img": "img/orta-cag-gundelik-yasam.svg",
       "eyebrow": "Öğrenme Yolu",
       "title": "Orta Çağ: Toprak, Bilgi ve Sofra",
       "desc": "Tarladaki üretimden uzak ticaret yollarına, buluşlardan bölgesel sofra kültürlerine uzanan bir yol."
     },
     {
-      "href": "erken-modern-donem.html",
+      "href": "/erken-modern-donem",
       "img": "img/waldseemuller-map-1507.webp",
       "eyebrow": "Öğrenme Yolu",
       "title": "Erken Modern Dönem: Bağlanan Dünyalar",
       "desc": "Rönesans'tan bilimsel dönüşüme ve küresel karşılaşmalara uzanan değişimleri izle."
     },
     {
-      "href": "sanayi-cagi.html",
+      "href": "/sanayi-cagi",
       "img": "img/spinning-mule-1835.webp",
       "eyebrow": "Öğrenme Yolu",
       "title": "Sanayi Çağı: Makine, Fabrika ve İnsan",
       "desc": "Buhar gücünden seri üretime; emeğin, kentlerin ve enerji kullanımının dönüşümünü izle."
     },
     {
-      "href": "bilgi-ve-dijital-cag.html",
+      "href": "/bilgi-ve-dijital-cag",
       "img": "img/eniac-1946-us-army.webp",
       "eyebrow": "Öğrenme Yolu",
       "title": "Bilgi ve Dijital Çağ: Verinin ve Ağların Dünyası",
@@ -2157,7 +2157,7 @@
   ],
   "recentArticles": [
     {
-      "href": "hayvanlarin-evcillestirilmesi-nerede-ne-zaman.html",
+      "href": "/hayvanlarin-evcillestirilmesi-nerede-ne-zaman",
       "img": "img/hayvan-evcillestirme-surusu.webp",
       "imageCredit": "Zeynel Cebeci · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Goats_%26_Sheep_Flock,_Adana_2016-12-04_01-1.jpg",
@@ -2166,7 +2166,7 @@
       "meta": "27 Kas 2026 · 12 dk"
     },
     {
-      "href": "turkiyede-unesco-doga-alanlari.html",
+      "href": "/turkiyede-unesco-doga-alanlari",
       "img": "img/turkiye-pamukkale-unesco.webp",
       "imageCredit": "Slyronit · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:The_travertine_terraces_of_Pamukkale_4.jpg",
@@ -2175,7 +2175,7 @@
       "meta": "14 Kas 2026 · 9 dk"
     },
     {
-      "href": "sibirya-vahsi-yasam-ekosistemi.html",
+      "href": "/sibirya-vahsi-yasam-ekosistemi",
       "img": "img/sibirya-ergaki.webp",
       "imageCredit": "Vyacheslav Argenberg · CC BY 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ergaki,_Forest_clearing_in_taiga,_Sayan_Mountains,_Siberia,_Russia.jpg",
@@ -2184,7 +2184,7 @@
       "meta": "14 Kas 2026 · 9 dk"
     },
     {
-      "href": "gobeklitepe-kazilar-bize-ne-soyluyor.html",
+      "href": "/gobeklitepe-kazilar-bize-ne-soyluyor",
       "img": "img/gobeklitepe-panorama.webp",
       "imageCredit": "Banu Nazikcan · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Gobeklitepe_Panorama.jpg",
@@ -2193,7 +2193,7 @@
       "meta": "14 Kas 2026 · 11 dk"
     },
     {
-      "href": "misir-piramitleri-nasil-yapildi.html",
+      "href": "/misir-piramitleri-nasil-yapildi",
       "img": "img/great-pyramid-giza.webp",
       "imageCredit": "Diego Delso · CC BY-SA 3.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza,_Giza,_Egypt4.jpg",
@@ -2202,7 +2202,7 @@
       "meta": "14 Kas 2026 · 12 dk"
     },
     {
-      "href": "turkiyede-sehirlesme-1923ten-bugune.html",
+      "href": "/turkiyede-sehirlesme-1923ten-bugune",
       "img": "img/istanbul-bosphorus-cityscape.webp",
       "imageCredit": "Sourabh.biswas003 · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:PXL_20241210_132320110_Istanbul_Cityscape_from_Bosphorus_Strait_Cruise_T%C3%BCrkiye_08.jpg",
@@ -2211,7 +2211,7 @@
       "meta": "13 Kas 2026 · 10 dk"
     },
     {
-      "href": "dunyada-kac-din-var-ulkelerde-inanc-dagilimi.html",
+      "href": "/dunyada-kac-din-var-ulkelerde-inanc-dagilimi",
       "img": "img/dinler-inanclar-dunya.svg",
       "imageCredit": "Özgün veri illüstrasyonu",
       "category": "Dinler ve İnançlar",
@@ -2219,7 +2219,7 @@
       "meta": "13 Kas 2026 · 8 dk"
     },
     {
-      "href": "ipek-yolu-ticaretin-otesinde-fikirler-salginlar-imparatorluklar.html",
+      "href": "/ipek-yolu-ticaretin-otesinde-fikirler-salginlar-imparatorluklar",
       "img": "img/ipek-yolu-mogao-murali.webp",
       "imageCredit": "Mogao Mağarası 220, bilinmeyen sanatçı · Public Domain",
       "category": "İpek Yolu",
@@ -2227,7 +2227,7 @@
       "meta": "13 Kas 2026 · 11 dk"
     },
     {
-      "href": "yeralti-sulari-nereden-gelir-akiferler-beslenme-pinarlari.html",
+      "href": "/yeralti-sulari-nereden-gelir-akiferler-beslenme-pinarlari",
       "img": "img/yeralti-suyu-pinari.webp",
       "imageCredit": "Alan Cressler / USGS · Public Domain",
       "category": "Bilim",
@@ -2235,7 +2235,7 @@
       "meta": "13 Kas 2026 · 9 dk"
     },
     {
-      "href": "dunya-nasil-olustu.html",
+      "href": "/dunya-nasil-olustu",
       "img": "img/hl-tau-protoplanetary-disk.webp",
       "imageCredit": "ALMA (ESO/NAOJ/NRAO) · CC BY 4.0",
       "category": "Bilim",
@@ -2243,7 +2243,7 @@
       "meta": "13 Kas 2026 · 10 dk"
     },
     {
-      "href": "pcr-nedir-nasil-calisir-kullanim-alanlari.html",
+      "href": "/pcr-nedir-nasil-calisir-kullanim-alanlari",
       "img": "img/pcr-thermal-cycler.webp",
       "imageCredit": "Magnus Manske; kontrast: AaronY · Public Domain",
       "category": "Bilim",
@@ -2251,7 +2251,7 @@
       "meta": "13 Kas 2026 · 9 dk"
     },
     {
-      "href": "antibiyotik-direnci-nasil-gelisir.html",
+      "href": "/antibiyotik-direnci-nasil-gelisir",
       "img": "img/antibiyotik-direnci-bakteriler.webp",
       "imageCredit": "Kullanıcı tarafından sağlanan temsili illüstrasyon",
       "category": "Bilim",
@@ -2259,7 +2259,7 @@
       "meta": "13 Kas 2026 · 11 dk"
     },
     {
-      "href": "sel-nasil-olusur-etkileri-sebepleri-sonuclari.html",
+      "href": "/sel-nasil-olusur-etkileri-sebepleri-sonuclari",
       "img": "img/yagmur-taitung.webp",
       "imageCredit": "Tzuhsun Hsu · CC BY-SA 2.0 · Wikimedia Commons",
       "category": "Doğa",
@@ -2267,7 +2267,7 @@
       "meta": "13 Kas 2026 · 12 dk"
     },
     {
-      "href": "kar-nasil-olusur-yagar-iklimi-ve-turleri.html",
+      "href": "/kar-nasil-olusur-yagar-iklimi-ve-turleri",
       "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Snowfall_and_the_view.jpg/1280px-Snowfall_and_the_view.jpg",
       "imageCredit": "Rajyes03 · CC BY-SA 4.0 · Wikimedia Commons",
       "category": "Doğa",
@@ -2275,7 +2275,7 @@
       "meta": "13 Kas 2026 · 8 dk"
     },
     {
-      "href": "yagmur-nasil-olusur-ve-yagar.html",
+      "href": "/yagmur-nasil-olusur-ve-yagar",
       "img": "img/yagmur-taitung.webp",
       "imageCredit": "Tzuhsun Hsu · CC BY-SA 2.0 · Wikimedia Commons",
       "category": "Doğa",
@@ -2283,7 +2283,7 @@
       "meta": "13 Kas 2026 · 7 dk"
     },
     {
-      "href": "turkiye-vahsi-yasam-ekosistemi.html",
+      "href": "/turkiye-vahsi-yasam-ekosistemi",
       "img": "img/turkiye-hurmetci-flamingolar.webp",
       "imageCredit": "Ramazancirakoglu · CC BY-SA 4.0 · Wikimedia Commons",
       "category": "Doğa",
@@ -2291,7 +2291,7 @@
       "meta": "13 Kas 2026 · 8 dk"
     },
     {
-      "href": "internette-bir-adres-yazinca-ne-oluyor.html",
+      "href": "/internette-bir-adres-yazinca-ne-oluyor",
       "img": "img/internette-adres-yazan-kullanici.webp",
       "imageCredit": "Alabama Extension · CC0 · Wikimedia Commons",
       "category": "Web Teknolojileri",
@@ -2299,7 +2299,7 @@
       "meta": "13 Kas 2026 · 7 dk"
     },
     {
-      "href": "depremler-dunyanin-icini-nasil-gosteriyor.html",
+      "href": "/depremler-dunyanin-icini-nasil-gosteriyor",
       "img": "img/san-francisco-depremi-sismogrami.webp",
       "imageCredit": "Introvert · CC BY 2.5 · Wikimedia Commons",
       "category": "Bilim",
@@ -2307,7 +2307,7 @@
       "meta": "13 Kas 2026 · 6 dk"
     },
     {
-      "href": "kuzey-isiklari-nasil-olusuyor.html",
+      "href": "/kuzey-isiklari-nasil-olusuyor",
       "img": "img/kuzey-isiklari-iss.webp",
       "imageCredit": "NASA · ISS072-E-159172",
       "category": "Bilim",
@@ -2315,7 +2315,7 @@
       "meta": "13 Kas 2026 · 7 dk"
     },
     {
-      "href": "zaman-neden-herkes-icin-ayni-akmiyor.html",
+      "href": "/zaman-neden-herkes-icin-ayni-akmiyor",
       "img": "img/parham-house-clock.webp",
       "imageCredit": "Acabashi · CC BY-SA 4.0 · Wikimedia Commons",
       "category": "Felsefe & Bilim",
@@ -2323,7 +2323,7 @@
       "meta": "13 Kas 2026 · 8 dk"
     },
     {
-      "href": "gocmen-kuslar-turkiyede-yollarini-nasil-buluyor.html",
+      "href": "/gocmen-kuslar-turkiyede-yollarini-nasil-buluyor",
       "img": "img/leylekler-istanbul-gocu.webp",
       "imageCredit": "Tema · CC BY-SA 3.0 · Wikimedia Commons",
       "category": "Doğa",
@@ -2331,7 +2331,7 @@
       "meta": "13 Kas 2026 · 10 dk"
     },
     {
-      "href": "internet-okyanuslari-nasil-asiyor.html",
+      "href": "/internet-okyanuslari-nasil-asiyor",
       "img": "img/underwater-cable-seafloor.webp",
       "imageCredit": "Daniel Nichols / U.S. Navy · Kamu malı · Wikimedia Commons",
       "category": "İnternet Altyapısı",
@@ -2339,7 +2339,7 @@
       "meta": "13 Kas 2026 · 9 dk"
     },
     {
-      "href": "caz-muziginin-dogusu-ve-donusumu.html",
+      "href": "/caz-muziginin-dogusu-ve-donusumu",
       "img": "img/caz-muziginin-dogusu.webp",
       "imageCredit": "World-Telegram staff photographer · Kamu malı",
       "category": "Müzik Tarihi",
@@ -2347,7 +2347,7 @@
       "meta": "13 Kas 2026 · 7 dk"
     },
     {
-      "href": "tatli-su-ekosistemleri-tehditler.html",
+      "href": "/tatli-su-ekosistemleri-tehditler",
       "img": "img/tatli-su-ekosistemleri.webp",
       "imageCredit": "See-ming Lee · CC BY 2.0",
       "category": "Doğa",
@@ -2355,7 +2355,7 @@
       "meta": "13 Kas 2026 · 6 dk"
     },
     {
-      "href": "ozgur-irade-ve-sorumluluk.html",
+      "href": "/ozgur-irade-ve-sorumluluk",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/L%27all%C3%A9e_du_Penseur_de_Rodin.JPG/1280px-L%27all%C3%A9e_du_Penseur_de_Rodin.JPG",
       "imageCredit": "Andreal90 · CC BY-SA 3.0",
       "category": "Felsefe",
@@ -2363,7 +2363,7 @@
       "meta": "13 Kas 2026 · 7 dk"
     },
     {
-      "href": "yapay-zeka-etigi.html",
+      "href": "/yapay-zeka-etigi",
       "img": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bristol_robotics_laboratory_%282871380648%29.jpg",
       "imageCredit": "Anders Sandberg · CC BY 2.0",
       "category": "Yapay Zekâ",
@@ -2371,7 +2371,7 @@
       "meta": "13 Kas 2026 · 8 dk"
     },
     {
-      "href": "istilaci-turler-ekosistem.html",
+      "href": "/istilaci-turler-ekosistem",
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dreissena_polymorpha3.jpg",
       "imageCredit": "USGS · Kamu malı",
       "category": "Biyoçeşitlilik",
@@ -2379,7 +2379,7 @@
       "meta": "13 Kas 2026 · 7 dk"
     },
     {
-      "href": "tozlasma-arilar-ekosistem.html",
+      "href": "/tozlasma-arilar-ekosistem",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bee_pollinating_Aquilegia_vulgaris.JPG/1280px-Bee_pollinating_Aquilegia_vulgaris.JPG",
       "imageCredit": "Roo72 · CC BY-SA 3.0",
       "category": "Biyoçeşitlilik",
@@ -2387,7 +2387,7 @@
       "meta": "13 Kas 2026 · 5 dk"
     },
     {
-      "href": "ambient-muzik-sessizlik-mekan-ses.html",
+      "href": "/ambient-muzik-sessizlik-mekan-ses",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Field_Recordist_Marcel_Gnauk_from_Free_To_Use_Sounds_recording_sounds_at_Dettifoss_waterfall_in_Iceland.jpg/1280px-Field_Recordist_Marcel_Gnauk_from_Free_To_Use_Sounds_recording_sounds_at_Dettifoss_waterfall_in_Iceland.jpg",
       "imageCredit": "Free To Use Sounds · CC BY-SA 4.0",
       "category": "Ambient Müzik",
@@ -2395,7 +2395,7 @@
       "meta": "13 Kas 2026 · 4 dk"
     },
     {
-      "href": "turkiyede-modern-muzik.html",
+      "href": "/turkiyede-modern-muzik",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Baglama_Sokak_Muzigi.jpg/1280px-Baglama_Sokak_Muzigi.jpg",
       "imageCredit": "Hidayetgoktas · CC BY-SA 4.0",
       "category": "Müzik Tarihi",
@@ -2403,7 +2403,7 @@
       "meta": "13 Kas 2026 · 5 dk"
     },
     {
-      "href": "turk-sinemasinin-donum-noktalari.html",
+      "href": "/turk-sinemasinin-donum-noktalari",
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Fuat_Uzk%C4%B1nay_%26_Ayastefanos_%28San_Stefano%29.jpg",
       "imageCredit": "Fuat Uzkınay ve Ayastefanos Anıtı · Kamu malı · Wikimedia Commons",
       "category": "Sinema Tarihi",
@@ -2411,7 +2411,7 @@
       "meta": "13 Kas 2026 · 15 dk"
     },
     {
-      "href": "memluk-sultanligi.html",
+      "href": "/memluk-sultanligi",
       "img": "img/memluk-sultanligi-tarih-cizgisi.svg",
       "imageCredit": "Valexirion özgün şematik illüstrasyonu",
       "category": "Memlük Sultanlığı",
@@ -2419,7 +2419,7 @@
       "meta": "13 Kas 2026 · 12 dk"
     },
     {
-      "href": "hacli-seferleri.html",
+      "href": "/hacli-seferleri",
       "img": "img/hacli-seferleri-tarih-cizgisi.svg",
       "imageCredit": "Valexirion özgün şematik illüstrasyonu",
       "category": "Haçlı Seferleri",
@@ -2427,7 +2427,7 @@
       "meta": "13 Kas 2026 · 13 dk"
     },
     {
-      "href": "mogol-imparatorlugu.html",
+      "href": "/mogol-imparatorlugu",
       "img": "img/mogol-imparatorlugu-ag.svg",
       "imageCredit": "Valexirion özgün şematik illüstrasyonu",
       "category": "Moğol İmparatorluğu",
@@ -2435,7 +2435,7 @@
       "meta": "13 Kas 2026 · 12 dk"
     },
     {
-      "href": "islam-dunyasi.html",
+      "href": "/islam-dunyasi",
       "img": "img/islam-dunyasi-ag.svg",
       "imageCredit": "Valexirion özgün şematik illüstrasyonu",
       "category": "İslam Dünyası",
@@ -2443,7 +2443,7 @@
       "meta": "13 Kas 2026 · 12 dk"
     },
     {
-      "href": "gec-antik-cag.html",
+      "href": "/gec-antik-cag",
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Hagia_Sophia_Istanbul_July_2022-2.jpg",
       "imageCredit": "Alvesgaspar · CC BY-SA 4.0",
       "category": "Geç Antik Çağ",
@@ -2451,7 +2451,7 @@
       "meta": "13 Kas 2026 · 11 dk"
     },
     {
-      "href": "roma-cumhuriyeti-ve-imparatorlugu.html",
+      "href": "/roma-cumhuriyeti-ve-imparatorlugu",
       "img": "img/julius-caesar-tusculum.webp",
       "imageCredit": "Marie-Lan Taÿ Pamart · CC BY 4.0",
       "category": "Antik Roma",
@@ -2459,63 +2459,63 @@
       "meta": "13 Kas 2026 · 12 dk"
     },
     {
-      "href": "helenistik-donem.html",
+      "href": "/helenistik-donem",
       "img": "img/hellenistic-grave-relief.webp",
       "category": "Helenistik Dönem",
       "title": "Helenistik Dönem: İskender'den Roma'ya",
       "meta": "13 Kas 2026 · 10 dk"
     },
     {
-      "href": "antik-yunan-helen-donemi.html",
+      "href": "/antik-yunan-helen-donemi",
       "img": "img/exekias-amphora-detail.webp",
       "category": "Antik Yunan",
       "title": "Helen Dünyası: Polisler, Düşünce ve Gündelik Hayat",
       "meta": "13 Kas 2026 · 8 dk"
     },
     {
-      "href": "bilgi-ve-dijital-cag.html",
+      "href": "/bilgi-ve-dijital-cag",
       "img": "img/eniac-1946-us-army.webp",
       "category": "Bilgi ve Dijital Çağ",
       "title": "Bilgi ve Dijital Çağ: Verinin, Ağların ve İnsanların Dünyası",
       "meta": "13 Kas 2026 · 8 dk"
     },
     {
-      "href": "sanayi-cagi.html",
+      "href": "/sanayi-cagi",
       "img": "img/spinning-mule-1835.webp",
       "category": "Sanayi Çağı",
       "title": "Sanayi Çağı: Buhar, Fabrika ve Değişen Hayat",
       "meta": "13 Kas 2026 · 8 dk"
     },
     {
-      "href": "erken-modern-donem.html",
+      "href": "/erken-modern-donem",
       "img": "img/waldseemuller-map-1507.webp",
       "category": "Erken Modern Dönem",
       "title": "Erken Modern Dönem: Rönesans, Reform ve Dünya",
       "meta": "13 Kas 2026 · 10 dk"
     },
     {
-      "href": "orta-cag-donemi.html",
+      "href": "/orta-cag-donemi",
       "img": "img/orta-cag-gundelik-yasam.svg",
       "category": "Orta Çağ",
       "title": "Orta Çağ Nedir? Buluşlar, Beslenme ve Gündelik Yaşam",
       "meta": "13 Kas 2026 · 10 dk"
     },
     {
-      "href": "ilk-cag-donemi.html",
+      "href": "/ilk-cag-donemi",
       "img": "img/medeniyetler.webp",
       "category": "İlk Çağ",
       "title": "İlk Çağ Nedir? Uygarlıklar, Gündelik Yaşam ve Dönüşüm",
       "meta": "13 Kas 2026 · 10 dk"
     },
     {
-      "href": "teknolojik-kesifler-haritasi.html",
+      "href": "/teknolojik-kesifler-haritasi",
       "img": "img/teknolojik-kesifler-haritasi.svg",
       "category": "Teknoloji Tarihi",
       "title": "Teknolojik Keşifler Haritası: Birbirine Bağlanan Fikirler",
       "meta": "13 Kas 2026 · 9 dk"
     },
     {
-      "href": "plastik-atik-ithalati-turkiye.html",
+      "href": "/plastik-atik-ithalati-turkiye",
       "img": "img/waste-bins-turkey.webp",
       "imageCredit": "E4024 · CC BY-SA 4.0",
       "category": "Plastik ve Atık",
@@ -2523,7 +2523,7 @@
       "meta": "12 Kas 2026 · 11 dk"
     },
     {
-      "href": "mustafa-kemal-ataturk.html",
+      "href": "/mustafa-kemal-ataturk",
       "img": "img/mustafa-kemal-ataturk-1930.webp",
       "imageCredit": "SKS News · 1930 · Kamu malı",
       "category": "Atatürk’ün Yaşamı",
@@ -2531,7 +2531,7 @@
       "meta": "12 Kas 2026 · 12 dk"
     },
     {
-      "href": "julius-caesar.html",
+      "href": "/julius-caesar",
       "img": "img/julius-caesar-tusculum.webp",
       "imageCredit": "Marie-Lan Taÿ Pamart · CC BY 4.0",
       "category": "Antik Roma",
@@ -2539,7 +2539,7 @@
       "meta": "12 Kas 2026 · 11 dk"
     },
     {
-      "href": "ferdinand-macellan.html",
+      "href": "/ferdinand-macellan",
       "img": "img/ferdinand-macellan-loc-engraving.webp",
       "imageCredit": "Library of Congress · 1886 gravürü · Kamu malı",
       "category": "Keşifler Tarihi",
@@ -2547,14 +2547,14 @@
       "meta": "12 Kas 2026 · 10 dk"
     },
     {
-      "href": "dunyanin-ilk-devleti-nerede-kuruldu.html",
+      "href": "/dunyanin-ilk-devleti-nerede-kuruldu",
       "img": "img/sumerian-proto-writing-tablet.webp",
       "category": "Antik Mezopotamya",
       "title": "Dünyada İlk Devlet Hangisiydi? Uruk ve Mısır",
       "meta": "11 Kas 2026 · 9 dk"
     },
     {
-      "href": "progressive-house.html",
+      "href": "/progressive-house",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/DJ_Sasha_%28Arenele_Romane%2C_Bucharest%2C_2006%29.jpg/960px-DJ_Sasha_%28Arenele_Romane%2C_Bucharest%2C_2006%29.jpg",
       "imageCredit": "Barbu Cristian · CC BY 2.5",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:DJ%20Sasha%20%28Arenele%20Romane%2C%20Bucharest%2C%202006%29.jpg",
@@ -2564,7 +2564,7 @@
       "meta": "11 Kas 2026 · 11 dk"
     },
     {
-      "href": "deep-house.html",
+      "href": "/deep-house",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/DFC_5183_Hands-on_mixing_a_DJ_tweaks_levels_and_cues_glowing_controls_on_a_Pioneer_DJ_mixer_under_red_club_lights.jpg/960px-DFC_5183_Hands-on_mixing_a_DJ_tweaks_levels_and_cues_glowing_controls_on_a_Pioneer_DJ_mixer_under_red_club_lights.jpg",
       "imageCredit": "PattayaPatrol · CC BY-SA 4.0",
       "category": "Müzik",
@@ -2572,7 +2572,7 @@
       "meta": "11 Kas 2026 · 10 dk"
     },
     {
-      "href": "trance-muzigi.html",
+      "href": "/trance-muzigi",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Armin_van_Buuren%2C_November_2025.jpg/1280px-Armin_van_Buuren%2C_November_2025.jpg",
       "imageCredit": "Web Summit / Sam Barnes / Sportsfile · CC BY 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Armin%20van%20Buuren%2C%20November%202025.jpg",
@@ -2582,14 +2582,14 @@
       "meta": "11 Kas 2026 · 12 dk"
     },
     {
-      "href": "turkiye-doga-afetleri.html",
+      "href": "/turkiye-doga-afetleri",
       "img": "img/hatay-depremi-hastane.webp",
       "category": "Afet Tarihi",
       "title": "Türkiye’de Büyük Afetler: Depremler, Seller ve Yangınlar",
       "meta": "11 Kas 2026 · 10 dk"
     },
     {
-      "href": "stoacilik.html",
+      "href": "/stoacilik",
       "img": "img/stoacilik-socrates.webp",
       "imageCredit": "DIMSFIKAS / Eugenio Hansen, OFS · CC BY-SA 3.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Socrates_by_Leonidas_Drosis,_Athens_-_Academy_of_Athens-corte.JPG",
@@ -2599,21 +2599,21 @@
       "meta": "11 Kas 2026 · 10 dk"
     },
     {
-      "href": "sosyal-medya-algoritmalari.html",
+      "href": "/sosyal-medya-algoritmalari",
       "img": "img/social-media-app-icons-phone.webp",
       "category": "Dijital Kültür",
       "title": "Sosyal Medya Algoritmaları Nasıl Çalışır?",
       "meta": "11 Kas 2026 · 11 dk"
     },
     {
-      "href": "instagram-tarihi.html",
+      "href": "/instagram-tarihi",
       "img": "img/kevin-systrom-2018.webp",
       "category": "Dijital Kültür",
       "title": "Instagram’ın Tarihi: Kim Kurdu, Nasıl Büyüdü?",
       "meta": "11 Kas 2026 · 12 dk"
     },
     {
-      "href": "hititlerden-urartulara-anadolu.html",
+      "href": "/hititlerden-urartulara-anadolu",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Lion_Gate%2C_Hattusa_13_%28cropped%29.jpg/1280px-Lion_Gate%2C_Hattusa_13_%28cropped%29.jpg",
       "imageCredit": "Carole Raddato · CC BY-SA 2.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Lion%20Gate%2C%20Hattusa%2013%20%28cropped%29.jpg",
@@ -2623,7 +2623,7 @@
       "meta": "11 Kas 2026 · 10 dk"
     },
     {
-      "href": "dunya-felsefesi-gelenekler.html",
+      "href": "/dunya-felsefesi-gelenekler",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Temple_12_-_Nalanda_Mahavihara_%2817%29.jpg",
       "imageCredit": "Sumit Surai · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Temple%2012%20-%20Nalanda%20Mahavihara%20%2817%29.jpg",
@@ -2633,7 +2633,7 @@
       "meta": "11 Kas 2026 · 10 dk"
     },
     {
-      "href": "dunya-muzik-tarihi.html",
+      "href": "/dunya-muzik-tarihi",
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Baline_Gamelan_of_Indonesia_-_Ugal.jpg",
       "imageCredit": "Culturehistory · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Baline%20Gamelan%20of%20Indonesia%20-%20Ugal.jpg",
@@ -2643,7 +2643,7 @@
       "meta": "11 Kas 2026 · 10 dk"
     },
     {
-      "href": "roma-bizans-anadolu-konstantinopolis.html",
+      "href": "/roma-bizans-anadolu-konstantinopolis",
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ephesus_-_Celsus_Library.jpg",
       "imageCredit": "Bernard Gagnon · CC BY-SA 3.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ephesus%20-%20Celsus%20Library.jpg",
@@ -2653,21 +2653,21 @@
       "meta": "11 Kas 2026 · 10 dk"
     },
     {
-      "href": "selcukludan-osmanliya-anadolu.html",
+      "href": "/selcukludan-osmanliya-anadolu",
       "img": "img/anatolian-beyliks-1300.webp",
       "category": "Anadolu Tarihi",
       "title": "Selçuklu’dan Osmanlı’ya Anadolu: Beylikler ve Değişen Güç Dengeleri",
       "meta": "11 Kas 2026 · 10 dk"
     },
     {
-      "href": "ilk-sehirlesme-nasil-basladi.html",
+      "href": "/ilk-sehirlesme-nasil-basladi",
       "img": "img/sumerian-proto-writing-tablet.webp",
       "category": "İlk Şehirler",
       "title": "İlk Şehirleşme Nasıl Başladı? Tarım, Ticaret ve Para",
       "meta": "11 Kas 2026 · 9 dk"
     },
     {
-      "href": "arabanin-icadi.html",
+      "href": "/arabanin-icadi",
       "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Benz_Patent_Motorwagen_1886.jpg/1280px-Benz_Patent_Motorwagen_1886.jpg",
       "imageCredit": "Stas Kozlovskiy · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Benz%20Patent%20Motorwagen%201886.jpg",
@@ -2677,7 +2677,7 @@
       "meta": "11 Kas 2026 · 9 dk"
     },
     {
-      "href": "turkiyenin-2024-arkeolojik-kesifleri.html",
+      "href": "/turkiyenin-2024-arkeolojik-kesifleri",
       "img": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_02.jpg",
       "imageCredit": "Murat Özsoy 1958 · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk%2C%207400%20BC%2C%20Konya%2C%20Turkey%20-%20UNESCO%20World%20Heritage%20Site%2C%2002.jpg",
@@ -2687,7 +2687,7 @@
       "meta": "11 Kas 2026 · 8 dk"
     },
     {
-      "href": "zerzevan-kalesi-turizm.html",
+      "href": "/zerzevan-kalesi-turizm",
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/88/Zerzevan_Kalesi_-_VOA_01.jpg",
       "imageCredit": "mahmut Bozarslan · Kamu malı",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Zerzevan%20Kalesi%20-%20VOA%2001.jpg",
@@ -2696,7 +2696,7 @@
       "meta": "11 Kas 2026 · 6 dk"
     },
     {
-      "href": "cin-hibrit-nukleer-santral.html",
+      "href": "/cin-hibrit-nukleer-santral",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Cooling_towers_of_a_nuclear_power_plant.jpg/1280px-Cooling_towers_of_a_nuclear_power_plant.jpg",
       "imageCredit": "Vsatinet · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cooling_towers_of_a_nuclear_power_plant.jpg",
@@ -2706,7 +2706,7 @@
       "meta": "11 Kas 2026 · 4 dk"
     },
     {
-      "href": "teknoloji-dunyasinda-yeni-sicramalar.html",
+      "href": "/teknoloji-dunyasinda-yeni-sicramalar",
       "img": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&h=750&q=85",
       "imageCredit": "Unsplash · Unsplash License (atıf zorunlu değil)",
       "imageCreditUrl": "https://unsplash.com/license",
@@ -2716,7 +2716,7 @@
       "meta": "11 Kas 2026 · 5 dk"
     },
     {
-      "href": "tarihi-temel-teknoloji-icatlari.html",
+      "href": "/tarihi-temel-teknoloji-icatlari",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Early_writing_tablet_recording_the_allocation_of_beer.jpg",
       "imageCredit": "BabelStone · CC BY-SA 3.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Early%20writing%20tablet%20recording%20the%20allocation%20of%20beer.jpg",
@@ -2726,7 +2726,7 @@
       "meta": "11 Kas 2026 · 9 dk"
     },
     {
-      "href": "turkiyede-vahsi-hayvanlar.html",
+      "href": "/turkiyede-vahsi-hayvanlar",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Savsatkarag%C3%B6l.jpg/960px-Savsatkarag%C3%B6l.jpg",
       "imageCredit": "Ömerali Şenakaylı · CC BY-SA 4.0",
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Savsatkarag%C3%B6l.jpg",
@@ -2736,251 +2736,251 @@
       "meta": "11 Kas 2026 · 8 dk"
     },
     {
-      "href": "venus-neden-en-sicak-gezegen.html",
+      "href": "/venus-neden-en-sicak-gezegen",
       "img": "img/merkur-venus-gunes-karsilastirmasi.webp",
       "category": "Astronomi",
       "title": "Merkür Güneş’e Daha Yakın, Peki Neden Venüs Daha Sıcak?",
       "meta": "10 Kas 2026 · 5 dk"
     },
     {
-      "href": "osmanli-kurulus-donemi.html",
+      "href": "/osmanli-kurulus-donemi",
       "img": "img/anatolian-beyliks-1300.webp",
       "category": "Osmanlı Tarihi",
       "title": "Osmanlı Beyliği Nasıl Kuruldu? Osman Gazi'den Orhan Gazi'ye",
       "meta": "8 Kas 2026 · 7 dk"
     },
     {
-      "href": "mezopotamya-tarih.html",
+      "href": "/mezopotamya-tarih",
       "img": "img/ziggurat-of-ur.webp",
       "category": "Antik Mezopotamya",
       "title": "Mezopotamya Uygarlıkları: Sümer’den Babil ve Asur’a",
       "meta": "8 Kas 2026 · 12 dk"
     },
     {
-      "href": "ilk-filozoflar-iyonya.html",
+      "href": "/ilk-filozoflar-iyonya",
       "img": "img/miletus-theatre-philosophy.webp",
       "category": "Felsefe",
       "title": "İlk Filozoflar Nerede Ortaya Çıktı? İyonya’dan Şüpheciliğe",
       "meta": "8 Kas 2026 · 10 dk"
     },
     {
-      "href": "karanlik-caglar.html",
+      "href": "/karanlik-caglar",
       "img": "img/sutton-hoo-helmet.webp",
       "category": "Tarih",
       "title": "Karanlık Çağlar: Gerçekten Karanlık mıydı?",
       "meta": "8 Kas 2026 · 9 dk"
     },
     {
-      "href": "cyberpunk-cyber-city-muzik.html",
+      "href": "/cyberpunk-cyber-city-muzik",
       "img": "img/bladerunner1.webp",
       "category": "Müzik",
       "title": "Geleceğin Sesi: Cyberpunk Müziği, Daniel Deluxe ve Darksynth",
       "meta": "8 Kas 2026 · 8 dk"
     },
     {
-      "href": "e-mantra-dreaming-cooper.html",
+      "href": "/e-mantra-dreaming-cooper",
       "img": "img/kozmos.webp",
       "category": "Müzik",
       "title": "E-Mantra ve Dreaming Cooper: Uzay Atmosferi ve Zihinsel Yolculuk",
       "meta": "8 Kas 2026 · 8 dk"
     },
     {
-      "href": "dijital-muzik-donusumu.html",
+      "href": "/dijital-muzik-donusumu",
       "img": "img/dijital-muzik-donusumu.webp",
       "category": "Müzik",
       "title": "Dijital Müzik Nasıl Değişti? Kasetten Akış Platformlarına",
       "meta": "8 Kas 2026 · 8 dk"
     },
     {
-      "href": "atina-demokrasisi.html",
+      "href": "/atina-demokrasisi",
       "img": "img/athens-pnyx-assembly.webp",
       "category": "Antik Yunan",
       "title": "Atina Demokrasisi: Halk Kimdi, Kimler Dışarıda Kaldı?",
       "meta": "8 Kas 2026 · 8 dk"
     },
     {
-      "href": "mayalar-uygarligi.html",
+      "href": "/mayalar-uygarligi",
       "img": "img/tikal-maya-temple.webp",
       "category": "Mezoamerika",
       "title": "Mayalar: Kentler, Yazı ve Süregelen Bir Kültür",
       "meta": "8 Kas 2026 · 9 dk"
     },
     {
-      "href": "antik-misir-gundelik-yasam.html",
+      "href": "/antik-misir-gundelik-yasam",
       "img": "img/ancient-egypt-harvest-relief.webp",
       "category": "Antik Mısır",
       "title": "Antik Mısır'da Gündelik Yaşam: Nil, İşçiler ve Piramitler",
       "meta": "8 Kas 2026 · 8 dk"
     },
     {
-      "href": "sumerler-uygarligi.html",
+      "href": "/sumerler-uygarligi",
       "img": "img/sumerian-proto-writing-tablet.webp",
       "category": "Antik Mezopotamya",
       "title": "Sümerler: İlk Kentlerden Yazılı Kültüre",
       "meta": "8 Kas 2026 · 9 dk"
     },
     {
-      "href": "raspberry-pi-5.html",
+      "href": "/raspberry-pi-5",
       "img": "img/raspberry-pi-5-user.webp",
       "category": "Tek Kartlı Bilgisayarlar",
       "title": "Raspberry Pi 5 Nedir? Küçük Bilgisayarla Neler Yapılır?",
       "meta": "8 Kas 2026 · 8 dk"
     },
     {
-      "href": "meta-quest-3.html",
+      "href": "/meta-quest-3",
       "img": "img/meta-quest-3.webp",
       "category": "Sanal Gerçeklik",
       "title": "Meta Quest 3 Nedir? VR ve Karma Gerçeklik Rehberi",
       "meta": "8 Kas 2026 · 7 dk"
     },
     {
-      "href": "nintendo-switch-2.html",
+      "href": "/nintendo-switch-2",
       "img": "img/nintendo-switch-2.webp",
       "category": "Oyun Konsolları",
       "title": "Nintendo Switch 2: Gerçekten Yükseltmeye Değer mi?",
       "meta": "8 Kas 2026 · 8 dk"
     },
     {
-      "href": "kuantum-bilgisayarlar.html",
+      "href": "/kuantum-bilgisayarlar",
       "img": "img/quantum-system-one.webp",
       "category": "Kuantum Hesaplama",
       "title": "Kuantum Bilgisayarlar Gerçekten Neyi Değiştirebilir?",
       "meta": "8 Kas 2026 · 9 dk"
     },
     {
-      "href": "yanlis-anilar.html",
+      "href": "/yanlis-anilar",
       "img": "img/yanlis-anilar-fotograf.webp",
       "category": "Psikoloji",
       "title": "Yanlış Anılar Nasıl Oluşuyor? Hafıza, Telkin ve Kanıtlar",
       "meta": "8 Kas 2026 · 8 dk"
     },
     {
-      "href": "tesla-roadster.html",
+      "href": "/tesla-roadster",
       "img": "img/roadster-2017-prototype.webp",
       "category": "Elektrikli Araçlar",
       "title": "Tesla Roadster: Uçan Otomobil mi, Gösteri Prototipi mi?",
       "meta": "8 Kas 2026 · 8 dk"
     },
     {
-      "href": "yapay-zeka-dusunme.html",
+      "href": "/yapay-zeka-dusunme",
       "img": "img/yapay-zeka-dusunme.webp",
       "category": "Bilişsel Bilim",
       "title": "Yapay Zekâ ile Düşünmek: Bilişsel Destek mi, Zihinsel Kestirme mi?",
       "meta": "8 Kas 2026 · 7 dk"
     },
     {
-      "href": "toprak-cesitleri-ve-iklim-kusaklarina-gore-cografi-dagilimi.html",
+      "href": "/toprak-cesitleri-ve-iklim-kusaklarina-gore-cografi-dagilimi",
       "img": "img/toprak2.webp",
       "category": "Yer Bilimleri",
       "title": "Toprak çeşitleri ve iklim kuşaklarına göre coğrafi dağılımı",
       "meta": "29 Eki 2026 · 6 dk"
     },
     {
-      "href": "uzaydaki-gazlar-ve-plazma-dalgalari.html",
+      "href": "/uzaydaki-gazlar-ve-plazma-dalgalari",
       "img": "img/kozmos.webp",
       "category": "Astrofizik",
       "title": "Uzaydaki Gazlar ve Dalgalar: Boşluğun İçindeki Hareket",
       "meta": "29 Eki 2026 · 7 dk"
     },
     {
-      "href": "favori-belgeseller-listesi.html",
+      "href": "/favori-belgeseller-listesi",
       "img": "img/savage-kingdom.webp",
       "category": "Belgesel",
       "title": "10 Belgesel: Editörün Favori Listesi"
     },
     {
-      "href": "kara-delikler.html",
+      "href": "/kara-delikler",
       "img": "img/stephen.webp",
       "category": "Astrofizik",
       "title": "Kara Delikler: Evrenin En Gizemli Nesneleri — Hawking Işıması, Türler ve Galaksi Evrimi",
       "meta": "6 Tem 2026 · 20 dk"
     },
     {
-      "href": "yagmur-mutluluk.html",
+      "href": "/yagmur-mutluluk",
       "img": "img/yağmur1.webp",
       "category": "Bilim",
       "title": "Yağmur Yağdığında Neden Mutlu Hissederiz?"
     },
     {
-      "href": "toprak-verimliligi-evrimi.html",
+      "href": "/toprak-verimliligi-evrimi",
       "img": "img/toprak1.webp",
       "category": "Doğa",
       "title": "Toprağın Evrimi ve Verimliliği: Ayaklarımızın Altındaki Sessiz Fabrika"
     },
     {
-      "href": "antarktika-buzullari-yasam-gelecegi.html",
+      "href": "/antarktika-buzullari-yasam-gelecegi",
       "img": "img/antarktika.webp",
       "category": "Doğa",
       "title": "Antarktika Buzulları: Yaşam, Avcılık Yasakları ve Erirse Ne Olur?"
     },
     {
-      "href": "transhumanizm-insan-robot-gelecegi.html",
+      "href": "/transhumanizm-insan-robot-gelecegi",
       "img": "img/transhumanizm1.webp",
       "category": "Teknoloji",
       "title": "Transhümanizm: İnsan ve Robot İlişkisi Gelecekte Nasıl Olacak?"
     },
     {
-      "href": "ucretsiz-tasarim-siteleri.html",
+      "href": "/ucretsiz-tasarim-siteleri",
       "img": "img/tasarim.webp",
       "category": "Teknoloji",
       "title": "En Çok Puan ve Beğeni Alan Ücretsiz Online Tasarım Siteleri (2026)"
     },
     {
-      "href": "mevsimler.html",
+      "href": "/mevsimler",
       "img": "img/mevsimler.webp",
       "category": "Doğa Bilimleri",
       "title": "Türkiye'de Mevsimler: Geçişleri, Bölgesel Farkları ve Güncel Etkileri"
     },
     {
-      "href": "kopekler.html",
+      "href": "/kopekler",
       "img": "img/kopek.webp",
       "category": "Doğa & Evrim",
       "title": "Köpekler: İnsanlığın En Eski Dostu — Evrim, Evcilleşme ve 400+ Irk"
     },
     {
-      "href": "bulutlar-yagmur-okyanus.html",
+      "href": "/bulutlar-yagmur-okyanus",
       "img": "img/bulut.webp",
       "category": "Doğa",
       "title": "Bulutlar, Yağmur ve Okyanus: Dünyanın Büyük Su Makinesi"
     },
     {
-      "href": "kedigiller.html",
+      "href": "/kedigiller",
       "img": "img/cita.webp",
       "category": "Doğa",
       "title": "Kedigiller: 25 Milyon Yıllık Avcının Evrimi — Aslanlar, Kaplanlar ve 41 Tür"
     },
     {
-      "href": "volkanlar.html",
+      "href": "/volkanlar",
       "img": "img/volkan.webp",
       "category": "Doğa Bilimleri",
       "title": "Volkanlar: Dünya'nın Ateşli Kalbi"
     },
     {
-      "href": "babil.html",
+      "href": "/babil",
       "img": "img/babil.webp",
       "category": "Antik Medeniyetler",
       "title": "Babil: İnsanlığın Altın Şehri — Hukuk, Astronomi ve Asma Bahçeler"
     },
     {
-      "href": "mamut.html",
+      "href": "/mamut",
       "img": "img/mamut.webp",
       "category": "Doğa Bilimleri",
       "title": "Mamutlar Geri mi Dönüyor? Nesli Tükenmiş Devin Yeniden Doğuşu"
     },
     {
-      "href": "mitoloji-psikoloji.html",
+      "href": "/mitoloji-psikoloji",
       "img": "img/psikoloji.webp",
       "category": "Felsefe",
       "title": "Tanrıların Gölgesinde Bilinç: Mitoloji ve Modern Psikoloji"
     },
     {
-      "href": "inception.html",
+      "href": "/inception",
       "img": "img/inception.webp",
       "category": "Sinema & Felsefe",
       "title": "Gerçeklikten Rüya'ya: Matrix ve Inception ile Zihni Sorgulamak"
     },
     {
-      "href": "zamana-karsi-in-time-film-felsefesi.html",
+      "href": "/zamana-karsi-in-time-film-felsefesi",
       "img": "img/in-time-countdown.svg",
       "imageCredit": "Valexirion özgün illüstrasyonu",
       "category": "Sinema & Felsefe",
@@ -2988,19 +2988,19 @@
       "meta": "11 Kas 2026 · 9 dk"
     },
     {
-      "href": "blade-runner.html",
+      "href": "/blade-runner",
       "img": "img/blade.webp",
       "category": "Sinema & Kimlik",
       "title": "Blade Runner ve \"İnsan Olmak\" Sorusu"
     },
     {
-      "href": "yapay-zeka-sanat.html",
+      "href": "/yapay-zeka-sanat",
       "img": "img/zeka.webp",
       "category": "Teknoloji",
       "title": "Makineler Rüya Görebilir Mi? Yapay Zeka ve Sanat"
     },
     {
-      "href": "biyofili.html",
+      "href": "/biyofili",
       "img": "img/biyofili.webp",
       "category": "Doğa",
       "title": "Biyofili: Doğayla Kurduğumuz Bağ"

@@ -304,7 +304,7 @@ function addConceptGuideReferences(pageKey) {
   concepts.forEach(function (concept, index) {
     if (index > 0) reference.appendChild(document.createTextNode(' · '));
     var link = document.createElement('a');
-    link.href = 'kavram-rehberi.html#concept-' + concept.id;
+    link.href = '/kavram-rehberi#concept-' + concept.id;
     link.textContent = concept.label;
     reference.appendChild(link);
   });
@@ -323,7 +323,9 @@ document.addEventListener('DOMContentLoaded', function () {
     console.warn('[Valexirion] Could not clear old reading data:', error);
   }
 
-  var pageKey = location.pathname.split('/').pop() || 'index.html';
+  var pageKey = (location.pathname.split('/').pop() || 'index').replace(/\/+$/, '');
+  if (!pageKey) pageKey = 'index';
+  pageKey = pageKey.replace(/\.html$/i, '') + '.html';
   addConceptGuideReferences(pageKey);
   if (!qs('.article-hero-img') && !qs('.article-content img') && !qs('article img') && !qs('main img')) return;
 
