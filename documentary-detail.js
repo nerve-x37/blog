@@ -1,6 +1,8 @@
 (function () {
   var content = document.querySelector('.article-content');
-  var filename = decodeURIComponent(window.location.pathname.split('/').pop() || '');
+  var filename = decodeURIComponent(window.location.pathname.split('/').pop() || '')
+    .replace(/\.html$/i, '');
+  var pageKey = filename + '.html';
   if (!content || !filename || document.body.getAttribute('data-page-category') !== 'belgesel') return;
 
   var metadata = {
@@ -39,7 +41,11 @@
     })
     .then(function (data) {
       var article = (data.articles || []).find(function (item) {
-        return item.category === 'belgesel' && item.href === filename;
+        if (!item || item.category !== 'belgesel' || typeof item.href !== 'string') return false;
+        var path = item.href.split(/[?#]/)[0].replace(/\/+$/, '');
+        var articleFilename = decodeURIComponent(path.split('/').pop() || '')
+          .replace(/\.html$/i, '');
+        return articleFilename === filename;
       });
       if (!article) throw new Error('Belgesel kaydı bulunamadı: ' + filename);
 
@@ -56,7 +62,7 @@
       ratingNote.className = 'documentary-rating-note';
       ratingNote.textContent = 'IMDb puanı izleyici oylarının ortalamasıdır; zamanla değişebilir ve tek başına bir kalite ölçütü değildir.';
 
-      var info = metadata[article.href] || {};
+      var info = metadata[pageKey] || {};
       var infoHeading = document.createElement('h2');
       infoHeading.textContent = 'Yapım Bilgileri';
 

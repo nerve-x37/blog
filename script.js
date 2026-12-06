@@ -215,7 +215,15 @@ document.addEventListener('DOMContentLoaded', function () {
 
 function addArticleImageCredit(data, pageKey) {
   if (!data || !Array.isArray(data.articles)) return;
-  var article = data.articles.find(function (item) { return item && item.href === pageKey; });
+  var pageSlug = pageKey.replace(/\.html$/i, '').toLowerCase();
+  var article = data.articles.find(function (item) {
+    if (!item || typeof item.href !== 'string') return false;
+    var path = item.href.split(/[?#]/)[0].replace(/\/+$/, '');
+    var articleSlug = decodeURIComponent(path.split('/').pop() || '')
+      .replace(/\.html$/i, '')
+      .toLowerCase();
+    return articleSlug === pageSlug;
+  });
   if (!article || !article.imageCredit) return;
 
   var hero = qs('.article-hero-img');
