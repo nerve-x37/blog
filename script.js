@@ -1238,3 +1238,54 @@ document.addEventListener('DOMContentLoaded', function () {
   };
   document.head.appendChild(badgeScript);
 }());
+
+// E-posta bağlantıları işletim sistemindeki posta uygulamasını açmak yerine adresi kopyalar.
+(function () {
+  var toast;
+
+  function showCopyToast(message, isError) {
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.setAttribute('role', 'status');
+      toast.setAttribute('aria-live', 'polite');
+      toast.style.cssText =
+        'position:fixed;left:50%;bottom:1.25rem;z-index:10000;transform:translateX(-50%);' +
+        'max-width:calc(100vw - 2rem);padding:.75rem 1rem;border-radius:.5rem;' +
+        'background:#1c1c1e;color:#fff;font:600 .875rem Inter,Arial,sans-serif;' +
+        'box-shadow:0 8px 30px rgba(0,0,0,.25);pointer-events:none;';
+      document.body.appendChild(toast);
+    }
+    toast.textContent = message;
+    toast.style.background = isError ? '#b91c1c' : '#1c1c1e';
+    window.clearTimeout(toast._timer);
+    toast._timer = window.setTimeout(function () {
+      toast.remove();
+      toast = null;
+    }, 2600);
+  }
+
+  async function copyEmail(email) {
+    try {
+      await navigator.clipboard.writeText(email);
+      showCopyToast('E-posta adresi kopyalandı');
+    } catch (error) {
+      var input = document.createElement('textarea');
+      input.value = email;
+      input.setAttribute('readonly', '');
+      input.style.position = 'fixed';
+      input.style.opacity = '0';
+      document.body.appendChild(input);
+      input.select();
+      var copied = document.execCommand('copy');
+      input.remove();
+      showCopyToast(copied ? 'E-posta adresi kopyalandı' : 'Adres kopyalanamadı: ' + email, !copied);
+    }
+  }
+
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('[data-copy-email]');
+    if (!link) return;
+    event.preventDefault();
+    copyEmail(link.getAttribute('data-copy-email'));
+  });
+}());
