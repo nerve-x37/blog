@@ -132,13 +132,13 @@
     box.innerHTML =
       '<div class="vx-consent-card">' +
         '<p class="vx-consent-title">Gizlilik tercihleri</p>' +
-        '<p class="vx-consent-desc">Google Fonts, harici görseller ve gömülü videolar yalnızca izin verirseniz ilgili kaynaklardan yüklenir; ' +
-        'bu kaynaklar IP adresinizi ve tarayıcı bağlantı bilgilerinizi alabilir. Tercihinizi istediğiniz zaman değiştirebilirsiniz; ' +
+        '<p class="vx-consent-desc">Google Fonts ve harici görseller yalnızca izin verirseniz yüklenir. YouTube videoları sayfaya gömülmez; ' +
+        'bağlantıya tıklarsanız YouTube yeni sekmede açılır ve bağlantı bilgilerinizi alabilir. Tercihinizi istediğiniz zaman değiştirebilirsiniz; ' +
         'seçiminiz 12 ay saklanır. <a href="cerez-politikasi.html">Çerez Politikası</a> · ' +
         '<a href="gizlilik-politikasi.html">Gizlilik Politikası</a></p>' +
         '<div class="vx-consent-options">' +
           '<label class="vx-consent-option"><input id="vx-ads-consent" type="checkbox"> Google AdSense reklam çerezlerine izin ver</label>' +
-          '<label class="vx-consent-option"><input id="vx-media-consent" type="checkbox"> Google Fonts, harici görsel ve videoları yükle</label>' +
+          '<label class="vx-consent-option"><input id="vx-media-consent" type="checkbox"> Google Fonts ve harici görselleri yükle</label>' +
         '</div>' +
         '<div class="vx-consent-actions">' +
           '<button type="button" class="vx-consent-btn" data-c="reject">Tümünü reddet</button>' +
@@ -185,24 +185,21 @@
       '[data-external-src], [data-external-srcset], [data-external-poster]'
     );
     deferred.forEach(function (element) {
+      if (element.matches('iframe[data-external-src]')) return;
       ['src', 'srcset', 'poster'].forEach(function (attribute) {
         var source = element.getAttribute('data-external-' + attribute);
         if (source && element.getAttribute(attribute) !== source) element.setAttribute(attribute, source);
       });
     });
-    loadExternalVideos();
+    keepVideosAsLinks();
     window.valexirionExternalImagesAllowed = true;
     dispatchMediaConsent(true);
   }
 
-  function loadExternalVideos() {
+  function keepVideosAsLinks() {
     document.querySelectorAll('iframe[data-external-src]').forEach(function (iframe) {
-      var source = iframe.getAttribute('data-external-src');
-      if (source && iframe.getAttribute('src') !== source) iframe.setAttribute('src', source);
-      iframe.hidden = false;
-      var container = iframe.parentNode;
-      var preview = container && container.querySelector('.vx-video-preview');
-      if (preview) preview.remove();
+      iframe.removeAttribute('src');
+      iframe.hidden = true;
     });
   }
 
@@ -215,10 +212,17 @@
 
       var preview = document.createElement('a');
       preview.className = 'vx-video-preview';
-      preview.href = 'https://www.youtube.com/watch?v=' + videoId[1];
+      var sourceUrl = new URL(source, location.href);
+      var watchUrl = new URL('https://www.youtube.com/watch');
+      watchUrl.searchParams.set('v', videoId[1]);
+      ['cc_load_policy', 'cc_lang_pref', 'hl'].forEach(function (parameter) {
+        var value = sourceUrl.searchParams.get(parameter);
+        if (value) watchUrl.searchParams.set(parameter, value);
+      });
+      preview.href = watchUrl.toString();
       preview.target = '_blank';
       preview.rel = 'noopener noreferrer';
-      preview.setAttribute('aria-label', 'Fragmanı YouTube’da izle: ' + (iframe.title || 'video'));
+      preview.setAttribute('aria-label', 'YouTube’da izle: ' + (iframe.title || 'video'));
 
       var article = container.closest('article');
       var poster = article && article.querySelector('.article-hero-img:not(.article-hero-img--video) img[src]');
@@ -237,7 +241,7 @@
       play.className = 'vx-video-preview-play';
       play.setAttribute('aria-hidden', 'true');
       var text = document.createElement('span');
-      text.textContent = 'Fragmanı YouTube’da izle';
+      text.textContent = 'YouTube’da izle';
       label.appendChild(play);
       label.appendChild(text);
       preview.appendChild(label);
