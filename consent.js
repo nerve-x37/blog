@@ -200,6 +200,15 @@
       var source = iframe.getAttribute('data-external-src');
       if (source && iframe.getAttribute('src') !== source) iframe.setAttribute('src', source);
       iframe.hidden = false;
+      var container = iframe.parentNode;
+      var preview = container && container.querySelector('.vx-video-preview');
+      if (preview) preview.remove();
+    });
+  }
+
+  function showVideoPlaceholders() {
+    document.querySelectorAll('iframe[data-external-src]').forEach(function (iframe) {
+      var source = iframe.getAttribute('data-external-src');
       var videoId = source && source.match(/(?:youtube-nocookie\.com|youtube\.com)\/embed\/([A-Za-z0-9_-]{11})/);
       var container = iframe.parentNode;
       if (!videoId || !container || container.querySelector('.vx-video-preview')) return;
@@ -211,10 +220,16 @@
       preview.rel = 'noopener noreferrer';
       preview.setAttribute('aria-label', 'Fragmanı YouTube’da izle: ' + (iframe.title || 'video'));
 
-      var image = document.createElement('img');
-      image.src = 'https://i.ytimg.com/vi/' + videoId[1] + '/hqdefault.jpg';
-      image.alt = '';
-      image.loading = 'lazy';
+      var article = container.closest('article');
+      var poster = article && article.querySelector('.article-hero-img:not(.article-hero-img--video) img[src]');
+      var posterSource = poster && poster.getAttribute('src');
+      if (posterSource && !/^https?:\/\//i.test(posterSource)) {
+        var image = document.createElement('img');
+        image.src = posterSource;
+        image.alt = '';
+        image.loading = 'lazy';
+        preview.appendChild(image);
+      }
 
       var label = document.createElement('span');
       label.className = 'vx-video-preview-label';
@@ -225,7 +240,6 @@
       text.textContent = 'Fragmanı YouTube’da izle';
       label.appendChild(play);
       label.appendChild(text);
-      preview.appendChild(image);
       preview.appendChild(label);
       container.appendChild(preview);
     });
@@ -294,6 +308,7 @@
     addPreferencesLink();
     adsChoice = readChoice(ADS_KEY);
     mediaChoice = readChoice(MEDIA_KEY);
+    showVideoPlaceholders();
 
     if (adsChoice === 'accept') loadAds();
     else if (adsChoice === 'reject') clearAdCookies();
