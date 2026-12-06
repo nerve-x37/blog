@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Temsili çivi yazılı tablet çizimi</title>
+  <desc id="description">Eski bir kil tableti ve işaretlerini temsil eden özgün çizim; belirli bir buluntu değildir.</desc>
+  <rect width="640" height="360" rx="24" fill="#f3efe5"/>
+  <path d="M226 67c4-8 16-13 27-9l157 20c14 2 23 14 21 28l-29 183c-2 12-14 20-26 18l-155-24c-12-2-20-14-18-26z" fill="#c58e5e" stroke="#805b3b" stroke-width="7"/>
+  <path d="M248 114l22 4-12 12 20 3m17-10 21 4-12 11 19 4m15-10 23 4-12 12 18 4M239 153l20 4-12 11 21 4m20-10 19 4-12 11 20 4m18-11 20 4-12 12 17 4M230 193l21 4-12 11 20 3m18-10 22 4-12 11 19 4m18-11 21 4-13 12 17 4M223 232l19 3-11 12 19 3m19-10 19 4-12 11 18 4m18-10 20 4-12 11 16 3" fill="none" stroke="#735037" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="434" cy="276" r="5" fill="#b78656"/>
+  <circle cx="206" cy="94" r="4" fill="#b78656"/>
+</svg>

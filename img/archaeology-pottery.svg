@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Temsili antik seramik kap çizimi</title>
+  <desc id="description">Eski bir seramik kabı temsil eden özgün çizim; belirli bir buluntu değildir.</desc>
+  <rect width="640" height="360" rx="24" fill="#f3efe5"/>
+  <path d="M252 87h136l-12 38c-4 11-2 27 8 43 19 31 25 64 12 96-9 22-33 34-76 34s-67-12-76-34c-13-32-7-65 12-96 10-16 12-32 8-43z" fill="#bf8151" stroke="#80553a" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M257 111h126m-128 67c37 15 91 15 128 0m-142 45c47 17 109 17 156 0" fill="none" stroke="#e6bb86" stroke-width="7"/>
+  <path d="M273 87v-13h94v13" fill="none" stroke="#80553a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M235 313h170" stroke="#c7b99f" stroke-width="3"/>
+</svg>

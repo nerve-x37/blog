@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Temsili eski ekmek kalıntısı çizimi</title>
+  <desc id="description">Arkeolojik bağlamda ekmek kalıntısını temsil eden özgün çizim; belirli bir buluntu değildir.</desc>
+  <rect width="640" height="360" rx="24" fill="#f3efe5"/>
+  <path d="M177 229c0-57 49-104 143-104s143 47 143 104c0 31-31 51-143 51s-143-20-143-51z" fill="#c88e4e" stroke="#805b3b" stroke-width="7"/>
+  <path d="M214 216c21-19 40-30 60-35m7 71c19-20 41-34 64-43m26 68c13-19 29-34 49-45" fill="none" stroke="#f0c77e" stroke-width="10" stroke-linecap="round"/>
+  <path d="M191 247c52 24 204 24 258 0" fill="none" stroke="#98673f" stroke-width="5"/>
+  <circle cx="242" cy="180" r="4" fill="#805b3b"/>
+  <circle cx="328" cy="156" r="4" fill="#805b3b"/>
+  <circle cx="389" cy="190" r="4" fill="#805b3b"/>
+</svg>

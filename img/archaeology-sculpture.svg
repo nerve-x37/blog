@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Temsili antik heykel çizimi</title>
+  <desc id="description">Antik dönem heykel portresini temsil eden özgün çizim; belirli bir eserin kopyası değildir.</desc>
+  <rect width="640" height="360" rx="24" fill="#f3efe5"/>
+  <path d="M252 287h136l-13 30H265z" fill="#8d877b"/>
+  <path d="M268 278h104v13H268z" fill="#b2aa9b"/>
+  <path d="M282 266c-19-18-24-47-17-76 6-26 25-43 55-43s49 17 55 43c7 29 2 58-17 76l-14 16h-48z" fill="#d4c8b3" stroke="#777265" stroke-width="5"/>
+  <path d="M284 202c11-8 22-8 32-2m9 0c10-6 21-6 32 2" fill="none" stroke="#777265" stroke-width="5" stroke-linecap="round"/>
+  <path d="M320 204v28l-10 6 10 5" fill="none" stroke="#8c8170" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M301 251c12 7 26 7 38 0" fill="none" stroke="#8c8170" stroke-width="4" stroke-linecap="round"/>
+  <path d="M268 178c8-31 28-46 52-46s44 15 52 46" fill="none" stroke="#a18b6e" stroke-width="10" stroke-linecap="round"/>
+  <path d="M240 325h160" stroke="#c7b99f" stroke-width="3"/>
+</svg>

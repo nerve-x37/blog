@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Temsili arkeolojik kazı alanı</title>
+  <desc id="description">Katmanlı toprağın içinde arkeolojik buluntuları gösteren özgün çizim.</desc>
+  <rect width="640" height="360" rx="24" fill="#f3efe5"/>
+  <path d="M70 252h500v48H70z" fill="#b8875b"/>
+  <path d="M70 220h500v32H70z" fill="#d2a876"/>
+  <path d="M70 192h500v28H70z" fill="#e2c49b"/>
+  <path d="M90 192c45-28 92-26 134-4s82 20 123-3 93-20 142 7" fill="none" stroke="#8c6244" stroke-width="5"/>
+  <path d="M320 190c-25-20-52-12-57 9-4 18 15 29 22 38 8-10 29-20 26-38-2-10-10-14-19-13" fill="#c89b68" stroke="#775638" stroke-width="4"/>
+  <path d="M182 190l18-25 16 25m-16-24v24" fill="none" stroke="#526d7a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M442 193c8-20 28-30 47-20 18 10 18 30 3 40h-38c-12-4-18-10-12-20z" fill="#d9c6a8" stroke="#775638" stroke-width="4"/>
+  <circle cx="466" cy="193" r="3" fill="#775638"/>
+  <circle cx="478" cy="193" r="3" fill="#775638"/>
+  <path d="M472 199v8" stroke="#775638" stroke-width="3" stroke-linecap="round"/>
+  <path d="M70 300h500" stroke="#71543e" stroke-width="5"/>
+  <circle cx="122" cy="274" r="4" fill="#71543e"/>
+  <circle cx="536" cy="236" r="5" fill="#71543e"/>
+</svg>

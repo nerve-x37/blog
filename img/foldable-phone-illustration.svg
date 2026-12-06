@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Temsili katlanabilir telefon çizimi</title>
+  <desc id="description">Bir katlanabilir telefonun açık ve katlı görünümünü temsil eden özgün çizim.</desc>
+  <rect width="640" height="360" rx="24" fill="#f3efe5"/>
+  <circle cx="320" cy="180" r="132" fill="#e7dece"/>
+  <path d="M178 101c0-13 10-23 23-23h99c13 0 23 10 23 23v159c0 13-10 23-23 23h-99c-13 0-23-10-23-23z" fill="#435a6b" stroke="#263b49" stroke-width="7"/>
+  <path d="M188 111h115v139H188z" fill="#d9e5e8"/>
+  <path d="M245 111h12v139h-12z" fill="#9fb4b8"/>
+  <path d="M199 128h92v104h-92z" fill="#b5c8c9"/>
+  <circle cx="248" cy="262" r="4" fill="#d9e5e8"/>
+  <path d="M368 113c0-12 9-21 21-21h56c12 0 21 9 21 21v139c0 12-9 21-21 21h-56c-12 0-21-9-21-21z" fill="#435a6b" stroke="#263b49" stroke-width="7"/>
+  <path d="M380 127h54v108h-54z" fill="#b5c8c9"/>
+  <circle cx="407" cy="251" r="4" fill="#d9e5e8"/>
+  <path d="M331 164h23m-8-8 8 8-8 8" fill="none" stroke="#a97742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

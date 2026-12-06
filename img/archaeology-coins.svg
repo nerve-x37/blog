@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Temsili antik sikke çizimi</title>
+  <desc id="description">Farklı boyutlarda antik sikkeleri temsil eden özgün çizim; belirli bir buluntu değildir.</desc>
+  <rect width="640" height="360" rx="24" fill="#f3efe5"/>
+  <circle cx="272" cy="193" r="78" fill="#c99b52" stroke="#8d6934" stroke-width="7"/>
+  <circle cx="272" cy="193" r="61" fill="none" stroke="#e8c781" stroke-width="4"/>
+  <path d="M252 229c17-8 23-25 18-40-4-12-17-19-15-34 2-10 10-17 20-20m-23 42c11-5 24-3 32 5m-30 22c11 1 21 7 27 16" fill="none" stroke="#8d6934" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="392" cy="224" r="58" fill="#b7863e" stroke="#8d6934" stroke-width="7"/>
+  <circle cx="392" cy="224" r="43" fill="none" stroke="#e8c781" stroke-width="4"/>
+  <path d="M375 226h34m-17-17v34" stroke="#8d6934" stroke-width="5" stroke-linecap="round"/>
+  <path d="M168 300h305" stroke="#c7b99f" stroke-width="3" stroke-dasharray="7 10"/>
+</svg>

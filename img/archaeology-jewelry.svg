@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Temsili arkeolojik takı çizimi</title>
+  <desc id="description">Boncuk ve kolye uçlarını temsil eden özgün çizim; belirli bir buluntu değildir.</desc>
+  <rect width="640" height="360" rx="24" fill="#f3efe5"/>
+  <path d="M190 93c16 115 68 173 130 173s114-58 130-173" fill="none" stroke="#8f704b" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="190" cy="99" r="12" fill="#c59355" stroke="#805b3b" stroke-width="4"/>
+  <circle cx="214" cy="157" r="12" fill="#81978c" stroke="#52675e" stroke-width="4"/>
+  <circle cx="250" cy="208" r="12" fill="#c59355" stroke="#805b3b" stroke-width="4"/>
+  <circle cx="320" cy="258" r="12" fill="#81978c" stroke="#52675e" stroke-width="4"/>
+  <circle cx="390" cy="208" r="12" fill="#c59355" stroke="#805b3b" stroke-width="4"/>
+  <circle cx="426" cy="157" r="12" fill="#81978c" stroke="#52675e" stroke-width="4"/>
+  <circle cx="450" cy="99" r="12" fill="#c59355" stroke="#805b3b" stroke-width="4"/>
+  <path d="M304 266v20l16 16 16-16v-20" fill="#b88148" stroke="#805b3b" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="320" cy="286" r="5" fill="#f3d9a1"/>
+</svg>

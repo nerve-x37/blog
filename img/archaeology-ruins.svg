@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Temsili antik kent kalıntıları çizimi</title>
+  <desc id="description">Sütun ve taş duvar kalıntılarını temsil eden özgün çizim; belirli bir kazı alanı değildir.</desc>
+  <rect width="640" height="360" rx="24" fill="#f3efe5"/>
+  <path d="M76 275h488v34H76z" fill="#b9a184"/>
+  <path d="M115 145h78v126h-78zM282 113h78v158h-78zM447 163h78v108h-78z" fill="#d4c4a8" stroke="#877963" stroke-width="6"/>
+  <path d="M100 133h108v19H100zM267 101h108v19H267zM432 151h108v19H432z" fill="#aa9677" stroke="#877963" stroke-width="5"/>
+  <path d="M125 171h58m-58 24h58m-58 24h58m-58 24h58M292 139h58m-58 24h58m-58 24h58m-58 24h58m-58 24h58M457 188h58m-58 24h58m-58 24h58" stroke="#a69479" stroke-width="4"/>
+  <path d="M76 276c65-12 100 8 163-1 68-10 98 7 160-1 57-8 106 4 165-2" fill="none" stroke="#796a53" stroke-width="5"/>
+  <circle cx="227" cy="263" r="8" fill="#aa9677"/>
+  <circle cx="408" cy="268" r="6" fill="#aa9677"/>
+</svg>
