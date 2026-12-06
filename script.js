@@ -24,6 +24,27 @@ function backgroundImageAttributes(imageUrl, additionalStyle) {
   return ' style="' + style + "background-image:url('" + escapeAttribute(imageUrl) + "');\"";
 }
 
+function ensureLegalFooter() {
+  if (document.querySelector('.site-footer')) return;
+
+  var footer = document.createElement('footer');
+  footer.className = 'site-footer';
+  footer.innerHTML =
+    '<div class="footer-inner"><div class="footer-bottom">' +
+      '<span>&copy; ' + new Date().getFullYear() + ' Valexirion.</span>' +
+      '<nav class="footer-legal" aria-label="Yasal bağlantılar">' +
+        '<a href="/hakkinda" class="footer-link">Hakkında</a>' +
+        '<a href="/iletisim" class="footer-link">İletişim</a>' +
+        '<a href="/gizlilik-politikasi" class="footer-link">Gizlilik Politikası</a>' +
+        '<a href="/cerez-politikasi" class="footer-link">Çerez Politikası</a>' +
+        '<a href="/kullanim-kosullari" class="footer-link">Kullanım Koşulları</a>' +
+      '</nav>' +
+    '</div></div>';
+  document.body.appendChild(footer);
+}
+
+ensureLegalFooter();
+
 function escapeHTML(value) {
   return String(value || '').replace(/&/g, '&amp;').replace(/</g, '&lt;')
     .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
@@ -45,7 +66,9 @@ function applyExternalBackgrounds() {
 function setConsentAwareImageSource(image, imageUrl) {
   if (/^https?:\/\//i.test(imageUrl || '')) {
     image.setAttribute('data-external-src', imageUrl);
-    image.src = imageUrl;
+    image.src = window.valexirionExternalImagesAllowed
+      ? imageUrl
+      : 'img/external-media-placeholder.svg';
     return;
   }
   image.src = imageUrl;

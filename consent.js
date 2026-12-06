@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var ADSENSE_CLIENT = 'ca-pub-XXXXXXXXXXXXXXXX'; // AdSense etkinleştirildiğinde yayıncı kimliğini değiştirin.
+  var ADSENSE_CLIENT = '';
   var ADS_KEY = 'valexirion-consent';
   var MEDIA_KEY = 'valexirion-external-media-consent';
   var VERSION = 1;
@@ -14,7 +14,7 @@
   var box;
 
   window.valexirionExternalMediaAllowed = false;
-  window.valexirionExternalImagesAllowed = true;
+  window.valexirionExternalImagesAllowed = false;
 
   function readChoice(key) {
     try {
@@ -56,7 +56,7 @@
   }
 
   function loadAds() {
-    if (adsLoaded || /XXXXXXXX/.test(ADSENSE_CLIENT)) return;
+    if (adsLoaded || !/^ca-pub-\d+$/.test(ADSENSE_CLIENT)) return;
     adsLoaded = true;
     var script = document.createElement('script');
     script.async = true;
@@ -132,13 +132,13 @@
     box.innerHTML =
       '<div class="vx-consent-card">' +
         '<p class="vx-consent-title">Gizlilik tercihleri</p>' +
-        '<p class="vx-consent-desc">Harici yazı tipleri izniniz olmadan yüklenmez. Sayfadaki harici görseller ve videolar, sayfa açıldığında kaynaklarından yüklenir; ' +
+        '<p class="vx-consent-desc">Google Fonts, harici görseller ve gömülü videolar yalnızca izin verirseniz ilgili kaynaklardan yüklenir; ' +
         'bu kaynaklar IP adresinizi ve tarayıcı bağlantı bilgilerinizi alabilir. Tercihinizi istediğiniz zaman değiştirebilirsiniz; ' +
         'seçiminiz 12 ay saklanır. <a href="cerez-politikasi.html">Çerez Politikası</a> · ' +
         '<a href="gizlilik-politikasi.html">Gizlilik Politikası</a></p>' +
         '<div class="vx-consent-options">' +
           '<label class="vx-consent-option"><input id="vx-ads-consent" type="checkbox"> Google AdSense reklam çerezlerine izin ver</label>' +
-          '<label class="vx-consent-option"><input id="vx-media-consent" type="checkbox"> Harici yazı tiplerini yükle</label>' +
+          '<label class="vx-consent-option"><input id="vx-media-consent" type="checkbox"> Google Fonts, harici görsel ve videoları yükle</label>' +
         '</div>' +
         '<div class="vx-consent-actions">' +
           '<button type="button" class="vx-consent-btn" data-c="reject">Tümünü reddet</button>' +
@@ -187,19 +187,12 @@
     deferred.forEach(function (element) {
       ['src', 'srcset', 'poster'].forEach(function (attribute) {
         var source = element.getAttribute('data-external-' + attribute);
-          if (source && element.getAttribute(attribute) !== source) element.setAttribute(attribute, source);
-        });
-    });
-    dispatchMediaConsent(true);
-  }
-
-  function loadExternalImages() {
-    document.querySelectorAll('img[data-external-src], img[data-external-srcset]').forEach(function (image) {
-      ['src', 'srcset'].forEach(function (attribute) {
-        var source = image.getAttribute('data-external-' + attribute);
-        if (source) image.setAttribute(attribute, source);
+        if (source && element.getAttribute(attribute) !== source) element.setAttribute(attribute, source);
       });
     });
+    loadExternalVideos();
+    window.valexirionExternalImagesAllowed = true;
+    dispatchMediaConsent(true);
   }
 
   function loadExternalVideos() {
@@ -299,8 +292,6 @@
   function init() {
     injectStyle();
     addPreferencesLink();
-    loadExternalImages();
-    loadExternalVideos();
     adsChoice = readChoice(ADS_KEY);
     mediaChoice = readChoice(MEDIA_KEY);
 

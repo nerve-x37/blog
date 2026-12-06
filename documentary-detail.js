@@ -107,6 +107,16 @@
       section.appendChild(platformNote);
       section.appendChild(meaningHeading);
       section.appendChild(meaning);
+      if (Array.isArray(article.editorialReview) && article.editorialReview.length) {
+        var reviewHeading = document.createElement('h2');
+        reviewHeading.textContent = 'Editoryal değerlendirme';
+        section.appendChild(reviewHeading);
+        article.editorialReview.forEach(function (reviewText) {
+          var paragraph = document.createElement('p');
+          paragraph.textContent = reviewText;
+          section.appendChild(paragraph);
+        });
+      }
       content.appendChild(section);
     })
     .catch(function (error) {

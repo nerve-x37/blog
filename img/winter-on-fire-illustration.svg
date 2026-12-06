@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Ukrayna bayrağının renklerinden esinlenen özgün illüstrasyon</title>
+  <desc id="desc">Koyu lacivert zemin üzerinde mavi ve sarı renkli iki parçalı bayrak.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172a45"/>
+      <stop offset="1" stop-color="#09111e"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#background)"/>
+  <circle cx="980" cy="96" r="190" fill="#263c59" opacity=".28"/>
+  <circle cx="160" cy="590" r="260" fill="#263c59" opacity=".22"/>
+  <g filter="url(#shadow)">
+    <rect x="170" y="130" width="860" height="415" rx="18" fill="#f3f5f8"/>
+    <path d="M188 130h824a18 18 0 0 1 18 18v189H170V148a18 18 0 0 1 18-18Z" fill="#0057b8"/>
+    <path d="M170 337h860v190a18 18 0 0 1-18 18H188a18 18 0 0 1-18-18Z" fill="#ffd700"/>
+  </g>
+  <path d="M600 130v415" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>
+</svg>
