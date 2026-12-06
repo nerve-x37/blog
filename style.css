@@ -1901,6 +1901,48 @@ a {
   overflow-wrap: anywhere;
 }
 
+.article-sources {
+  max-width: 720px;
+  margin: 2rem auto 0;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-2);
+}
+.article-sources h2 {
+  margin: 0 0 0.75rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  color: var(--text);
+}
+.article-sources ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.article-sources li {
+  margin-bottom: 0.55rem;
+  font-family: 'Merriweather', Georgia, 'Times New Roman', serif;
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: var(--text-2);
+}
+.article-sources a {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.article-ai-disclosure {
+  max-width: 720px;
+  margin: 1.5rem auto 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.65;
+  color: var(--text-3);
+}
+
 /* Metin içi vurgu */
 .article-content strong {
   color: var(--text);
