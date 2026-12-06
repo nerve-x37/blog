@@ -80,14 +80,14 @@ html.light body.vx-home{
 /* Sağdaki iki görsel panel */
 .vx-home .hero-bg{
   position:absolute;z-index:1;top:0;bottom:0;right:25.5%;width:26.5%;aspect-ratio:auto;
-  border-radius:clamp(18px,2.4vw,30px);background-size:cover;background-position:center;
+  border-radius:clamp(18px,2.4vw,30px);background-size:cover;background-position:left center;
   box-shadow:0 0 0 12px var(--bg);outline:0;overflow:visible;transform:none;transition:none;
 }
 .vx-home .hero-bg:hover{transform:none;box-shadow:0 0 0 12px var(--bg)}
 .vx-home .hero-bg::after{
   content:"";position:absolute;top:0;bottom:0;left:calc(100% + 12px);width:98%;
-  border-radius:inherit;background:inherit;background-size:auto 170%;background-position:100% 60%;
-  box-shadow:0 0 0 12px var(--bg);filter:saturate(1.1) blur(1.5px);
+  border-radius:inherit;background:inherit;background-size:auto 100%;background-position:46% center;
+  box-shadow:0 0 0 12px var(--bg);filter:saturate(1.1);
 }
 .vx-home .hero-overlay{display:none}
 

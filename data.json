@@ -1,14 +1,11 @@
 {
   "hero_content": {
     "badge": "Öne Çıkan Yazı",
-    "img": "img/eht-m87-black-hole.jpg",
-    "imageCredit": "EHT Collaboration · CC BY 4.0",
-    "imageCreditUrl": "https://www.eso.org/public/images/eso1907a/",
-    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "titleLine1": "Evrenin Karanlık",
-    "titleEm": "Fısıltıları",
-    "desc": "Kara deliklerin ötesinde ne var? Evrenin sınırlarını keşfeden bilim insanlarının gözlemlediği gizemli sinyallerin peşinden gidiyoruz.",
-    "href": "/kara-delikler"
+    "img": "img/dinozor.webp",
+    "titleLine1": "Dinozorlar Dönemi:",
+    "titleEm": "Yaşayan Canlılar ve Büyük Yıkım",
+    "desc": "Triyas'tan Kretase'ye: dinozorların çeşitliliğini, kuşların evrimini ve 66 milyon yıl önceki Chicxulub çarpmasının sonuçlarını keşfedin.",
+    "href": "/dinozorlar"
   },
   "articles": [
     {
