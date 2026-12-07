@@ -1001,8 +1001,8 @@
       "category": "bilim",
       "subcategory": "astrofizik",
       "badge": "Astronomi",
-      "title": "Mars'ta Yaşam Arayışı: Geçmişte Su, Bugün ise Umut",
-      "excerpt": "Mars, yalnızca kırmızı bir gezegen değil; insanlığın en eski sorularından birinin adresi. Geçmişte suya dair izler ve günümüzdeki keşifler, bu soruyu daha sağlam ve daha derin bir şekilde gündeme getiriyor.",
+      "title": "Mars'ta Yaşam Arayışı: Su İzleri ve Kanıtların Sınırı",
+      "excerpt": "Mars'taki eski akarsu izleri ve mineraller geçmişteki çevre koşullarına dair ne söylüyor? Rover görevlerinin bulgularını, su kanıtı ile yaşam kanıtı arasındaki farkı gözeterek inceliyoruz.",
       "author": "Volkan",
       "date": "11 Kas 2026",
       "readTime": "6 dk"
@@ -1100,8 +1100,8 @@
       "category": "bilim",
       "subcategory": "yer-bilimleri",
       "badge": "Yer Bilimleri",
-      "title": "Toprak çeşitleri ve iklim kuşaklarına göre coğrafi dağılımı",
-      "excerpt": "Toprak çeşitleri ve bulundukları bölgeler hakkında bilmeniz gerekenler. Tropikal, kurak, ılıman ve arktik kuşakların toprak özellikleri.",
+      "title": "Toprak Dağılımı: İklim Kuşakları ve Yerel Etkenler",
+      "excerpt": "İklim, ana kaya, topoğrafya ve canlılar toprak oluşumunu nasıl etkiler? Tropikal, kurak, ılıman ve soğuk bölgelerdeki temel farkları açıklıyoruz.",
       "author": "Volkan",
       "date": "29 Eki 2026",
       "readTime": "6 dk"
@@ -1652,8 +1652,8 @@
       "category": "bilim",
       "subcategory": "astrofizik",
       "badge": "Astrofizik",
-      "title": "Kara Delikler: Evrenin En Gizemli Nesneleri — Hawking Işıması, Türler ve Galaksi Evrimi",
-      "excerpt": "Singülaritekten olay ufkuna, Hawking ışımasından M87*'nin 3.000 ışık yılı uzunluğundaki jetine — NASA, EHT ve Science dergisi kaynaklarıyla kara deliklerin tam anatomisi.",
+      "title": "Kara Delikler: Oluşum, Gözlem ve Hawking Işıması",
+      "excerpt": "Kara delikler nasıl oluşur ve gözlemlenir? Olay ufku, akresyon diskleri, türleri ve Hawking ışıması hakkındaki temel bilgileri kanıtların sınırlarıyla açıklıyoruz.",
       "date": "6 Tem 2026",
       "readTime": "20 dk"
     },
@@ -1663,8 +1663,8 @@
       "category": "bilim",
       "subcategory": "beyin-bilimleri",
       "badge": "Bilim",
-      "title": "Yağmur Yağdığında Neden Mutlu Hissederiz?",
-      "excerpt": "Petrikördan dopamine, evrimsel bellekten beyin dalgalarına: yağmur yağdığında neden mutlu hissettiğimizin nörobilim ve evrimsel psikoloji verileriyle açıklaması."
+      "title": "Yağmur Kokusu ve Sesi Ruh Hâlimizi Nasıl Etkiler?",
+      "excerpt": "Yağmur kokusu ve sesi bazı kişilerde anı ve duyguları çağrıştırabilir. Petrikörün oluşumunu, duyusal algıyı ve ruh hâli araştırmalarının sınırlarını inceliyoruz."
     },
     {
       "href": "/toprak-verimliligi-evrimi",
@@ -1704,8 +1704,8 @@
       "category": "bilim",
       "subcategory": "beyin-bilimleri",
       "badge": "Bilim & Psikoloji",
-      "title": "Neden Öfkeleniyoruz? Öfkenin Biyolojisi, Evrimi ve Zihinsel Kökenleri",
-      "excerpt": "Öfkenin evrimsel kökeni, amigdala ve hormonlarla beyindeki mekanizması, öfkeyi tetikleyen ve sakinleştiren besinler, ve öfkeyi sağlıklı şekilde yönetmenin kanıta dayalı yolları."
+      "title": "Neden Öfkeleniyoruz? Öfkenin Tetikleyicileri ve Beyindeki Süreçler",
+      "excerpt": "Öfkenin tetikleyicilerini, beyin ve bedenle ilişkisini ve duygu düzenleme yollarını araştırmaların sınırlarını gözeterek açıklıyoruz."
     },
     {
       "href": "/ucretsiz-tasarim-siteleri",
@@ -1786,7 +1786,7 @@
       "subcategory": "bilim-biyoloji-ekoloji",
       "badge": "Doğa Bilimleri",
       "title": "Mamutlar Geri mi Dönüyor? Nesli Tükenmiş Devin Yeniden Doğuşu",
-      "excerpt": "Fil DNA'sıyla ortak genetik miras, bozulan ekosistemdeki kritik rolleri ve Colossal Biosciences'ın 2028 hedefi: mamutları geri getirmenin bilimi, riskleri ve etik soruları."
+      "excerpt": "Genetik araştırmalar mamutla ilişkili özellikleri ve yaşayan fil akrabalarını inceliyor. Türü geri getirme iddialarının bilimsel, ekolojik ve etik sınırlarını değerlendiriyoruz."
     },
     {
       "href": "/yapay-zeka",
@@ -1794,8 +1794,8 @@
       "category": "bilim",
       "subcategory": "yapay-zeka",
       "badge": "Yapay Genel Zeka",
-      "title": "Günümüzde AGI Var mı?",
-      "excerpt": "Bugün kullanılan sistemler, gelişmiş olsalar da \"Dar Yapay Zeka\" (Narrow AI) kategorisindedir."
+      "title": "AGI Nedir? Güncel Yapay Zekâ Sistemleri Genel Zekâya Ulaştı mı?",
+      "excerpt": "AGI için üzerinde uzlaşılmış tek bir tanım veya ölçüt yok. Güncel yapay zekâ sistemlerinin yeteneklerini, genel zekâ iddialarını ve belirsizlikleri inceliyoruz."
     },
     {
       "href": "/felsefe-dusunce",
@@ -1813,7 +1813,7 @@
       "subcategory": "sinema",
       "badge": "Film Eleştirileri",
       "title": "Oppenheimer ve Ahlaki Yük: Bir Bilim İnsanının Trajedisi",
-      "excerpt": "Nolan'ın başyapıtı yalnızca bir biyografi değil; bilimin siyaset karşısındaki çaresizliğini anlatan evrensel bir trajedi."
+      "excerpt": "Nolan'ın filmi, Oppenheimer'ın tarihsel rolünü ve nükleer silahların geliştirilmesiyle büyüyen bilimsel sorumluluk tartışmasını sinematik anlatımla inceliyor."
     },
     {
       "href": "/tc-kurulusu",
@@ -1830,8 +1830,8 @@
       "category": "tarih",
       "subcategory": "siyasi-tarih",
       "badge": "Siyasi Tarih",
-      "title": "Tarihi Dönüm Noktaları",
-      "excerpt": "İnsanlık tarihinin en önemli savaşları, devrimleri ve siyasi gelişmeleri üzerine kapsamlı bir analiz."
+      "title": "Siyasi Dönüm Noktaları: Meşruiyet, Yurttaşlık ve Uluslararası Düzen",
+      "excerpt": "Bağımsızlık Bildirgesi, Fransız Devrimi, Berlin Duvarı ve BM'nin kuruluşu üzerinden siyasi meşruiyetin ve uluslararası düzenin nasıl değiştiğini inceliyoruz."
     },
     {
       "href": "/cortex",
@@ -1867,7 +1867,7 @@
       "subcategory": "sinema",
       "badge": "Kitap Eleştirileri",
       "title": "Dune Evreni: Çevre, Din ve İktidarın Zamansız Alegorisi",
-      "excerpt": "Frank Herbert'in 1965'te kaleme aldığı bu roman, bugün neden hâlâ tüm zamanların en büyük bilim kurgu eseri sayılıyor? İktidar ve ekoloji üzerine derin bir okuma."
+      "excerpt": "Arrakis'teki su kıtlığı, melanj, hanedan siyaseti ve dinî beklentiler üzerinden Dune romanının çevre ve iktidar temalarını inceliyoruz."
     },
     {
       "href": "/sineklerin-tanrisi",
@@ -1876,7 +1876,7 @@
       "subcategory": "sinema",
       "badge": "Sinema — Kitap — Felsefe",
       "title": "Sineklerin Tanrısı: İnsan Doğasının Karanlık Aynası",
-      "excerpt": "William Golding'in başyapıtı; medeniyet ve barbarlık arasındaki ince çizginin felsefi ve sinematik analizi. Mercan adasında mahsur kalan çocukların hikâyesi, insanlığın en eski sorusuna dönüşüyor."
+      "excerpt": "Golding'in romanını 1963 ve 1990 film uyarlamalarıyla, BBC'nin 2026 dizisinin karakter odaklı yapısını karşılaştırıyoruz."
     },
     {
       "href": "/dijital-yalnizlik",
@@ -1893,8 +1893,8 @@
       "category": "bilim",
       "subcategory": "bilim-biyoloji-ekoloji",
       "badge": "Doğa Bilimleri",
-      "title": "Mantar Ağının Dili: Ormanların Altındaki İnternet",
-      "excerpt": "Ağaçlar birbirleriyle nasıl iletişim kuruyor? Mikorizal fungus ağları ormanlardaki bilgi akışını nasıl sağlıyor?"
+      "title": "Mikorizal Ağlar: Orman Toprağındaki Bağlantılar",
+      "excerpt": "Mantarların bitki kökleriyle kurduğu mikorizal ilişkileri, olası kaynak aktarımını ve ormanların yeraltı interneti olarak anlatılmasının sınırlarını inceliyoruz."
     },
     {
       "href": "/soul-felsefe",
@@ -1954,19 +1954,19 @@
       "href": "/sebzeler",
       "img": "img/sebze2.webp",
       "category": "bilim",
-      "subcategory": "evrim",
+      "subcategory": "saglik-bilimleri",
       "badge": "Bilim",
-      "title": "Sebzelerin Evrimi: Köklerden Sofralara",
-      "excerpt": "Ispanaktan brokoline, havuçtan patlıcana: yabaniden evcilleşmeye sebze evriminin hikâyesi."
+      "title": "Sebzeler: Besin Değeri, Sağlık Etkileri ve Riskler",
+      "excerpt": "Sebzelerin besin içeriğini, olası sağlık yararlarının kanıt düzeyini, özel koşullardaki riskleri ve yetişme alanlarını kaynaklarla inceliyoruz."
     },
     {
       "href": "/meyveler",
       "img": "img/meyve2.webp",
       "category": "bilim",
-      "subcategory": "evrim",
+      "subcategory": "saglik-bilimleri",
       "badge": "Bilim",
-      "title": "Meyvelerin Evrimi: Tatlı Bir Evrimsel Strateji",
-      "excerpt": "Domatesin meyvesi, muzun evcilleşmesi, avakadoya \"yok olan ortak\": meyve evriminin şaşırtıcı stratejileri."
+      "title": "Meyveler: Besin Değeri, Sağlık Etkileri ve Riskler",
+      "excerpt": "Meyvelerin besin bileşenlerini, sağlık iddialarının kanıtlarını ve greyfurt-ilaç etkileşimi gibi belirli tüketim risklerini açıklıyoruz."
     },
     {
       "href": "/mitoloji-psikoloji",
@@ -2011,8 +2011,8 @@
       "category": "sinema",
       "subcategory": "distopya",
       "badge": "Sinema & Toplum",
-      "title": "Distopya Neden Bizi Cezbediyor?",
-      "excerpt": "1984'ten Black Mirror'a: distopik kurgunun psikolojik çekimi ve toplumsal bir ayna olarak işlevi."
+      "title": "Distopya Sinemasında Kontrol, Eşitsizlik ve Gelecek Korkusu",
+      "excerpt": "Distopik filmler kontrolü, sınıfı ve hakları nasıl görünür kılıyor? Metropolis, Blade Runner, Gattaca ve Children of Men üzerinden anlatı tercihlerini inceliyoruz."
     },
     {
       "href": "/blade-runner",
@@ -2059,8 +2059,8 @@
       "category": "bilim",
       "subcategory": "bilim",
       "badge": "Bilim",
-      "title": "Ülkeler ve Sosyal İlişkiler: Küresel Diplomasi ve Toplumsal Dinamikler",
-      "excerpt": "Dünya üzerindeki ülkelerin sosyal ilişkileri, küresel diplomasi, sınıf yapıları ve medya ağları üzerinden nasıl şekilleniyor? Detaylar yazımızda.",
+      "title": "Küresel İlişkilerde Medya, Toplum ve Ekonomi",
+      "excerpt": "İklim haberleri, küçük üreticiler, kamu diplomasisi ve sınıf yapıları üzerine farklı araştırmaların ne söylediğini ve bulguların kapsamını inceliyoruz.",
       "author": "Volkan"
     },
     {
@@ -3037,7 +3037,7 @@
       "href": "/toprak-cesitleri-ve-iklim-kusaklarina-gore-cografi-dagilimi",
       "img": "img/toprak2.webp",
       "category": "Yer Bilimleri",
-      "title": "Toprak çeşitleri ve iklim kuşaklarına göre coğrafi dağılımı",
+      "title": "Toprak Dağılımı: İklim Kuşakları ve Yerel Etkenler",
       "meta": "29 Eki 2026 · 6 dk"
     },
     {
@@ -3060,14 +3060,14 @@
       "imageCreditUrl": "https://www.eso.org/public/images/eso1907a/",
       "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "category": "Astrofizik",
-      "title": "Kara Delikler: Evrenin En Gizemli Nesneleri — Hawking Işıması, Türler ve Galaksi Evrimi",
+      "title": "Kara Delikler: Oluşum, Gözlem ve Hawking Işıması",
       "meta": "6 Tem 2026 · 20 dk"
     },
     {
       "href": "/yagmur-mutluluk",
       "img": "img/yağmur1.webp",
       "category": "Bilim",
-      "title": "Yağmur Yağdığında Neden Mutlu Hissederiz?"
+      "title": "Yağmur Kokusu ve Sesi Ruh Hâlimizi Nasıl Etkiler?"
     },
     {
       "href": "/toprak-verimliligi-evrimi",
