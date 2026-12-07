@@ -32,9 +32,10 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <style>
-    .medieval-figure { margin: 0 0 2.5rem; }
-    .medieval-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-lg); }
-    .medieval-figure figcaption { margin-top: .6rem; color: var(--text-3); font-size: .82rem; }
+    .medieval-figure, .medieval-source-figure { margin: 0 0 2.5rem; }
+    .medieval-source-figure { max-width: 520px; margin: 2rem auto 2.5rem; }
+    .medieval-figure img, .medieval-source-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-lg); }
+    .medieval-figure figcaption, .medieval-source-figure figcaption { margin-top: .6rem; color: var(--text-3); font-size: .82rem; }
     .period-range { margin: 1.5rem 0; padding: 1rem 1.2rem; border-left: 3px solid #60a5fa; background: rgba(96, 165, 250, .08); border-radius: 0 var(--radius) var(--radius) 0; }
     .period-index { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin: 1.5rem 0 2.5rem; }
     .period-index a { padding: .9rem; border: 1px solid var(--border); border-radius: var(--radius); color: inherit; text-decoration: none; transition: border-color .2s, transform .2s; }
@@ -47,7 +48,7 @@
     .process-steps strong, .technology-grid strong { display: block; margin-bottom: .35rem; color: var(--text-1); }
     .process-steps span, .technology-grid span { color: var(--text-3); font-size: .9rem; }
     @media (max-width: 760px) { .period-index { grid-template-columns: repeat(2, minmax(0, 1fr)); } .process-steps, .technology-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 480px) { .period-index, .process-steps, .technology-grid { grid-template-columns: 1fr; } .medieval-figure img { border-radius: var(--radius); } }
+    @media (max-width: 480px) { .period-index, .process-steps, .technology-grid { grid-template-columns: 1fr; } .medieval-figure img, .medieval-source-figure img { border-radius: var(--radius); } }
   </style>
   <script type="application/ld+json">
     {
@@ -159,6 +160,11 @@
       <p>Avrupa'nın bazı bölgelerinde ağır saban, at koşum takımları ve üç tarlalı ekim düzeni üretimi etkiledi. Üç tarlalı düzende arazinin bir bölümüne kışlık, bir bölümüne baharlık ürün ekilir, kalan bölüm dinlenmeye bırakılırdı; uygulama her yerde ve aynı biçimde görülmedi. Su değirmenleri antik çağdan beri biliniyordu, Orta Çağ'da ise öğütmenin yanı sıra kumaş keçeleştirme ve metal işleme gibi işlerde de daha yaygın kullanıldı. Yel değirmenleri de farklı coğrafyalarda farklı biçimlerde gelişti. Bu araçlar “bir anda icat edilip herkese ulaşmadı”; yerel koşullara uyarlanarak yayıldı.</p>
       <p>Hasatın miktarı toprağın veriminden başka, kiraya, vergiye, ortak kullanım haklarına ve pazara erişime de bağlıydı. Ürün fazlası şehirlerin ve uzmanlaşmış zanaatların büyümesini destekleyebilirdi; kıtlık ve salgın dönemlerinde ise hanelerin dayanma gücü eşit değildi. 14. yüzyıldaki Kara Ölüm, Avrupa'nın pek çok yerinde nüfusu ve işgücünü ağır biçimde sarstı; etkisi ve toparlanma hızı bölgelere göre değişti.</p>
 
+      <figure class="medieval-source-figure">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Calendar%2C_August%2C_people_reaping_corn%2C_gleaning%2C_harvesting_-_Psalter_of_Eleanor_of_Aquitaine_%28ca._1185%29_-_KB_76_F_13%2C_folium_008v.jpg/960px-Calendar%2C_August%2C_people_reaping_corn%2C_gleaning%2C_harvesting_-_Psalter_of_Eleanor_of_Aquitaine_%28ca._1185%29_-_KB_76_F_13%2C_folium_008v.jpg" alt="Yaklaşık 1180–1185 tarihli bir el yazması minyatüründe ağustos ayında ekin biçen insanlar" loading="lazy" decoding="async">
+        <figcaption><em>Psalter of Eleanor of Aquitaine</em> adlı el yazmasından (yaklaşık 1180–1185), ağustos hasadını gösteren minyatür. Kaynak: <a href="https://commons.wikimedia.org/wiki/File:Calendar,_August,_people_reaping_corn,_gleaning,_harvesting_-_Psalter_of_Eleanor_of_Aquitaine_(ca._1185)_-_KB_76_F_13,_folium_008v.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>; eser kamu malıdır.</figcaption>
+      </figure>
+
       <h2 id="beslenme">Orta Çağ'da insanlar ne yerdi?</h2>
       <p>“Orta Çağ yemeği” diye tek bir menü yoktu. Sofrayı iklim, yetişen ürünler, mevsim, gelir, dinî kurallar, ulaşım ve bulunduğun yer belirlerdi. Avrupa'nın birçok kesiminde ekmek ve tahıl lapası temel besinlerdi: kuzeyde arpa, yulaf ve çavdar; daha ılıman bölgelerde buğday daha fazla önem kazanabiliyordu. Bakla, bezelye ve mercimek gibi baklagiller; soğan, lahana ve başka sebzeler çorbalara ve tencerede pişen yemeklere girerdi. Peynir ve süt ürünleri bazı bölgelerde önemliydi; etin ne sıklıkta yenebildiği ise hane varlığına ve yerel koşullara bağlıydı.</p>
       <p>Varlıklı sofralarda daha ince elenmiş beyaz ekmek, daha fazla et ve uzak ticaret yollarından gelen baharatlar görülebilirdi. Baharat kullanımı yalnızca bozulmuş eti gizlemek için değildi; lezzet, prestij ve yemek kültürüyle de ilgiliydi. Hristiyan topluluklarda yılın belirli günlerindeki perhiz et ve hayvansal ürün tüketimini etkileyebiliyor, balık ve başka alternatifleri öne çıkarabiliyordu. İslam dünyasında helal kuralları ve Ramazan orucu; başka dinî topluluklarda da kendi takvimleri sofra alışkanlıklarını biçimlendiriyordu. Uygulamalar her yerde aynı değildi.</p>
@@ -191,14 +197,15 @@
         <li><a href="/erken-modern-donem">Erken Modern Dönem: Rönesans, Reform ve Dünya</a></li>
       </ul>
 
-      <h2>Kaynaklar ve ileri başvuru</h2>
+      <h2>Kaynaklar, görsel bilgisi ve ileri başvuru</h2>
       <ol>
         <li>Encyclopaedia Britannica, <a href="https://www.britannica.com/event/Middle-Ages" target="_blank" rel="noopener noreferrer">“Middle Ages”</a>. Avrupa tarihindeki dönemlendirme ve temel dönüşümler.</li>
         <li>Frances Gies ve Joseph Gies, <em>Cathedral, Forge, and Waterwheel: Technology and Invention in the Middle Ages</em>, HarperCollins, 1994. Orta Çağ'da teknoloji, üretim ve gündelik hayat.</li>
         <li>Melitta Weiss Adamson, <em>Food in Medieval Times</em>, Greenwood Press, 2004. Avrupa'da beslenme, ürünler ve yemek kültürü.</li>
         <li>World History Encyclopedia, <a href="https://www.worldhistory.org/article/1344/food-in-the-middle-ages/" target="_blank" rel="noopener noreferrer">“Food in the Middle Ages”</a>. Dönemin Avrupa sofralarına genel bakış.</li>
+        <li>Yaklaşık 1180–1185 tarihli <em>Psalter of Eleanor of Aquitaine</em> el yazmasından ağustos hasadı minyatürü. Koninklijke Bibliotheek koleksiyonundan dijital görüntü; Wikimedia Commons kaydında kamu malı olarak işaretlenmiştir: <a href="https://commons.wikimedia.org/wiki/File:Calendar,_August,_people_reaping_corn,_gleaning,_harvesting_-_Psalter_of_Eleanor_of_Aquitaine_(ca._1185)_-_KB_76_F_13,_folium_008v.jpg" target="_blank" rel="noopener noreferrer">eser ve lisans kaydı</a>.</li>
       </ol>
-      <p style="font-size:.85rem;color:var(--text-3)">Verilen tarihler Avrupa tarihçiliğinde kullanılan yaklaşık dönem işaretleridir. Beslenme ve teknoloji örnekleri bölgeye, yüzyıla ve toplumsal koşullara göre değişir; tek bir Orta Çağ deneyimi yoktur.</p>
+      <p style="font-size:.85rem;color:var(--text-3)">Verilen tarihler Avrupa tarihçiliğinde kullanılan yaklaşık dönem işaretleridir. Beslenme ve teknoloji örnekleri bölgeye, yüzyıla ve toplumsal koşullara göre değişir; tek bir Orta Çağ deneyimi yoktur. Hasat minyatürü, yaklaşık 1180–1185 tarihli bir el yazması yaprağının dijital kopyasıdır.</p>
       <p><a href="/kategori-tarih">Tarih yazılarına dön</a></p>
     </div>
   <p class="article-ai-disclosure">Bu içerik yapay zekâ desteğiyle hazırlanmıştır. Kaynaklar güvenilirlik açısından kontrol edilmiş ve yazının sonunda listelenmiştir.</p>
