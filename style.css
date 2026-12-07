@@ -1826,6 +1826,15 @@ a {
   font-size: .85rem;
   text-align: center;
 }
+.article-content .species-illustration {
+  margin: 1.5rem 0 1rem;
+}
+.article-content .species-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+}
 .article-hero-img--video {
   aspect-ratio: 16 / 9;
   background: #000;
