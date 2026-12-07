@@ -1124,8 +1124,8 @@
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
       "badge": "Doğa",
-      "title": "Vahşi Yaşamın Son Kalesi: Afrika ve Dünya",
-      "excerpt": "IUCN Kırmızı Listesi ve 2026 saha verileriyle: dünyanın dört bir yanındaki vahşi türler hangi bölgelerde yaşıyor, nasıl besleniyor ve hangi tehditlerle mücadele ediyor?",
+      "title": "Vahşi Yaşam: Türler, Yaşam Alanları ve Koruma",
+      "excerpt": "Afrika'dan Arktik'e yaban türlerinin yaşam alanları, beslenme ilişkileri ve karşılaştıkları baskıları IUCN ve koruma kaynaklarıyla inceliyoruz.",
       "author": "Volkan",
       "date": "5 Tem 2026",
       "readTime": "16 dk"
@@ -1686,8 +1686,8 @@
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
       "badge": "Doğa",
-      "title": "Antarktika Buzulları: Yaşam, Avcılık Yasakları ve Erirse Ne Olur?",
-      "excerpt": "İmparator penguen, kürklü fok ve kril avcılığından Antarktika Antlaşmalar Sistemine, Kıyamet Buzulundan deniz seviyesi senaryolarına: güncel kaynaklarla Antarktikanın tam anatomisi."
+      "title": "Antarktika Buzulları: Yaşam, Koruma Kuralları ve Erime Senaryoları",
+      "excerpt": "Kara buzuyla mevsimlik deniz buzunun farkı, Antarktika Antlaşmalar Sistemi, kril avcılığı ve Thwaites Buzulu'na ilişkin senaryoları inceliyoruz."
     },
     {
       "href": "/transhumanizm-insan-robot-gelecegi",
@@ -1696,7 +1696,7 @@
       "subcategory": "transhumanizm",
       "badge": "Teknoloji",
       "title": "Transhümanizm: İnsan ve Robot İlişkisi Gelecekte Nasıl Olacak?",
-      "excerpt": "Tesla Optimus, Figure AI, Unitree ve Neuralinkten Dünya Ekonomik Forumunun iş gücü raporlarına: insan-makine sınırının bugünkü gerçek hâli ve transhümanizmin felsefi kökenleri, güncel kaynaklarla."
+      "excerpt": "Transhümanizmin felsefi temelleri, humanoid robotların kullanım sınırları, beyin-bilgisayar arayüzleri ve insan-makine ilişkisinin etik boyutları."
     },
     {
       "href": "/neden-ofkeleniyoruz",
@@ -1713,8 +1713,8 @@
       "category": "teknoloji",
       "subcategory": "yapay-zeka-sanat",
       "badge": "Teknoloji",
-      "title": "En Çok Puan ve Beğeni Alan Ücretsiz Online Tasarım Siteleri (2026)",
-      "excerpt": "Canva, Adobe Express, Figma, Photopea ve Picsart: 2026'da mobil ve PC üzerinden ücretsiz kullanılabilen, kullanıcı puanlarıyla öne çıkan en iyi tasarım platformlarının karşılaştırması."
+      "title": "Ücretsiz Tasarım Araçları: Hangi İş İçin Hangisi?",
+      "excerpt": "Canva, Adobe Express, Figma ve Photopea gibi araçları kullanım amacına göre karşılaştırın; ücretsiz planların sınırlarını seçmeden önce kontrol edin."
     },
     {
       "href": "/mevsimler",
@@ -1731,8 +1731,8 @@
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
       "badge": "Doğa & Evrim",
-      "title": "Köpekler: İnsanlığın En Eski Dostu — Evrim, Evcilleşme ve 400+ Irk",
-      "excerpt": "15.000-40.000 yıl önce kurt atalarından evcilleşen köpeklerin tam hikayesi: FCI'nın 354 ırkı, oksitosin bağı, kanser tespit edebilen burunlar ve 430 milyon sahipsiz köpek krizi — Science, Nature ve AKC verileriyle."
+      "title": "Köpekler: İnsanla Köpeğin Ortak Tarihi — Evcilleşme ve Evrim",
+      "excerpt": "Köpeklerin evcilleşme geçmişi, kurtlarla akrabalığı, davranışları ve farklı ırk kuruluşlarının sınıflandırmaları; arkeolojik ve genetik bulgular ışığında."
     },
     {
       "href": "/bulutlar-yagmur-okyanus",
@@ -1741,7 +1741,7 @@
       "subcategory": "doga-yasam-ve-ekosistemler",
       "badge": "Doğa",
       "title": "Bulutlar, Yağmur ve Okyanus: Dünyanın Büyük Su Makinesi",
-      "excerpt": "Okyanusun küresel buharlaşmanın %86'sını sağlaması, termohalin sirkülaston, kasırga oluşumu ve iklim regülasyonu — NOAA, NASA, NatGeo ve WHOI kaynaklarıyla su döngüsünün tam anatomisi."
+      "excerpt": "Su döngüsünün okyanus, atmosfer ve kara arasındaki akışı; bulut oluşumu, yağış, okyanus akıntıları ve kasırgalar üzerinden."
     },
     {
       "href": "/kedigiller",
@@ -1749,8 +1749,8 @@
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
       "badge": "Doğa",
-      "title": "Kedigiller: 25 Milyon Yıllık Avcının Evrimi — Aslanlar, Kaplanlar ve 41 Tür",
-      "excerpt": "Miyosen çağında Asya'da doğan ilk kediden bugün 41 türe; sabre-dişli devlerden evcil kediye — IUCN, National Geographic ve Science dergisi kaynaklarıyla kedigiller ailesinin tam anatomisi."
+      "title": "Kedigiller: Evrim, Soy Hatları ve Koruma",
+      "excerpt": "Kedigillerin fosil geçmişi, evrimsel soy hatları ve koruma sorunları; tür sayısındaki taksonomik farklılıklar gözetilerek."
     },
     {
       "href": "/volkanlar",
@@ -1758,8 +1758,8 @@
       "category": "doga",
       "subcategory": "doga-yasam-ve-ekosistemler",
       "badge": "Doğa",
-      "title": "Volkanlar: Dünya'nın Ateşli Kalbi — Oluşum, Sayı, Gizli Devciler ve Ekosistem",
-      "excerpt": "1,5 milyondan fazla sualtı volkanı, Türkiye'nin 10 uyuyan devi, iklimi soğutan sülfat bulutları ve derin denizde güneşsiz yaşamı besleyen hidroternal bacalar — USGS, NASA, NatGeo ve Smithsonian kaynaklarıyla volkanların tam anatomisi."
+      "title": "Volkanlar: Oluşum, Patlamalar ve Ekosistemlere Etkileri",
+      "excerpt": "Volkanların oluşumu, patlamaların iklim ve yaşam üzerindeki etkileri, deniz tabanındaki volkanik alanlar ve Türkiye'deki örnekler."
     },
     {
       "href": "/babil",
@@ -1804,7 +1804,7 @@
       "subcategory": "felsefe-filozoflari",
       "badge": "Felsefe & Düşünce",
       "title": "Sokrates Neden Ölüme Mahkûm Edildi?",
-      "excerpt": "Belki de felsefenin en büyük gücü budur: Dünyayı değiştirmeden önce, onu anlamaya çalışmak."
+      "excerpt": "Sokrates’in yargılanmasının resmî suçlamaları, Atina’nın siyasi ortamı ve antik kaynakların sınırları."
     },
     {
       "href": "/open",
@@ -1930,7 +1930,7 @@
       "subcategory": "doga",
       "badge": "Doğa",
       "title": "Okyanuslar: Dünyanın Mavi Kalbi",
-      "excerpt": "Beş büyük okyanus, Mariana Çukuru, hydrothermal kaynaklar, plastik kirliliği ve iklim sistemi üzerindeki kritik rol."
+      "excerpt": "Beş okyanusun coğrafyası, derin deniz yaşamı, iklimle ilişkisi ve plastik kirliliği; bilimsel ölçümlerin sınırlarıyla birlikte."
     },
     {
       "href": "/muzik",
@@ -1938,8 +1938,8 @@
       "category": "muzik",
       "subcategory": "muzik-turleri",
       "badge": "Müzik",
-      "title": "Dünyanın Müzik Türleri: Küresel Ritmin Anatomisi",
-      "excerpt": "Blues'tan Bossa Nova'ya, Afrobeat'ten K'pop'a: 12 müzik türünün coğrafi kökenleri ve kültürel önemi."
+      "title": "Müzik Türleri: 11 Farklı Ses Dünyası",
+      "excerpt": "Pop'tan makam müziğine, tekno ve ambient'e uzanan 11 başlığı kültürel bağlamları ve dinleme ipuçlarıyla ele alan bir seçki."
     },
     {
       "href": "/sebze-meyve-evrimi",
@@ -2042,7 +2042,7 @@
       "subcategory": "yapay-zeka-sanat",
       "badge": "Teknoloji",
       "title": "Makineler Rüya Görebilir Mi? Yapay Zeka ve Sanat",
-      "excerpt": "DALL-E'den Midjourney'e: yapay zeka üretken sanatın sınırlarını zorluyor mu, yoksa yaratıcılığı yeniden tanımlıyor mu?"
+      "excerpt": "Üretken yapay zekâ sanatta nasıl kullanılıyor? İnsan seçimi, telif, veri kaynakları ve emeğin görünürlüğü üzerine bir değerlendirme."
     },
     {
       "href": "/biyomuhendislik",
@@ -2050,8 +2050,8 @@
       "category": "teknoloji",
       "subcategory": "biyomuhendislik",
       "badge": "Teknoloji",
-      "title": "Biyomühendislik: Yaşamı Yeniden Tasarlamak",
-      "excerpt": "CRISPR'dan sentetik organlara: gen düzenleme teknolojilerinin etik sınırları ve insanlığın biyolojik geleceği."
+      "title": "Biyomühendislik: Genler, Olanaklar ve Sınırlar",
+      "excerpt": "CRISPR-Cas9, gen tedavileri ve sentetik biyoloji: biyomühendisliğin neleri mümkün kıldığına ve nerede sınırlarla karşılaştığına bir bakış."
     },
     {
       "href": "/dunya-uzerindeki-ulkeler-ve-sosyal-iliskiler",
@@ -3082,7 +3082,7 @@
       "imageCreditUrl": "https://science.nasa.gov/earth/earth-observatory/thwaites-glacier-transformed-146247/",
       "imageLicenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "category": "Doğa",
-      "title": "Antarktika Buzulları: Yaşam, Avcılık Yasakları ve Erirse Ne Olur?"
+      "title": "Antarktika Buzulları: Yaşam, Koruma Kuralları ve Erime Senaryoları"
     },
     {
       "href": "/transhumanizm-insan-robot-gelecegi",
@@ -3094,7 +3094,7 @@
       "href": "/ucretsiz-tasarim-siteleri",
       "img": "img/tasarim.webp",
       "category": "Teknoloji",
-      "title": "En Çok Puan ve Beğeni Alan Ücretsiz Online Tasarım Siteleri (2026)"
+      "title": "Ücretsiz Tasarım Araçları: Hangi İş İçin Hangisi?"
     },
     {
       "href": "/mevsimler",
@@ -3106,7 +3106,7 @@
       "href": "/kopekler",
       "img": "img/kopek.webp",
       "category": "Doğa & Evrim",
-      "title": "Köpekler: İnsanlığın En Eski Dostu — Evrim, Evcilleşme ve 400+ Irk"
+      "title": "Köpekler: İnsanla Köpeğin Ortak Tarihi — Evcilleşme ve Evrim"
     },
     {
       "href": "/bulutlar-yagmur-okyanus",
@@ -3118,13 +3118,13 @@
       "href": "/kedigiller",
       "img": "img/cita.webp",
       "category": "Doğa",
-      "title": "Kedigiller: 25 Milyon Yıllık Avcının Evrimi — Aslanlar, Kaplanlar ve 41 Tür"
+      "title": "Kedigiller: Evrim, Soy Hatları ve Koruma"
     },
     {
       "href": "/volkanlar",
       "img": "img/volkan.webp",
       "category": "Doğa Bilimleri",
-      "title": "Volkanlar: Dünya'nın Ateşli Kalbi"
+      "title": "Volkanlar: Oluşum, Patlamalar ve Ekosistemlere Etkileri"
     },
     {
       "href": "/babil",
