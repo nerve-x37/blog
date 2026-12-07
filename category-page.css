@@ -63,6 +63,7 @@
   overflow: hidden;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
   padding-bottom: 0;
   border-bottom: 0;
 }
@@ -151,5 +152,11 @@
     width: 100%;
     height: auto;
     aspect-ratio: 16 / 9;
+  }
+
+  .vx-category .documentary-card h2 {
+    max-height: 2.6em;
+    font-size: 1.15rem;
+    line-height: 1.3;
   }
 }
