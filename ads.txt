@@ -1,2 +1,1 @@
-# AdSense hesabı ve gerçek yayıncı kimliği henüz tanımlanmadı.
-# Hesap etkinleştirildiğinde Google'ın verdiği ads.txt satırını buraya ekleyin.
+google.com, pub-6830933213811423, DIRECT, f08c47fec0942fa0
