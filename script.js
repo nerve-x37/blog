@@ -469,7 +469,6 @@ document.addEventListener('DOMContentLoaded', function () {
     var titleEm    = h.titleEm    || '';
     var desc       = h.desc       || '';
     var img        = h.img        || '';
-    var imgPosition = h.imgPosition || 'center';
     var author     = h.author     || '';
     var date       = h.date       || '';
     var readTime   = h.readTime   || '';
@@ -498,7 +497,7 @@ document.addEventListener('DOMContentLoaded', function () {
         metaHtml +
         (href !== '#' ? '<a class="hero-read-btn" href="' + href + '">Oku</a>' : '') +
       '</div>' +
-      '<div class="hero-bg"' + backgroundImageAttributes(img, 'background-position:' + imgPosition + ';') + '></div>' +
+      '<div class="hero-bg"' + backgroundImageAttributes(img) + '></div>' +
       '<div class="hero-overlay"></div>';
   }
 
