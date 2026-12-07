@@ -1848,6 +1848,22 @@ a {
   height: auto;
   border-radius: var(--radius-lg);
 }
+.article-content .wildlife-species-illustration {
+  max-width: 520px;
+  margin: 1.5rem auto;
+}
+.article-content .wildlife-species-illustration > img,
+.article-content .wildlife-species-image-pair img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+}
+.article-content .wildlife-species-image-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+}
 .article-hero-img--video {
   aspect-ratio: 16 / 9;
   background: #000;
