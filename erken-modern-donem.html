@@ -32,9 +32,10 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <style>
-    .early-map { margin: 0 0 2.5rem; }
-    .early-map img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-lg); }
-    .early-map figcaption { margin-top: .6rem; color: var(--text-3); font-size: .82rem; }
+    .early-map, .early-figure { margin: 0 0 2.5rem; }
+    .early-figure { max-width: 540px; margin: 2rem auto 2.5rem; }
+    .early-map img, .early-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-lg); }
+    .early-map figcaption, .early-figure figcaption { margin-top: .6rem; color: var(--text-3); font-size: .82rem; }
     .period-range { margin: 1.5rem 0; padding: 1rem 1.2rem; border-left: 3px solid #60a5fa; background: rgba(96, 165, 250, .08); border-radius: 0 var(--radius) var(--radius) 0; }
     .period-index { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin: 1.5rem 0 2.5rem; }
     .period-index a { padding: .9rem; border: 1px solid var(--border); border-radius: var(--radius); color: inherit; text-decoration: none; transition: border-color .2s, transform .2s; }
@@ -48,7 +49,7 @@
     .early-timeline span { color: var(--text-3); font-size: .9rem; }
     .source-marker { font-size: .78em; vertical-align: super; text-decoration: none; }
     @media (max-width: 760px) { .period-index, .early-timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 480px) { .period-index, .early-timeline { grid-template-columns: 1fr; } .early-map img { border-radius: var(--radius); } }
+    @media (max-width: 480px) { .period-index, .early-timeline { grid-template-columns: 1fr; } .early-map img, .early-figure img { border-radius: var(--radius); } }
   </style>
   <script type="application/ld+json">
     {
@@ -158,6 +159,11 @@
       <p>Rönesans, kabaca 14. yüzyıldan itibaren İtalya'da belirginleşip Avrupa'nın farklı bölgelerine farklı hızlarda yayılan kültürel ve entelektüel dönüşümlere verilen addır. Antik Yunan ve Roma metinlerinin yeniden okunması önemliydi; ancak Rönesans yalnızca “unutulmuş bilginin bir anda geri gelişi” değildi. Sanatçılar, zanaatkârlar, tüccarlar, saraylar ve kent yönetimleri yeni üretim biçimlerini destekledi; İslam dünyası ve Bizans üzerinden aktarılan metinler de bu bilgi dünyasının parçasıydı.<a class="source-marker" href="#kaynak-1" aria-label="Kaynak 1">[1]</a></p>
       <p>Johannes Gutenberg'in 15. yüzyıl ortalarında Mainz'da geliştirdiği metal harfli baskı düzeni, Avrupa'da kitapların çoğaltılmasını hızlandırdı. Bu, baskının dünyadaki ilk ortaya çıkışı değildi: Çin'de tahta baskı yüzyıllar önce kullanılıyor, hareketli harf denemeleri de yapılıyordu. Avrupa'da matbaanın yaygınlaşması metinlerin dolaşımını artırdı; fakat herkes bir anda okuryazar olmadı. Kâğıt ve kitap maliyeti, eğitim, dil ve toplumsal konum erişimi belirlemeye devam etti.</p>
 
+      <figure class="early-figure">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Buchdrucker-1568.png" alt="Jost Amman'ın 1568 tarihli gravüründe kitap basım atölyesinde çalışan ustalar" loading="lazy" decoding="async">
+        <figcaption>Jost Amman'ın 1568 tarihli gravüründe kitap basım atölyesi betimleniyor. Kaynak: <a href="https://commons.wikimedia.org/wiki/File:Buchdrucker-1568.png" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>; eser kamu malıdır.</figcaption>
+      </figure>
+
       <h2 id="reform">Reform: inanç değişirken siyaset de değişti</h2>
       <p>1517, Martin Luther'in Katolik Kilisesi'ne yönelttiği eleştirilerle başlayan Reform hareketlerini anlatmak için sıkça kullanılan sembolik bir yıldır. Süreç tek kişinin başlattığı, bütün Avrupa'nın aynı anda değiştiği bir olay değildi. Farklı bölgelerde Protestan kiliseleri ortaya çıktı; Katolik dünyasında da kurumsal ve düşünsel yenilenme hareketleri gelişti. Hükümdarlar, kentler, din insanları ve sıradan topluluklar bu çatışma ve uzlaşmalarda farklı taraflar tuttu.</p>
       <p>Dinî ayrışmalar savaşlara, göçlere ve yeni yönetim biçimlerine yol açtı; aynı zamanda okuryazarlık, ibadet dili ve metinlerin çoğaltılması üzerine tartışmaları büyüttü. Reformu yalnızca “dinin özgürleşmesi” ya da yalnızca “savaşlar” diye anlatmak eksik kalır: insanların inancı, siyasi iktidar ve gündelik yaşam iç içe değişti.</p>
@@ -195,8 +201,9 @@
         <li id="kaynak-3">Library of Congress, <em>1492: An Ongoing Voyage</em>. <a href="https://www.loc.gov/exhibits/1492/" target="_blank" rel="noopener noreferrer">Dijital sergi</a>; <a href="https://www.loc.gov/exhibits/1492/eurocla" target="_blank" rel="noopener noreferrer">“Europe Claims America” bölümü</a>.</li>
         <li id="kaynak-4">H. Floris Cohen, <em>The Scientific Revolution: A Historiographical Inquiry</em>, University of Chicago Press, 1994. Bilimsel Devrim teriminin tarih yazımındaki kapsamı üzerine akademik çalışma.</li>
         <li id="kaynak-gorsel">Martin Waldseemüller, <em>Universalis cosmographia</em> (1507), National Library of Australia nüshasının dijital görüntüsü. Wikimedia Commons dosya kaydında eser kamu malı olarak sınıflandırılmıştır: <a href="https://commons.wikimedia.org/wiki/File:1507_Waldseem%C3%BCller_map.tif" target="_blank" rel="noopener noreferrer">görsel ve lisans bilgisi</a>; <a href="https://nla.gov.au/nla.obj-234376081/view" target="_blank" rel="noopener noreferrer">National Library of Australia katalog kaydı</a>.</li>
+        <li id="kaynak-gorsel-matbaa">Jost Amman, <em>Buchdrucker</em> (1568), kitap basım atölyesini gösteren gravür. Wikimedia Commons kaydında kamu malı olarak işaretlenmiştir: <a href="https://commons.wikimedia.org/wiki/File:Buchdrucker-1568.png" target="_blank" rel="noopener noreferrer">eser ve lisans kaydı</a>.</li>
       </ol>
-      <p style="font-size:.85rem;color:var(--text-3)">Erken Modern Dönem'in tarih sınırları Avrupa tarih yazımındaki yaklaşık işaretlerdir; başka toplumların dönemlendirmesi farklıdır. Waldseemüller haritası gerçek bir 1507 tarihli belgenin dijital kopyasıdır; çağdaş bir dünya haritası değildir.</p>
+      <p style="font-size:.85rem;color:var(--text-3)">Erken Modern Dönem'in tarih sınırları Avrupa tarih yazımındaki yaklaşık işaretlerdir; başka toplumların dönemlendirmesi farklıdır. Waldseemüller haritası gerçek bir 1507 tarihli belgenin dijital kopyası, Amman'ın matbaa gravürü ise 1568 tarihli bir dönem tasviridir; iki eser de Commons kayıtlarında kamu malı olarak işaretlenmiştir.</p>
       <p><a href="/kategori-tarih">Tarih yazılarına dön</a></p>
     </div>
   <p class="article-ai-disclosure">Bu içerik yapay zekâ desteğiyle hazırlanmıştır. Kaynaklar güvenilirlik açısından kontrol edilmiş ve yazının sonunda listelenmiştir.</p>
