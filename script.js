@@ -933,7 +933,10 @@ document.addEventListener('DOMContentLoaded', function () {
     .catch(function (err) {
       console.error('[Valexirion] Veri yükleme hatası:', err);
       var errorEl = qs('#home-data-error');
-      if (errorEl) {
+      var hasStaticContent = !!qs('#hero-content') ||
+        !!qs('#learning-paths-container .path-card') ||
+        !!qs('#recent-strip .recent-card');
+      if (errorEl && !hasStaticContent) {
         errorEl.classList.remove('hidden');
         var heroWrapper = qs('.hero-wrapper');
         var curated = qs('#homepage-curated');

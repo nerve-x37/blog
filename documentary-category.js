@@ -2,6 +2,7 @@
   var container = document.getElementById('documentary-list');
   var subcategory = document.body.getAttribute('data-documentary-subcategory');
   if (!container || !subcategory) return;
+  if (container.querySelector('.documentary-card')) return;
 
   fetch('data.json')
     .then(function (response) {
@@ -26,6 +27,7 @@
         card.className = 'documentary-card';
 
         var link = document.createElement('a');
+        link.className = 'documentary-card-link';
         link.href = article.href;
 
         var image = document.createElement('img');
@@ -60,6 +62,7 @@
         }
 
         var ratingLink = document.createElement('a');
+        ratingLink.className = 'documentary-card-rating-link';
         ratingLink.href = article.imdbId
           ? 'https://www.imdb.com/title/' + article.imdbId + '/'
           : 'https://www.imdb.com/find/?q=' + encodeURIComponent(article.title);
@@ -71,10 +74,10 @@
         body.appendChild(category);
         body.appendChild(title);
         body.appendChild(excerpt);
-        body.appendChild(rating);
         link.appendChild(image);
         link.appendChild(body);
         card.appendChild(link);
+        card.appendChild(rating);
         container.appendChild(card);
       });
     })

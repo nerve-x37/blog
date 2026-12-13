@@ -2076,7 +2076,7 @@ a {
   box-shadow: 0 12px 30px rgba(12, 18, 32, 0.12);
 }
 
-.documentary-card a {
+.documentary-card > .documentary-card-link {
   display: grid;
   grid-template-columns: minmax(150px, 0.8fr) minmax(0, 1.2fr);
   min-height: 180px;
@@ -2249,7 +2249,7 @@ a {
     padding: 1.1rem 1rem 0.8rem;
   }
 
-  .documentary-card a {
+  .documentary-card > .documentary-card-link {
     grid-template-columns: 1fr;
   }
 

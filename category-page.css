@@ -41,7 +41,7 @@
   max-width: 1100px;
 }
 
-.vx-category .documentary-card a {
+.vx-category .documentary-card > .documentary-card-link {
   height: 240px;
   min-height: 0;
 }
@@ -143,7 +143,7 @@
     gap: .2rem;
   }
 
-  .vx-category .documentary-card a {
+  .vx-category .documentary-card > .documentary-card-link {
     display: block;
     height: auto;
   }

@@ -17,6 +17,37 @@
 
   if (!container || !count || !searchInput || !noResults || !labels[category]) return;
 
+  function attachFilter(cards, total) {
+    count.textContent = total + ' yazı';
+
+    function filterArticles() {
+      var query = searchInput.value.trim().toLocaleLowerCase('tr');
+      var visible = 0;
+
+      cards.forEach(function (card) {
+        var matches = !query || card.getAttribute('data-search-text').indexOf(query) !== -1;
+        card.classList.toggle('hidden', !matches);
+        if (matches) visible++;
+      });
+
+      count.textContent = query
+        ? visible + ' / ' + total + ' yazı'
+        : total + ' yazı';
+      noResults.textContent = query
+        ? '“' + searchInput.value.trim() + '” için sonuç bulunamadı.'
+        : '';
+      noResults.classList.toggle('hidden', visible > 0);
+    }
+
+    searchInput.addEventListener('input', filterArticles);
+  }
+
+  var staticCards = Array.from(container.querySelectorAll('.documentary-card[data-search-text]'));
+  if (staticCards.length) {
+    attachFilter(staticCards, staticCards.length);
+    return;
+  }
+
   function showError(error) {
     console.error('[Valexirion] Kategori yazıları yüklenemedi:', error);
     searchInput.disabled = true;
@@ -58,6 +89,7 @@
         );
 
         var link = document.createElement('a');
+        link.className = 'documentary-card-link';
         link.href = article.href;
 
         var image = document.createElement('img');
@@ -93,26 +125,7 @@
         cards.push(card);
       });
 
-      function filterArticles() {
-        var query = searchInput.value.trim().toLocaleLowerCase('tr');
-        var visible = 0;
-
-        cards.forEach(function (card) {
-          var matches = !query || card.getAttribute('data-search-text').indexOf(query) !== -1;
-          card.classList.toggle('hidden', !matches);
-          if (matches) visible++;
-        });
-
-        count.textContent = query
-          ? visible + ' / ' + articles.length + ' yazı'
-          : articles.length + ' yazı';
-        noResults.textContent = query
-          ? '“' + searchInput.value.trim() + '” için sonuç bulunamadı.'
-          : '';
-        noResults.classList.toggle('hidden', visible > 0);
-      }
-
-      searchInput.addEventListener('input', filterArticles);
+      attachFilter(cards, articles.length);
     })
     .catch(showError);
 })();
