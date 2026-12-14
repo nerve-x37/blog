@@ -63,10 +63,17 @@
     });
   }
 
+  function setAdRequestsPaused(paused) {
+    var ads = window.adsbygoogle = window.adsbygoogle || [];
+    ads.pauseAdRequests = paused ? 1 : 0;
+  }
+
   function loadAds() {
     if (adsLoaded || adsChoice !== 'accept' || !googleCmpConsent ||
         !/^ca-pub-\d+$/.test(ADSENSE_CLIENT)) return;
     adsLoaded = true;
+    setAdRequestsPaused(false);
+    if (document.querySelector('script[src*="/pagead/js/adsbygoogle.js"]')) return;
     var script = document.createElement('script');
     script.async = true;
     script.crossOrigin = 'anonymous';
@@ -118,6 +125,7 @@
   function connectToGoogleCmp() {
     if (tcfListenerStarted || !/^ca-pub-\d+$/.test(ADSENSE_CLIENT)) return;
 
+    setAdRequestsPaused(true);
     if (typeof window.__tcfapi !== 'function') {
       loadGoogleCmp();
       if (tcfWaitAttempts < 100) {
@@ -148,6 +156,7 @@
         if (adsChoice === 'accept' && googleCmpConsent) {
           loadAds();
         } else if (adsLoaded && !googleCmpConsent) {
+          setAdRequestsPaused(true);
           clearAdCookies();
           location.reload();
         }
@@ -381,10 +390,12 @@
     hide();
 
     var revokeLoadedChoice =
-      (oldAdsChoice === 'accept' && adsChoice === 'reject' && adsLoaded) ||
+      (oldAdsChoice === 'accept' && adsChoice === 'reject' &&
+       (adsLoaded || googleCmpScriptRequested)) ||
       (oldAnalyticsChoice === 'accept' && analyticsChoice === 'reject') ||
       (oldMediaChoice === 'accept' && mediaChoice === 'reject' && externalMediaLoaded);
     if (revokeLoadedChoice) {
+      if (adsChoice !== 'accept') setAdRequestsPaused(true);
       dispatchAnalyticsConsent(false);
       dispatchMediaConsent(false);
       location.reload();
