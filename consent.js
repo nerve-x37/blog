@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var ADSENSE_CLIENT = '';
+  var ADSENSE_CLIENT = 'ca-pub-6830933213811423';
   var ADS_KEY = 'valexirion-consent';
   var ANALYTICS_KEY = 'valexirion-analytics-consent';
   var MEDIA_KEY = 'valexirion-external-media-consent';
@@ -16,6 +16,7 @@
   var googleCmpConsent = false;
   var tcfListenerStarted = false;
   var tcfWaitAttempts = 0;
+  var googleCmpScriptRequested = false;
   var externalMediaLoaded = false;
   var box;
 
@@ -73,6 +74,34 @@
     document.head.appendChild(script);
   }
 
+  function signalGooglefcPresent() {
+    if (window.frames['googlefcPresent']) return;
+    if (!document.body) {
+      window.setTimeout(signalGooglefcPresent, 0);
+      return;
+    }
+
+    var iframe = document.createElement('iframe');
+    iframe.style.cssText = 'width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none';
+    iframe.name = 'googlefcPresent';
+    document.body.appendChild(iframe);
+  }
+
+  function loadGoogleCmp() {
+    if (googleCmpScriptRequested || typeof window.__tcfapi === 'function') return;
+    googleCmpScriptRequested = true;
+    signalGooglefcPresent();
+
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://fundingchoicesmessages.google.com/i/pub-' +
+      ADSENSE_CLIENT.replace(/^ca-pub-/, '') + '?ers=1';
+    script.onerror = function () {
+      console.error('[Valexirion] Google-certified CMP could not be loaded.');
+    };
+    document.head.appendChild(script);
+  }
+
   function hasGoogleCmpConsent(tcData) {
     if (!tcData || tcData.cmpStatus !== 'loaded' ||
         tcData.cmpId !== GOOGLE_CMP_ID ||
@@ -90,6 +119,7 @@
     if (tcfListenerStarted || !/^ca-pub-\d+$/.test(ADSENSE_CLIENT)) return;
 
     if (typeof window.__tcfapi !== 'function') {
+      loadGoogleCmp();
       if (tcfWaitAttempts < 100) {
         tcfWaitAttempts++;
         window.setTimeout(connectToGoogleCmp, 100);
@@ -110,6 +140,10 @@
             (tcData.eventStatus !== 'tcloaded' &&
              tcData.eventStatus !== 'useractioncomplete')) return;
 
+        if (tcData.cmpId !== GOOGLE_CMP_ID) {
+          console.error('[Valexirion] AdSense remains blocked: an unexpected CMP is active.');
+          return;
+        }
         googleCmpConsent = hasGoogleCmpConsent(tcData);
         if (adsChoice === 'accept' && googleCmpConsent) {
           loadAds();
