@@ -111,12 +111,11 @@
 
   function hasGoogleCmpConsent(tcData) {
     if (!tcData || tcData.cmpStatus !== 'loaded' ||
-        tcData.cmpId !== GOOGLE_CMP_ID ||
-        (tcData.eventStatus !== 'tcloaded' &&
-         tcData.eventStatus !== 'useractioncomplete')) return false;
-
+        tcData.cmpId !== GOOGLE_CMP_ID) return false;
     if (tcData.gdprApplies === false) return true;
-    if (tcData.gdprApplies !== true || !tcData.purpose || !tcData.vendor) return false;
+    if ((tcData.eventStatus !== 'tcloaded' &&
+         tcData.eventStatus !== 'useractioncomplete') ||
+        tcData.gdprApplies !== true || !tcData.purpose || !tcData.vendor) return false;
 
     return tcData.purpose.consents && tcData.purpose.consents[1] === true &&
       tcData.vendor.consents && tcData.vendor.consents[755] === true;
@@ -144,14 +143,15 @@
           console.error('[Valexirion] AdSense remains blocked: Google CMP consent could not be verified.');
           return;
         }
-        if (tcData.cmpStatus !== 'loaded' ||
-            (tcData.eventStatus !== 'tcloaded' &&
-             tcData.eventStatus !== 'useractioncomplete')) return;
-
+        if (tcData.cmpStatus !== 'loaded') return;
         if (tcData.cmpId !== GOOGLE_CMP_ID) {
           console.error('[Valexirion] AdSense remains blocked: an unexpected CMP is active.');
           return;
         }
+        if (tcData.gdprApplies !== false &&
+            tcData.eventStatus !== 'tcloaded' &&
+            tcData.eventStatus !== 'useractioncomplete') return;
+
         googleCmpConsent = hasGoogleCmpConsent(tcData);
         if (adsChoice === 'accept' && googleCmpConsent) {
           loadAds();
