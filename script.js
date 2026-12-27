@@ -45,6 +45,25 @@ function ensureLegalFooter() {
 
 ensureLegalFooter();
 
+function ensureEditorialByline() {
+  qsAll('.article-meta').forEach(function (meta) {
+    if (meta.querySelector('.article-editorial-byline')) return;
+    var byline = document.createElement('span');
+    byline.className = 'article-editorial-byline';
+    byline.innerHTML =
+      '<span>Yazar: <a href="/hakkinda">Volkan Atalay</a></span>' +
+      '<span aria-hidden="true"> · </span>' +
+      '<span>Editoryal kontrol: Valexirion</span>';
+    meta.appendChild(byline);
+  });
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', ensureEditorialByline);
+} else {
+  ensureEditorialByline();
+}
+
 function ensureArticleImageCredits() {
   qsAll('.article-hero-img').forEach(function (hero) {
     if (hero.querySelector('iframe')) return;

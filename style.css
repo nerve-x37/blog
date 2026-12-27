@@ -1727,6 +1727,43 @@ a {
   margin-top: 2px;
 }
 
+.article-editorial-byline {
+  flex-basis: 100%;
+  margin-top: 4px;
+  color: var(--text-3);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.article-editorial-byline a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.editorial-review-note {
+  margin: 0 0 1.75rem;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--text-2);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.editorial-review-note strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+}
+
+.editorial-review-note p {
+  margin: 0;
+}
+
 /* Paylaş butonu */
 .share-btn {
   display: flex;
