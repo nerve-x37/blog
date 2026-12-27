@@ -521,20 +521,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function getEffectiveOnThisDayDate(date) {
     var parts = getIstanbulDateParts(date);
-    var effectiveDate = {
+    return {
       year: parts.year,
       month: parts.month,
       day: parts.day
     };
-
-    if (parts.hour === 0 && parts.minute === 0) {
-      var previousDate = new Date(Date.UTC(parts.year, parts.month - 1, parts.day) - 86400000);
-      effectiveDate.year = previousDate.getUTCFullYear();
-      effectiveDate.month = previousDate.getUTCMonth() + 1;
-      effectiveDate.day = previousDate.getUTCDate();
-    }
-
-    return effectiveDate;
   }
 
   function getOnThisDayDateKey(date) {
@@ -553,14 +544,14 @@ document.addEventListener('DOMContentLoaded', function () {
       day: current.day
     };
 
-    if (current.hour > 0 || current.minute >= 1) {
+    if (current.hour !== 0 || current.minute !== 0) {
       var nextDate = new Date(Date.UTC(current.year, current.month - 1, current.day) + 86400000);
       targetDate.year = nextDate.getUTCFullYear();
       targetDate.month = nextDate.getUTCMonth() + 1;
       targetDate.day = nextDate.getUTCDate();
     }
 
-    var targetUtcGuess = Date.UTC(targetDate.year, targetDate.month - 1, targetDate.day, 0, 1);
+    var targetUtcGuess = Date.UTC(targetDate.year, targetDate.month - 1, targetDate.day, 0, 0);
     var targetInIstanbul = getIstanbulDateParts(new Date(targetUtcGuess));
     var targetAsUtc = Date.UTC(
       targetInIstanbul.year,
