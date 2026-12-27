@@ -4,13 +4,11 @@
 
   var ADSENSE_CLIENT = 'ca-pub-6830933213811423';
   var ADS_KEY = 'valexirion-consent';
-  var ANALYTICS_KEY = 'valexirion-analytics-consent';
   var MEDIA_KEY = 'valexirion-external-media-consent';
   var GOOGLE_CMP_ID = 300;
   var VERSION = 1;
   var MAX_AGE = 365 * 24 * 60 * 60 * 1000;
   var adsChoice = null;
-  var analyticsChoice = null;
   var mediaChoice = null;
   var adsLoaded = false;
   var googleCmpConsent = false;
@@ -20,7 +18,6 @@
   var externalMediaLoaded = false;
   var box;
 
-  window.valexirionAnalyticsAllowed = false;
   window.valexirionExternalMediaAllowed = false;
   window.valexirionExternalImagesAllowed = false;
 
@@ -167,13 +164,6 @@
     }
   }
 
-  function dispatchAnalyticsConsent(allowed) {
-    window.valexirionAnalyticsAllowed = allowed;
-    window.dispatchEvent(new CustomEvent('valexirion:analytics-consent', {
-      detail: { allowed: allowed }
-    }));
-  }
-
   var css = '' +
     '.vx-consent{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;justify-content:center;' +
     'padding:0 max(.75rem,env(safe-area-inset-right)) max(.75rem,env(safe-area-inset-bottom)) max(.75rem,env(safe-area-inset-left));' +
@@ -225,10 +215,8 @@
   function syncControls() {
     if (!box) return;
     var ads = box.querySelector('#vx-ads-consent');
-    var analytics = box.querySelector('#vx-analytics-consent');
     var media = box.querySelector('#vx-media-consent');
     if (ads) ads.checked = adsChoice === 'accept';
-    if (analytics) analytics.checked = analyticsChoice === 'accept';
     if (media) media.checked = mediaChoice === 'accept';
   }
 
@@ -244,13 +232,12 @@
       '<div class="vx-consent-card">' +
         '<p class="vx-consent-title">Gizlilik tercihleri</p>' +
         '<p class="vx-consent-desc">Reklamlar, yalnızca reklam tercihinizi ve Google’ın sertifikalı CMP onay sinyalini doğrulayabilirsek yüklenir. ' +
-        'Bu sitede şu anda analitik hizmeti kullanılmıyor. Google Fonts ve harici görseller yalnızca izin verirseniz yüklenir. ' +
+        'Bu sitede analitik hizmeti kullanılmıyor. Google Fonts ve harici görseller yalnızca izin verirseniz yüklenir. ' +
         'YouTube videoları sayfaya gömülmez; bağlantıya tıklarsanız YouTube yeni sekmede açılır. Tercihinizi istediğiniz zaman değiştirebilirsiniz; ' +
         'seçiminiz 12 ay saklanır. <a href="cerez-politikasi.html">Çerez Politikası</a> · ' +
         '<a href="gizlilik-politikasi.html">Gizlilik Politikası</a></p>' +
         '<div class="vx-consent-options">' +
           '<label class="vx-consent-option"><input id="vx-ads-consent" type="checkbox"> Google AdSense reklam çerezlerine izin ver</label>' +
-          '<label class="vx-consent-option"><input id="vx-analytics-consent" type="checkbox"> Analitik çerezlerine izin ver (şu anda kullanılmıyor)</label>' +
           '<label class="vx-consent-option"><input id="vx-media-consent" type="checkbox"> Google Fonts ve harici görselleri yükle</label>' +
         '</div>' +
         '<div class="vx-consent-actions">' +
@@ -364,39 +351,30 @@
 
   function decide(action) {
     var oldAdsChoice = adsChoice;
-    var oldAnalyticsChoice = analyticsChoice;
     var oldMediaChoice = mediaChoice;
     var adsInput = box.querySelector('#vx-ads-consent');
-    var analyticsInput = box.querySelector('#vx-analytics-consent');
     var mediaInput = box.querySelector('#vx-media-consent');
     if (action === 'accept') {
       adsChoice = 'accept';
-      analyticsChoice = 'accept';
       mediaChoice = 'accept';
     } else if (action === 'reject') {
       adsChoice = 'reject';
-      analyticsChoice = 'reject';
       mediaChoice = 'reject';
     } else {
       adsChoice = adsInput && adsInput.checked ? 'accept' : 'reject';
-      analyticsChoice = analyticsInput && analyticsInput.checked ? 'accept' : 'reject';
       mediaChoice = mediaInput && mediaInput.checked ? 'accept' : 'reject';
     }
 
     writeChoice(ADS_KEY, adsChoice);
-    writeChoice(ANALYTICS_KEY, analyticsChoice);
     writeChoice(MEDIA_KEY, mediaChoice);
-    dispatchAnalyticsConsent(analyticsChoice === 'accept');
     hide();
 
     var revokeLoadedChoice =
       (oldAdsChoice === 'accept' && adsChoice === 'reject' &&
        (adsLoaded || googleCmpScriptRequested)) ||
-      (oldAnalyticsChoice === 'accept' && analyticsChoice === 'reject') ||
       (oldMediaChoice === 'accept' && mediaChoice === 'reject' && externalMediaLoaded);
     if (revokeLoadedChoice) {
       if (adsChoice !== 'accept') setAdRequestsPaused(true);
-      dispatchAnalyticsConsent(false);
       dispatchMediaConsent(false);
       location.reload();
       return;
@@ -437,8 +415,12 @@
   function init() {
     injectStyle();
     addPreferencesLink();
+    try {
+      localStorage.removeItem('valexirion-analytics-consent');
+    } catch (error) {
+      console.warn('[Valexirion] Legacy analytics preference could not be removed:', error);
+    }
     adsChoice = readChoice(ADS_KEY);
-    analyticsChoice = readChoice(ANALYTICS_KEY);
     mediaChoice = readChoice(MEDIA_KEY);
     showVideoPlaceholders();
 
@@ -448,11 +430,10 @@
     }
     else if (adsChoice === 'reject') clearAdCookies();
 
-    dispatchAnalyticsConsent(analyticsChoice === 'accept');
     if (mediaChoice === 'accept') loadExternalMedia();
     else dispatchMediaConsent(false);
 
-    if (adsChoice === null || analyticsChoice === null || mediaChoice === null) show();
+    if (adsChoice === null || mediaChoice === null) show();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
