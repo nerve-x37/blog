@@ -1764,6 +1764,12 @@ a {
   margin: 0;
 }
 
+/* Editoryal notu makale metniyle aynı 720 px sütunda tut */
+.article-content-wrap > .editorial-review-note {
+  max-width: 720px;
+  margin: 0 auto 1.75rem;
+}
+
 /* Paylaş butonu */
 .share-btn {
   display: flex;
