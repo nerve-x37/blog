@@ -9,6 +9,38 @@
   },
   "articles": [
     {
+      "href": "/dijital-baski-nedir-nasil-yapilir",
+      "img": "img/media/commons/technology-printing-press.jpg",
+      "imageCredit": "Zeev Stein · CC BY-SA 4.0",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:AvneyMoreshet-84d2e2e4-The_first_printing_press_in_the_Land_of_Israel_-_Reichman_University_-_Herzliya.jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "category": "teknoloji",
+      "subcategory": "baski",
+      "badge": "Dijital Baskı",
+      "title": "Dijital Baskı Nedir? Teknoloji, Malzeme ve Uygulama Rehberi",
+      "excerpt": "Dijital baskının çalışma biçimini, yöntemlerini, ofsetten farkını ve folyo, branda ile dış mekan uygulamalarını öğrenin.",
+      "author": "Volkan Atalay",
+      "date": "29 Ara 2026",
+      "readTime": "14 dk",
+      "dateModified": "29 Ara 2026"
+    },
+    {
+      "href": "/matbaanin-osmanliya-gelis-hikayesi",
+      "img": "img/media/commons/commons-539c23e43944.jpg",
+      "imageCredit": "dronepicr · CC BY 2.0",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg%27s_printing_press_in_the_Gutenberg_Museum,_Mainz,_Germany_(48988292696).jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "category": "tarih",
+      "subcategory": "matbaa",
+      "badge": "Matbaa Tarihi",
+      "title": "Matbaanın Osmanlı’ya Gelişi: Müteferrika’dan İlk Türkçe Kitaplara",
+      "excerpt": "Matbaanın Osmanlı’ya gelişini önceki cemaat matbaaları, 1727–1729 izni ve Müteferrika’nın ilk Türkçe yayımlarıyla doğrulanmış kaynaklardan inceleyin.",
+      "author": "Volkan Atalay",
+      "date": "29 Ara 2026",
+      "readTime": "13 dk",
+      "dateModified": "29 Ara 2026"
+    },
+    {
       "href": "/hayvanlarin-evcillestirilmesi-nerede-ne-zaman",
       "img": "img/hayvan-evcillestirme-surusu.webp",
       "imageCredit": "Zeynel Cebeci · CC BY-SA 4.0",
@@ -2326,6 +2358,26 @@
     }
   ],
   "recentArticles": [
+    {
+      "href": "/dijital-baski-nedir-nasil-yapilir",
+      "img": "img/media/commons/technology-printing-press.jpg",
+      "imageCredit": "Zeev Stein · CC BY-SA 4.0",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:AvneyMoreshet-84d2e2e4-The_first_printing_press_in_the_Land_of_Israel_-_Reichman_University_-_Herzliya.jpg",
+      "category": "Dijital Baskı",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Dijital Baskı Nedir? Teknoloji, Malzeme ve Uygulama Rehberi",
+      "meta": "29 Ara 2026 · 14 dk"
+    },
+    {
+      "href": "/matbaanin-osmanliya-gelis-hikayesi",
+      "img": "img/media/commons/commons-539c23e43944.jpg",
+      "imageCredit": "dronepicr · CC BY 2.0",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg%27s_printing_press_in_the_Gutenberg_Museum,_Mainz,_Germany_(48988292696).jpg",
+      "category": "Matbaa Tarihi",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Matbaanın Osmanlı’ya Gelişi: Müteferrika’dan İlk Türkçe Kitaplara",
+      "meta": "29 Ara 2026 · 13 dk"
+    },
     {
       "href": "/hayvanlarin-evcillestirilmesi-nerede-ne-zaman",
       "img": "img/hayvan-evcillestirme-surusu.webp",

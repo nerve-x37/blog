@@ -466,12 +466,12 @@ document.addEventListener('DOMContentLoaded', function () {
   function pickDailyHero(data) {
     // Önce daily_heroes[] dizisini kontrol et
     if (data.daily_heroes && data.daily_heroes.length > 0) {
-      var today = new Date();
+      var today = getEffectiveOnThisDayDate(new Date());
       // Bugünün tarihine göre deterministik seçim
       // Aynı gün her yenilemede aynı içerik gösterilir
-      var dayKey = today.getFullYear() * 10000
-                 + (today.getMonth() + 1) * 100
-                 + today.getDate();
+      var dayKey = today.year * 10000
+                 + today.month * 100
+                 + today.day;
       var idx = dayKey % data.daily_heroes.length;
       return data.daily_heroes[idx];
     }
@@ -520,6 +520,18 @@ document.addEventListener('DOMContentLoaded', function () {
       '<div class="hero-overlay"></div>';
   }
 
+  var homePageData = null;
+  var renderedHeroDateKey = '';
+
+  function refreshDailyHeroIfNeeded() {
+    if (!homePageData) return;
+    var today = getEffectiveOnThisDayDate(new Date());
+    var dateKey = getOnThisDayDateKey(today);
+    if (renderedHeroDateKey === dateKey) return;
+    renderHero(pickDailyHero(homePageData));
+    renderedHeroDateKey = dateKey;
+  }
+
   var istanbulDateTimeFormatter = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Europe/Istanbul',
     year: 'numeric',
@@ -557,20 +569,14 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function getNextOnThisDayRefreshDelay() {
     var current = getIstanbulDateParts(new Date());
-    var targetDate = {
-      year: current.year,
-      month: current.month,
-      day: current.day
-    };
-
-    if (current.hour !== 0 || current.minute !== 0) {
-      var nextDate = new Date(Date.UTC(current.year, current.month - 1, current.day) + 86400000);
-      targetDate.year = nextDate.getUTCFullYear();
-      targetDate.month = nextDate.getUTCMonth() + 1;
-      targetDate.day = nextDate.getUTCDate();
-    }
-
-    var targetUtcGuess = Date.UTC(targetDate.year, targetDate.month - 1, targetDate.day, 0, 0);
+    var nextDate = new Date(Date.UTC(current.year, current.month - 1, current.day) + 86400000);
+    var targetUtcGuess = Date.UTC(
+      nextDate.getUTCFullYear(),
+      nextDate.getUTCMonth(),
+      nextDate.getUTCDate(),
+      0,
+      0
+    );
     var targetInIstanbul = getIstanbulDateParts(new Date(targetUtcGuess));
     var targetAsUtc = Date.UTC(
       targetInIstanbul.year,
@@ -734,14 +740,17 @@ document.addEventListener('DOMContentLoaded', function () {
   function scheduleOnThisDayRefresh() {
     window.setTimeout(function () {
       loadOnThisDay();
+      refreshDailyHeroIfNeeded();
       scheduleOnThisDayRefresh();
     }, getNextOnThisDayRefreshDelay());
   }
 
   document.addEventListener('visibilitychange', function () {
-    if (!document.hidden &&
-        renderedOnThisDayDateKey !== getOnThisDayDateKey(getEffectiveOnThisDayDate(new Date()))) {
-      loadOnThisDay();
+    if (!document.hidden) {
+      refreshDailyHeroIfNeeded();
+      if (renderedOnThisDayDateKey !== getOnThisDayDateKey(getEffectiveOnThisDayDate(new Date()))) {
+        loadOnThisDay();
+      }
     }
   });
 
@@ -903,7 +912,9 @@ document.addEventListener('DOMContentLoaded', function () {
     // ── BLOK A: Hero — TAMAMEN BAĞIMSIZ ───
     // daily_heroes[] varsa günün indeksine göre seçilir.
     // Yoksa geriye dönük uyumluluk için hero_content kullanılır.
+    homePageData = data;
     renderHero(pickDailyHero(data));
+    renderedHeroDateKey = getOnThisDayDateKey(getEffectiveOnThisDayDate(new Date()));
 
     // ── BLOK B: Kart listesi ───────────────
     var cardsEl  = qs('#cards-container');
