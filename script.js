@@ -64,47 +64,6 @@ if (document.readyState === 'loading') {
   ensureEditorialByline();
 }
 
-function ensureArticleImageCredits() {
-  qsAll('.article-hero-img').forEach(function (hero) {
-    if (hero.querySelector('iframe')) return;
-    var image = hero.querySelector('img');
-    if (!image) return;
-
-    var nearby = hero.parentElement;
-    if (nearby && (
-      nearby.querySelector(':scope > figcaption') ||
-      nearby.querySelector(':scope > .documentary-image-credit') ||
-      nearby.querySelector(':scope > .image-credit')
-    )) return;
-
-    var existingCredit = hero.nextElementSibling;
-    if (existingCredit &&
-        (existingCredit.matches('figcaption, .documentary-image-credit, .image-credit'))) return;
-
-    var wrapper = hero.parentElement;
-    if (!wrapper || !wrapper.matches('.article-hero-figure')) {
-      var figure = document.createElement('figure');
-      figure.className = 'article-hero-figure';
-      hero.parentNode.insertBefore(figure, hero);
-      figure.appendChild(hero);
-      wrapper = figure;
-    }
-
-    if (wrapper.querySelector('figcaption, .documentary-image-credit, .image-credit')) return;
-
-    var caption = document.createElement('figcaption');
-    caption.className = 'image-credit';
-    caption.textContent = 'Görsel onaylanmıştır ve kullanımı yasaldır.';
-    wrapper.appendChild(caption);
-  });
-}
-
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', ensureArticleImageCredits);
-} else {
-  ensureArticleImageCredits();
-}
-
 function escapeHTML(value) {
   return String(value || '').replace(/&/g, '&amp;').replace(/</g, '&lt;')
     .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
