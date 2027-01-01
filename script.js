@@ -584,7 +584,8 @@ document.addEventListener('DOMContentLoaded', function () {
       if (!entry || !Number.isInteger(entry.year) ||
           !categoryLabels[entry.category] ||
           typeof entry.title !== 'string' || !entry.title.trim() ||
-          typeof entry.summary !== 'string' || !entry.summary.trim()) {
+          typeof entry.summary !== 'string' || !entry.summary.trim() ||
+          (entry.sourceStatus !== 'verified' && entry.sourceStatus !== 'needs-verification')) {
         throw new Error('tarihte-bugun.json içinde geçersiz olay kaydı var.');
       }
 
@@ -636,8 +637,17 @@ document.addEventListener('DOMContentLoaded', function () {
       throw new Error('Olay kaynağı HTTPS bağlantısı olmalı: ' + selected.sourceUrl);
     }
     var sourceLink = qs('#on-this-day-source');
-    sourceLink.href = sourceUrl.href;
-    sourceLink.textContent = 'Kaynak: ' + sourceUrl.hostname.replace(/^www\./, '') + ' ↗';
+    sourceLink.removeAttribute('href');
+    sourceLink.removeAttribute('aria-disabled');
+    sourceLink.removeAttribute('tabindex');
+    if (selected.sourceStatus === 'verified') {
+      sourceLink.href = sourceUrl.href;
+      sourceLink.textContent = 'Kaynak: ' + sourceUrl.hostname.replace(/^www\./, '') + ' ↗';
+    } else {
+      sourceLink.setAttribute('aria-disabled', 'true');
+      sourceLink.setAttribute('tabindex', '-1');
+      sourceLink.textContent = 'Kaynak henüz doğrulanmadı';
+    }
 
     var relatedLink = qs('#on-this-day-related');
     relatedLink.classList.add('hidden');
